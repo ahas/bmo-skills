@@ -119,6 +119,9 @@ answer and the notice it raises say which branch the change took.
   fields it changes, and remove. A verb the caller may not use is refused with a permission refusal whose
   sentence says who may and what to do next, never left out or answered as not found.
 - **A noun whose rows are a record is closed or archived,** never deleted: its removal verb ends it and keeps it.
+- **A service built on the application SDK takes these from it** (ahas-code-boundaries, 「A service
+  stands on the application SDK」): the five-verb frame, the patch, the refusal, the notice and the
+  running-work branch are its devices, never written again by hand.
 - **A notice carries the fact and the next step it calls for:** the data of what changed, then one line of what
   its reader does now, computed where the system can compute it ("launch #12 on coder-01"), and the standing its
   reader needs to judge it.

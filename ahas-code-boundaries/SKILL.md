@@ -2,7 +2,7 @@
 name: "ahas-code-boundaries"
 bundle: coder
 version: "1.2.0"
-description: "Where a variation belongs when the members of a family or the services on a shared base each need their own value or behavior, where a list a person edits is kept, and how a base library is contributed to. Use when factoring a common supertype, designing a framework or base package others build on, introducing a registry or lookup table, adding a branch that turns on a type name or a service name, or adding to a list — workers, rooms, rules — that the owner may later rename, add to or remove from, or when a repository needs something its base library does not serve."
+description: "Where a variation belongs when the members of a family or the services on a shared base each need their own value or behavior, where a list a person edits is kept, and how a base library is contributed to. Use when factoring a common supertype, designing a framework or base package others build on, introducing a registry or lookup table, adding a branch that turns on a type name or a service name, or adding to a list — workers, rooms, rules — that the owner may later rename, add to or remove from, or when a repository needs something its base library does not serve, and before building a new service or moving one onto the application SDK."
 ---
 
 # Design Boundaries — Who May Know What
@@ -106,6 +106,22 @@ not serve.
   again, never kept as a local copy instead.
 - **A merge raises the base's semantic version,** and the sender pins that version and takes up the part
   it held.
+
+## A service stands on the application SDK
+
+Every BMO service, a system service as much as an application, attaches to a BMO host through the
+application SDK, `bmo-app-sdk`, and the platform's principles are that base's defaults.
+
+- **A new service is built on the SDK and keeps its defaults:** its manifest, its generated readings,
+  and the skeleton's devices, which are the delegation chain's reach with its default refusal, the
+  five-verb frame whose change is a patch, the refusal that says who may and what next, the notice
+  with its next step, and the branch running work takes, run to the end unless the service says why not.
+- **The service supplies only its policy:** whose each of its rows is by its two owner columns, the
+  kind that guards its units' rows, its nouns and their fields, its sentences, and a branch other than
+  the default where its work cannot go on or must stop.
+- **A service never writes its own copy of a device the SDK holds:** no chain judgement, list
+  narrowing or refusal shape of its own. One that already has one moves onto the SDK's, and what the
+  SDK lacks is contributed to it as above, never kept beside it.
 
 ## Sharing a utility is a different thing
 
