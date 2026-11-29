@@ -47,7 +47,6 @@ Code의 표준 플러그인 구조로, 또는 스킬 하나를 그 자체 폴더
 | `bmo-research-study-material/` | 주제를 가르치는 학습 자료 쓰기 |
 | `bmo-tools-researching-and-benching/` | 랩이 돌리는 것을 조사, 벤치마크, 튜닝하기 |
 | `bmo-ux-wording/` | 콘솔 UI 용어 가이드의 위치, 용어 추가 방법, 사용처 고치는 방법 |
-| `bmo-waiting-on-long-work/` | 몇 분 넘게 걸리는 작업을 백그라운드로 시작하고, 제한 있는 대기 한 번으로 기다리기 |
 | `bmo-warm-prefix/` | 실행 중인 세션이 캐시된 프리픽스로 들고 있는 내용 바꾸기 |
 | `src/` | `bmo-skills` 배치기: 스킬 읽기, 나열하기, 배치하기 |
 | `tests/` | 배치기 테스트와, 스킬이 형식을 지키는지 보는 검사 |

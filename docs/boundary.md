@@ -133,7 +133,6 @@ brief` stand there as not served yet.
 | `bmo-research-study-material` | | | `bmo-research-kinds` |
 | `bmo-tools-researching-and-benching` | `job ask`; `archive doc`; `brief-attach`; the brain's knowledge chunk on the compute nodes; a card's hold through its node's arbiter | bmo-job; bmo-artifact; the unit command of that name; bmo-brain; bmo-arbiter | `bmo-asking`, `bmo-research-deep-dives`, `bmo-research-routine`, `bmo-research-kinds` |
 | `bmo-ux-wording` | bmo-web's `WORDING.md` at that repository's root and the console's Korean pack, which the guide names | bmo-web | |
-| `bmo-waiting-on-long-work` | `check`; `job close`; a test or build through `bmo-testbed`; the call clock a job's shell calls are held to | bmo-testbed; bmo-job; bmo-testbed; bmo-agency | |
 | `bmo-warm-prefix` | the launch lines and the document reload | bmo-agency | |
 
 ## Words other units match

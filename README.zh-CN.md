@@ -46,7 +46,6 @@
 | `bmo-research-study-material/` | 撰写教授一个主题的学习资料 |
 | `bmo-tools-researching-and-benching/` | 调研、基准测试或调优实验室运行的东西 |
 | `bmo-ux-wording/` | 控制台 UI 用语指南放在哪里、如何添加术语以及如何修正用法 |
-| `bmo-waiting-on-long-work/` | 在后台启动超过几分钟的工作，并用一次有上限的等待来等它完成 |
 | `bmo-warm-prefix/` | 修改运行中的会话作为缓存前缀保留的内容 |
 | `src/` | `bmo-skills` 放置器：读取、列出和放置技能 |
 | `tests/` | 放置器的测试，以及检查技能是否符合格式的测试 |

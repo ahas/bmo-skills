@@ -48,7 +48,6 @@ front matter にどのバンドルに属するかを記します。バンドル�
 | `bmo-research-study-material/` | 主題を教える学習資料を書く |
 | `bmo-tools-researching-and-benching/` | ラボで動かしているものの調査、ベンチマーク、チューニング |
 | `bmo-ux-wording/` | コンソールの UI 用語ガイドの置き場所、用語の追加方法、使用箇所の直し方 |
-| `bmo-waiting-on-long-work/` | 数分を超える作業をバックグラウンドで始め、上限付きの一度の待機で待つ |
 | `bmo-warm-prefix/` | 実行中のセッションがキャッシュ済みプレフィックスとして保持する内容を変える |
 | `src/` | `bmo-skills` プレーサー: スキルの読み込み、一覧、配置 |
 | `tests/` | プレーサーのテストと、スキルが形式を守っているかのチェック |
