@@ -95,9 +95,23 @@ fn keeps_a_row_from_becoming_the_other_way_out_of_finishing_it() {
     &skill_flat("bmo-closing-a-job"),
     &[
       "a row is not the other way out",
-      "the chat agent approves a row a job raised and launches it at once",
+      "a row a job raises is a second run, and one its labels do not let start unattended waits as a draft for the owner's approval",
       "raising one to be rid of something only moves the same work into a second run",
       "finishing it here is cheaper than the row, the approval and the second run put together",
+    ],
+  );
+}
+
+#[test]
+fn raises_a_row_only_for_a_defect_and_says_a_missing_feature_in_the_report() {
+  holds(
+    "bmo-closing-a-job",
+    &skill_flat("bmo-closing-a-job"),
+    &[
+      "A row is for a defect on its own: something broken now in another part of the machine the item never touched",
+      "A next step, a feature still missing, a part of the same undertaking nobody asked for yet, or an improvement beyond the item is no row",
+      "it is said once in the report's Left part as a fact",
+      "or a defect you found beyond the item, as the paragraph on structural fixes above bounds it",
     ],
   );
 }
