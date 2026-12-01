@@ -2,7 +2,7 @@
 name: "bmo-asking"
 bundle: worker
 version: "2.2.0"
-description: "How a job asks: anything it cannot settle or do itself goes to its supervisor with bmo job ask — a decision that is not the job's, a command on a node it cannot reach, a deployment it waits on — and the supervisor settles it or puts it to the owner; and a document for the owner to read or approve filed in the deployment's 아카이브. Use before asking anything and before handing the owner any document."
+description: "How a job asks: anything it cannot settle or do itself goes to its supervisor with bmo job ask — a decision that is not the job's, a command on a node it cannot reach, a deployment it waits on — and the supervisor settles it or puts it to the owner; and a document for the owner to read or approve filed in the deployment's 아티팩트. Use before asking anything and before handing the owner any document."
 ---
 
 # Asking
@@ -87,7 +87,7 @@ description: "How a job asks: anything it cannot settle or do itself goes to its
 
 ## A document for him to read
 
-- **It goes into the deployment's own 아카이브 and nowhere else.** Write it as markdown in your scratch folder
+- **It goes into the deployment's own 아티팩트 and nowhere else.** Write it as markdown in your scratch folder
   and file it with `bmo archive doc --title '<제목>' --body <file>`,
   or an HTML page with `--html <file>`. It prints the document's number and the address to hand over.
   - With no `--chat` it is his own.
