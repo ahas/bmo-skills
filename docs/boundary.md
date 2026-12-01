@@ -97,7 +97,7 @@ a skill is a major change (「Versions」).
 
 A skill reaches another unit only through words it tells a job to run or to read. A `bmo` command is
 bmo-cli's, which hands it to the unit that serves it, as bmo-cli's own boundary document states: `job
-ask`, `job borrow`, `job wait`, `job close` and `todo` go to bmo-job; `archive doc` to
+ask`, `job borrow`, `job wait`, `job close` and `todo` go to bmo-job; `artifact doc` to
 bmo-artifact; `check` and `cargo` to bmo-testbed; `reload` to bmo-agency; `query` and `voice
 brief` stand there as not served yet.
 
@@ -114,12 +114,12 @@ brief` stand there as not served yet.
 | `ahas-ux-design-rules` | | | `ahas-ux-nuxt-ui`, `bmo-ux-wording` |
 | `ahas-ux-nuxt-style` | | | `ahas-code-refactoring` |
 | `ahas-ux-nuxt-ui` | the Nuxt UI MCP server's `search-components`, `search-composables` and `search-icons`; the launch line document that says which line carries it; the outside documentation sites it links | outside every unit, handed over by the agency's launch line; bmo-agency; outside every unit | `bmo-warm-prefix` |
-| `bmo-asking` | `job ask`, both to ask and to answer a talk; `archive doc`; `brief-attach` | bmo-job; bmo-artifact; the unit command of that name | `bmo-closing-a-job`, `bmo-docs-conventions`, `bmo-tools-researching-and-benching`, `bmo-research-kinds` |
+| `bmo-asking` | `job ask`, both to ask and to answer a talk; `artifact doc`; `brief-attach` | bmo-job; bmo-artifact; the unit command of that name | `bmo-closing-a-job`, `bmo-docs-conventions`, `bmo-tools-researching-and-benching`, `bmo-research-kinds` |
 | `bmo-beyond-the-checkout` | `job borrow`; the close's `--unfinished`; the checkout's own `CLAUDE.md`; the owner's infrastructure repository | bmo-agency; bmo-job; the checkout; outside every unit | |
 | `bmo-closing-a-job` | `todo` with `--done`, `--stop-here` and `--add`; the close and the suite it runs; the testbed declaration's check steps and the static and change checks that make a Cargo step redundant; the document reload; `STRUCTURE.md` | bmo-job; bmo-job; bmo-testbed; bmo-agency; the umbrella repository | `bmo-beyond-the-checkout`, `bmo-tools-researching-and-benching`, `ahas-ux-design-rules` |
 | `bmo-code-korean-out` | `check korean` and its `--settle`; `check quick`; `cargo clippy` and `cargo fmt`; the language pack and its document | bmo-testbed; bmo-testbed; bmo-testbed; bmo-web | `bmo-closing-a-job` |
 | `bmo-docs-conventions` | the checkout's own `AGENTS.md`, `CHANGELOG.md`, `CLAUDE.md` and `.claude/rules/` | the checkout | `bmo-asking` |
-| `bmo-docs-eli5` | `archive doc --html` | bmo-artifact | |
+| `bmo-docs-eli5` | `artifact doc --html` | bmo-artifact | |
 | `bmo-docs-plain-writing` | the chat agent's answer-shape rulebook; the send path's dash replacement | bmo-agency; bmo-agency | |
 | `bmo-research-deep-dives` | `web_fetch` | the web tools of the tool host's `web` namespace | `bmo-research-routine`, `bmo-research-kinds` |
 | `bmo-research-economy-brief` | | | `bmo-research-kinds`, `bmo-research-investment`, `bmo-research-routine`, `bmo-docs-plain-writing` |
@@ -131,7 +131,7 @@ brief` stand there as not served yet.
 | `bmo-research-routine` | the brain; the arbiter's card holds; the archive; the voice | bmo-brain; bmo-arbiter; bmo-artifact; bmo-voice | `bmo-research-deep-dives`, `bmo-research-study-material`, `bmo-research-kinds` |
 | `bmo-research-security-advisories` | | | `bmo-research-deep-dives`, `bmo-research-routine`, `bmo-research-kinds` |
 | `bmo-research-study-material` | | | `bmo-research-kinds` |
-| `bmo-tools-researching-and-benching` | `job ask`; `archive doc`; `brief-attach`; the brain's knowledge chunk on the compute nodes; a card's hold through its node's arbiter | bmo-job; bmo-artifact; the unit command of that name; bmo-brain; bmo-arbiter | `bmo-asking`, `bmo-research-deep-dives`, `bmo-research-routine`, `bmo-research-kinds` |
+| `bmo-tools-researching-and-benching` | `job ask`; `artifact doc`; `brief-attach`; the brain's knowledge chunk on the compute nodes; a card's hold through its node's arbiter | bmo-job; bmo-artifact; the unit command of that name; bmo-brain; bmo-arbiter | `bmo-asking`, `bmo-research-deep-dives`, `bmo-research-routine`, `bmo-research-kinds` |
 | `bmo-ux-wording` | bmo-web's `WORDING.md` at that repository's root and the console's Korean pack, which the guide names | bmo-web | |
 | `bmo-warm-prefix` | the launch lines and the document reload | bmo-agency | |
 

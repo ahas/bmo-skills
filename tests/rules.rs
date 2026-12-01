@@ -254,7 +254,7 @@ fn the_rules_only_some_jobs_meet_stand_in_skills_of_their_own_each_saying_when_i
       "Each holder has a minute, and nothing lengthens it.",
       "it exits 1, prints nothing on stdout and closes the question unsent",
       "An acknowledgement is written on the question and handed to nobody, so it wakes nobody",
-      "`bmo archive doc --title",
+      "`bmo artifact doc --title",
       "a question or a closing that carries such an address is refused",
       "A document with a narration is handed over only once its sound is kept",
     ],
