@@ -312,7 +312,8 @@ screen says otherwise, the work follows these rules for what it builds and repor
   screen — a modal, a drawer, a popover, a sheet, a tooltip — or closes on Back.
 - `motion.md` — Motion. Read it when anything on the screen moves, comes, goes, grows or changes
   size, or a list or a tab changes what it shows.
-- `loading.md` — Skeletons. Read it when a region of the screen fetches what it shows.
+- `loading.md` — Skeletons; Empty states. Read it when a region of the screen fetches what it shows,
+  or holds nothing to show.
 
 ## Interaction and state
 

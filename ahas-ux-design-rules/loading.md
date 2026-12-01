@@ -1,4 +1,4 @@
-# UI Design Rules — Loading skeletons
+# UI Design Rules — Loading skeletons and empty states
 
 Part of the `ahas-ux-design-rules` skill, bound the same way as its `SKILL.md`, which holds the rules
 every screen answers to and the sweep.
@@ -52,3 +52,24 @@ every screen answers to and the sweep.
   1. It holds no button, link or field, and takes no pointer.
   2. It is announced as a busy status under a name, its only text.
   3. It does not animate for a reader who asked for less movement.
+
+## Empty states
+
+- A place that holds nothing says so in one line standing where its content would have stood — a
+  list, a table, a panel, a tab's content, a pick in a dialog. No place stands silently empty.
+- One shared component draws that line on every screen. A screen draws no empty line of its own and
+  restyles the shared one nowhere.
+- The line stands horizontally centred inside the container its content would fill: the list's own
+  box, the panel's, a tab's content, a dialog's pick, a group's row area. It is centred at every
+  width, a phone's included. The container keeps the place it has among the rest of the screen, and
+  nothing about the container is changed for the line.
+- The line is one line, in the quiet colour at the secondary size. Words too long for the width wrap;
+  the line is never cut, since what would be cut is the reason the place is empty.
+- Where the line is all the body holds, it stands in the body's middle, centred down as well as
+  across. Where it stands among other content, it is centred across only.
+- A value that is none is not an empty state. A field, a cell or a record's part with no value keeps
+  its word for none where the value would stand, on the line it belongs to and uncentred.
+- A prompt is not an empty state either. Where an empty place also carries the control that fills it,
+  that row keeps its shape, control and all, and only its line of words follows the rules above.
+- A place still waiting on its first fetch stands a skeleton, not an empty line, and a place whose
+  read failed stands its reason (`## Skeletons`).
