@@ -1,8 +1,8 @@
 ---
 name: "bmo-asking"
 bundle: worker
-version: "2.2.0"
-description: "How a job asks: anything it cannot settle or do itself goes to its supervisor with bmo job ask — a decision that is not the job's, a command on a node it cannot reach, a deployment it waits on — and the supervisor settles it or puts it to the owner; and a document for the owner to read or approve filed in the deployment's 아티팩트. Use before asking anything and before handing the owner any document."
+version: "2.3.0"
+description: "How a job asks: a choice between two options or more, each genuinely open to doubt, that is not the job's goes to its supervisor with bmo job ask — never whether to do a thing, and never a recommendation that does nothing — and the supervisor settles it or puts it to the owner; and a document for the owner to read or approve filed in the deployment's 아티팩트. Use before asking anything and before handing the owner any document."
 ---
 
 # Asking
@@ -20,17 +20,24 @@ description: "How a job asks: anything it cannot settle or do itself goes to its
   you settle and write under 정한 것: a question about something you could have looked up is worse than never
   asking. A request that is no one's to grant — a road the rules close to jobs, a node your account must not
   reach — is not asked either: it goes into the report.
+- **Never ask whether to do a thing.** What the item's brief settles, you do. `bmo job ask` refuses a do-it-or-not
+  question — options that are yes and no in any dress (`Run it` and `Do not run it`, `Proceed` and `Stop`), or a
+  question opened `Should I…?`, `May I…?`, `Is it ok…?` with no other way named in it — and opens nothing.
 - **It is read at a glance.** The question in a few lines, each option one short line, the reason one line,
   all in English: the supervisor puts what reaches the owner into his language. A command the supervisor is to
   run is named in words, short; no script, code block, hash, long address or encoded payload goes into any of
   them: `bmo job ask` refuses such words and opens nothing. A long reading goes into the archive (below) and its
   address into the question.
 - **The command:**
-  `bmo job ask --todo <id> --question '<무엇을 정하거나 해 달라는지>' --why '<왜 네가 못 하는지 한 줄>' [--option '<하나>' --option '<다른 하나>' --recommend <추천 번호>]`.
-  - A choice puts two or more options, the one you would take named by its number; a request the supervisor
-    answers in its own words — a command's output, a deployment done — puts none, and no `--recommend`. A
-    question with no options is the supervisor's alone: it never reaches the owner until the supervisor writes
-    its choices.
+  `bmo job ask --todo <id> --question '<무엇을 정해야 하는지>' --why '<왜 네가 못 정하는지 한 줄>' --option '<하나>' --option '<다른 하나>' --recommend <추천 번호>`.
+  - **A question is a decision, never a talk, an order or a request.** It always puts two options or more, each
+    genuinely open to doubt, and the one you would take named by its number; `bmo job ask` refuses one with fewer
+    and opens nothing. What only the supervisor's reach grants — a command on a node your account does not reach —
+    is handed over as a request naming the command to run and what to report, put as that choice: having it done,
+    or the work's way on without it.
+  - **The option you recommend carries the work forward.** A question nobody answers settles on its recommendation,
+    so the do-nothing option — a skip, a wait, a hold, a drop of the work — may stand among the choices and never
+    as the recommendation; `bmo job ask` refuses it there.
 - **Write it for someone who knows nothing of the work.** The supervisor may hand your question to the owner as
   you wrote it, and the job service does once the supervisor's minute passes, so say what the work is, what
   each option does, how the options differ and what follows under each, with no step number, internal name or
