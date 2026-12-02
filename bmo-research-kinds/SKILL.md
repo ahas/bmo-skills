@@ -154,9 +154,12 @@ bundle: worker
   - Where fewer pass than that, the entry says how many were found, rather than filling a group
     with pictures that failed.
   - A place to eat gets the groups `bmo-research-restaurants` sets.
-- **Never force one.** Where nothing visual turned up, the result carries no IMAGE line; and
-  where something did, a price, a rate, a date or a version still takes none, since
-  a question after one value or one fact is answered by that value, and a picture nobody asked for is noise.
+- **Never force one.** Where a thing worth showing has nothing that passes, its entry says so in a
+  line "PICTURES: none :: <where you looked and what each page lacked>", which stands in place of
+  its pictures; a reason written loose in the body excuses no entry, and a "PICTURES:" line
+  naming no reason states a fact alone. A price, a rate, a date or a version takes no picture
+  either way, since a question after one value or one fact is answered by that value, and a
+  picture nobody asked for is noise.
 - **The deployment keeps its own copy of every picture you name**, stored beside the search's document after
   the run, so an address that later stops working costs the record nothing: give the address you
   actually saw the picture at.

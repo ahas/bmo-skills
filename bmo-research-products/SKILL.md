@@ -271,6 +271,11 @@ Before writing the answer, check two things:
   rating as that seller or site writes it, and the page the review is on. Never a summary of
   reviews: a summary is where a known defect goes missing. The bad ones first, and a review's
   photos as `IMAGE:` lines under it.
+- **Every product the answer sets before the reader is one to be seen, in its own entry and by
+  itself.** Its entry carries the `IMAGE:` lines the bullets below ask for, or a line
+  "PICTURES: none :: <where you looked and what each page lacked>" saying a picture was looked for
+  and could not be had. A picture in one product's entry shows no other, and a product whose
+  entry carries neither is asked for again by the fill and sent back by the review before filing.
 - **Attach pictures for every product mentioned.**
   - How a thing looks is half of whether to buy it, and look-alike Chinese product lines cannot
     even be told apart without pictures, so bare names tell the reader nothing.
@@ -278,8 +283,8 @@ Before writing the answer, check two things:
     side, detail, worn shot or in-use shot), several to a shot, the maker's own photos and buyers' photos
     both where they exist, since a maker's photo shows the product at its best and a buyer's shows
     what arrives.
-  - The image line's format, its fields and how many go in are set by `bmo-research-kinds`
-    (「Pictures」).
+  - The image line's format, its fields and how many go in, and the `PICTURES:` line's form with
+    them, are set by `bmo-research-kinds` (「Pictures」).
 - Actually look at reviews and product photos before writing the answer; a recommendation written
   after skimming prices and specs ends up recommending items with known defects.
 
