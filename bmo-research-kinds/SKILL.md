@@ -1,20 +1,34 @@
 ---
 name: bmo-research-kinds
-description: "Read before researching any question on the web for someone, or before writing a research result: what each kind of question (news, development and technology, AI models and hardware, prices, places, economy and markets and the rest) checks and attaches, how pictures and reviews are written, the shape of the body, the narration every result carries, and the options a search may carry."
+description: "Read before researching any question on the web for someone, or before writing a research result: that a research runs only through the research runner's research/run tool and its document only past a review it did not write, what each kind of question (news, development and technology, AI models and hardware, prices, places, economy and markets and the rest) checks and attaches, how pictures and reviews are written, the shape of the body, the narration every result carries, and the options a search may carry."
 bundle: worker
 ---
 
 # Search kinds and options
 
-- This rulebook sets what a search checks and attaches by kind of question, how it writes its
-  pictures and reviews, the shape of its body, the narration every result carries, and the options
-  any search may carry. It is appended to the search runner's prompt.
+- This rulebook sets how a research runs, what a search checks and attaches by kind of question,
+  how it writes its pictures and reviews, the shape of its body, the narration every result carries,
+  and the options any search may carry. It is appended to the search runner's prompt.
 - A question of more than one kind takes the rules of each.
 - Products are set by `bmo-research-products`, restaurants and delivery by `bmo-research-restaurants`,
   investment strategies and stock picks by `bmo-research-investment`, study material by
   `bmo-research-study-material` and a deep dive by `bmo-research-deep-dives`.
 - **No kind here sets a `RULE:` line.** `bmo-research-restaurants` alone names a filtering rule and
   decides which searches carry one.
+
+## How a research runs
+
+- **A research runs only through the research runner, asked with `research/run`.** What comes back
+  to the room that asked is what that runner gives and nothing else gives: a reviewed document page,
+  its narration spoken at the page's head, and the page's share link. A research asked any other
+  way — a role, a queue job, a subagent, a plain session of searching — files no document, speaks no
+  briefing and opens no link.
+- **A document is filed only past a review it did not write.** The session that wrote a document
+  never reviews it: before the document is filed, a separate review session reads it against the
+  task it was asked with, opens the sources it cites to settle what its own words do not, and faults
+  every part of the question left unanswered, every figure with no date or as-of time beside it, and
+  everything left standing as known that could not be confirmed. The reviewer rewrites nothing: each
+  fault sends the whole document back to its writer, which answers with the document rewritten whole.
 
 ## By kind
 

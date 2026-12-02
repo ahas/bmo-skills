@@ -124,7 +124,7 @@ brief` stand there as not served yet.
 | `bmo-research-deep-dives` | `web_fetch` | the web tools of the tool host's `web` namespace | `bmo-research-routine`, `bmo-research-kinds` |
 | `bmo-research-economy-brief` | | | `bmo-research-kinds`, `bmo-research-investment`, `bmo-research-routine`, `bmo-docs-plain-writing` |
 | `bmo-research-investment` | the site tools the task's catalogue lists | the web tools of the tool host's `web` namespace | `bmo-research-kinds` |
-| `bmo-research-kinds` | `eye/see`; `web_fetch` and the site tools the task's catalogue lists; the voice that speaks the narration | bmo-eye; the web tools of the tool host's `web` namespace; bmo-voice | `bmo-research-products`, `bmo-research-restaurants`, `bmo-research-investment`, `bmo-research-study-material`, `bmo-research-deep-dives` |
+| `bmo-research-kinds` | `eye/see`; `web_fetch` and the site tools the task's catalogue lists; the voice that speaks the narration; `research/run`, the one way a research runs | bmo-eye; the web tools of the tool host's `web` namespace; bmo-voice; bmo-research | `bmo-research-products`, `bmo-research-restaurants`, `bmo-research-investment`, `bmo-research-study-material`, `bmo-research-deep-dives` |
 | `bmo-research-products` | `web_fetch` and the site tools the task's catalogue lists; the chat agent's answer-shape rulebook | the web tools of the tool host's `web` namespace; bmo-agency | `bmo-research-kinds`, `bmo-docs-plain-writing` |
 | `bmo-research-references` | | the drawing service reads the dossier | |
 | `bmo-research-restaurants` | `eye/see`; the asker's own rule, through `research/rulebook` in a run and `research/skill` elsewhere | bmo-eye; bmo-research | `bmo-research-kinds` |
@@ -147,8 +147,9 @@ The skills keep these exactly as written, since another unit reads them as writt
   what」 says.
 - **The names and the sections bmo-research composes a run of:** every research skill's name as its
   `prompts/runner.toml` names it; each heading it cuts a skill at, `Whether this rulebook applies at all` in
-  every research skill but `bmo-research-kinds` and `bmo-research-references`, `The narration` in
-  `bmo-research-kinds` and `The review` in `bmo-research-deep-dives`; the structure lines a result writes
+  every research skill but `bmo-research-kinds` and `bmo-research-references`, `The narration` and
+  `The shape of the body` in `bmo-research-kinds` and `The review` in `bmo-research-deep-dives`; the
+  structure lines a result writes
   (`ANSWERED:`, `TITLE:`, `RULE:`, `VERDICT:`, `SECTION:`, `UNCONFIRMED:` and the rest), which its document
   reader matches; and the line `THE ASKER'S OWN RULE:` its skill readers answer a person's own rule under,
   which `bmo-research-restaurants` names.
