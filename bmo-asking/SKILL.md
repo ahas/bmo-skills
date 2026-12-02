@@ -1,7 +1,7 @@
 ---
 name: "bmo-asking"
 bundle: worker
-version: "2.3.0"
+version: "2.4.0"
 description: "How a job asks: a choice between two options or more, each genuinely open to doubt, that is not the job's goes to its supervisor with bmo job ask — never whether to do a thing, and never a recommendation that does nothing — and the supervisor settles it or puts it to the owner; and a document for the owner to read or approve filed in the deployment's 아티팩트. Use before asking anything and before handing the owner any document."
 ---
 
@@ -85,12 +85,12 @@ description: "How a job asks: a choice between two options or more, each genuine
   passes, the question is the owner's. Where the supervisor does not take it up within it — its notice let go
   untaken, or the turn that took it ended with no word on it — the command wakes the supervisor again and says so
   on stderr. Only a question put to the owner with no recommendation can wait past his minute, on his answer. You
-  go on waiting. Since your run waits holding its checkout's lock
+  go on waiting on the command's notice. Since your run waits holding its checkout's lock
   the whole while, ask only what you need.
-- **The Bash tool waits for the command however long it runs,** as long as the call names no
-  `timeout` or names the largest, 2147483647 ms, which the tool hook asks of this command. Where the
-  call does run in the background, wait for it to end — the tool tells you when the task finishes, and
-  until then read its output one read to a call — and read what it printed before doing anything else.
+- **The ask runs alongside the turn that asked it.** `bmo job ask` waits for an answer, so the shell hook puts
+  the call into the background as it is written and the command waits there. The standing rule 「While a command
+  runs alongside」 says how the job goes on from there; the answer is what the command printed, read once its
+  notice has woken the job in this same session, and nothing the answer settles is done before that.
 
 ## A document for him to read
 
