@@ -1,6 +1,6 @@
 ---
 name: bmo-research-deep-dives
-description: "Read before a deep dive, a research at the thorough or exhaustive depth, whatever its question: how it frames its question toward a judgement, reads a made thing's maker before anyone writing about it, takes the maker's figures as the baseline, what its document holds, and the review its page is given."
+description: "Read before a deep dive, a research at the thorough or exhaustive depth, whatever its question: how it frames the question, reads the maker first, and reviews its page."
 bundle: worker
 ---
 

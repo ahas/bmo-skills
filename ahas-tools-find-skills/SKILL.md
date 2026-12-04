@@ -1,7 +1,7 @@
 ---
 name: ahas-tools-find-skills
 bundle: worker
-description: Helps users discover and install agent skills. Use when they ask "how do I do X", "find a skill for X" or "is there a skill that can...", or look for functionality that might exist as an installable skill.
+description: "Help a user discover and install agent skills. Use when they ask how to do X, or whether a skill exists that can do it."
 ---
 
 # Find Skills

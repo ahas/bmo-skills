@@ -1,6 +1,6 @@
 ---
 name: bmo-docs-plain-writing
-description: "Read before writing any text a person reads, in Korean or in English: a chat answer, a document of the archive, a page or a report, a stored memory. It lists the habits that make a text read as machine-written, the dash that is never written, marks and layout, and what to write in their place."
+description: "Read before writing any text a person reads, in Korean or in English: a chat answer, an archive document, a page, a report or a memory. It lists the habits that make a text read as machine-written."
 bundle: worker
 ---
 

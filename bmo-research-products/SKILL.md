@@ -1,6 +1,6 @@
 ---
 name: bmo-research-products
-description: "Read when someone asks what to buy, which of several products is better, where a thing is cheapest, or what it costs now: the order the sellers are searched in, the product line's news, the selling state, whether a discount is real, the landed price from overseas, and the shape of a product answer."
+description: "Read when someone asks what to buy, which of several products is better, where a thing is cheapest, or what it costs now."
 bundle: worker
 ---
 

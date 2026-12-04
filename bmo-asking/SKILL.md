@@ -2,7 +2,7 @@
 name: "bmo-asking"
 bundle: worker
 version: "2.4.0"
-description: "How a job asks: a choice between two options or more, each genuinely open to doubt, that is not the job's goes to its supervisor with bmo job ask — never whether to do a thing, and never a recommendation that does nothing — and the supervisor settles it or puts it to the owner; and a document for the owner to read or approve filed in the deployment's 아티팩트. Use before asking anything and before handing the owner any document."
+description: "How a job asks: a real choice between genuinely open options goes to its supervisor with bmo job ask, and a document for the owner is filed in the deployment's 아티팩트. Use before asking anything or handing the owner any document."
 ---
 
 # Asking

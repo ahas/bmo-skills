@@ -1,6 +1,6 @@
 ---
 name: bmo-research-references
-description: "Read when gathering reference pictures for a drawing of a subject (a character, a person, a place, an object, a style or a work) into a reference dossier: the dossier's JSON fields, which sources and candidates count, and how each licence is recorded."
+description: "Read when gathering reference pictures for a drawing of a subject into a reference dossier: the dossier's fields, which sources count, and how each licence is recorded."
 bundle: worker
 ---
 

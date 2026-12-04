@@ -2,7 +2,7 @@
 name: "bmo-beyond-the-checkout"
 bundle: worker
 version: "1.1.0"
-description: "What a job owns and where it may write once the work reaches past its own checkout: another repository, another worker's checkout, the infrastructure a service stands on (a public name, DNS record, proxy host, port, firewall opening, unit), or host work no repository's service owns. Use before the first change made outside the checkout the job runs in."
+description: "What a job owns and where it may write once the work reaches past its own checkout: another repository or worker's checkout, a service's infrastructure, host work. Use before the first change outside the checkout."
 ---
 
 # Beyond the checkout

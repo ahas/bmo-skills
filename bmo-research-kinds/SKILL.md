@@ -1,6 +1,6 @@
 ---
 name: bmo-research-kinds
-description: "Read before researching any question on the web for someone, or before writing a research result: that a research runs only through the research runner's research/run tool and its document only past a review it did not write, what each kind of question (news, development and technology, AI models and hardware, prices, places, economy and markets and the rest) checks and attaches, how pictures and reviews are written, the shape of the body, the narration every result carries, and the options a search may carry."
+description: "Read before researching any question on the web for someone, or before writing a research result: how a run goes through the research runner, what each kind of question checks, and the shape and narration of the result."
 bundle: worker
 ---
 

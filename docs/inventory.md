@@ -169,7 +169,7 @@ table. A test name holding a Korean word takes the English for it as its functio
 | a skill copied from elsewhere keeps its origin and licence beside it | `bmo-docs-eli5` | |
 
 Beside them, the repository's own checks hold the rest of `format.md`: every name's scope and category, every
-skill's description, the manifest's name, every file of a skill named by its
+skill's description one line within its cap, the manifest's name, every file of a skill named by its
 `SKILL.md` and every file it names there, every skill a skill names, and no personal value by its shape.
 
 ### Left to the units that own the mechanism

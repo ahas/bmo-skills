@@ -2,7 +2,7 @@
 name: "bmo-closing-a-job"
 bundle: worker
 version: "1.8.0"
-description: "How a job ends: the design sweep of a screen it changed, the steps a testbed declaration it changed may declare, the commit and the close, the item marked done or held, what a 미결 strand may carry and what the report says of work beyond the item, checking the work by machine instead of asking the owner, and the three-part report. Use before the first commit of a job's change, and again before writing its report."
+description: "How a job ends: the commit and the close, the item marked done or held, what a 미결 strand may carry, and the three-part report. Use before the first commit of a job's change, and again before writing its report."
 ---
 
 # Closing a job

@@ -2,7 +2,7 @@
 name: "ahas-video-shotcraft"
 bundle: producer
 version: "1.0.0"
-description: "How a job makes a video with the video-shotcraft studio (Remotion): where the studio stands, how it is set up on a machine, how a render takes the card, what is checked before the file goes out, and the licence lines the studio's own files draw. Use before the first step of any item that produces a video or edits one."
+description: "How a job makes a video with the video-shotcraft studio (Remotion): setup, the GPU render, what is checked before the file goes out, and the licence lines. Use before the first step of any item that produces or edits a video."
 ---
 
 # Making a video with the studio

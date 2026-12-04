@@ -1,6 +1,6 @@
 ---
 name: bmo-research-security-advisories
-description: "Read when a question names a vulnerability, a CVE or a vendor's security advisory, or asks whether software the platform runs is affected by a flaw: what is read, the exposure verdict, the vendor's fix, the patch procedure, and what the document never holds."
+description: "Read when a question names a vulnerability, a CVE or a vendor's security advisory, or asks whether software the platform runs is affected by a flaw: the exposure verdict and the vendor's fix."
 bundle: worker
 ---
 

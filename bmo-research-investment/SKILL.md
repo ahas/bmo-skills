@@ -1,6 +1,6 @@
 ---
 name: bmo-research-investment
-description: "Read when someone asks where to put money: an investment strategy, what to hold now, whether to buy bonds, gold or dollars, which stocks will rise, or a market forecast: the strategy frames, the short and long views, the market figures, company analysis, whether news is already priced in, entry and exit, and the answer's shape."
+description: "Read when someone asks where to put money: an investment strategy, what to hold now, whether to buy bonds, gold or dollars, or a market forecast."
 bundle: worker
 ---
 

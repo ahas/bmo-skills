@@ -1,6 +1,6 @@
 ---
 name: bmo-research-economy-brief
-description: "Read when asked for a brief of a day's or a span's economic or market news, or for the day's economic figures gathered into one document: what is read, how each item and its figures are written, and the table a later system reads."
+description: "Read when asked for a brief of a day's or a span's economic or market news, or for the day's economic figures gathered into one document."
 bundle: worker
 ---
 

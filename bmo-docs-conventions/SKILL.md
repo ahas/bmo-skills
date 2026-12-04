@@ -2,7 +2,7 @@
 name: "bmo-docs-conventions"
 bundle: coder
 version: "1.7.0"
-description: "Where and how to record new information in a repository (working rules and whose they are, design, follow-up tasks, technical facts, progress), the language and shape of a document, and what a document or a code comment must never carry. Use when leaving a note, documenting a design, writing a comment, storing something you learned, cleaning up documentation, or whenever a document is about to carry a change record, a source location, or a pasted snippet."
+description: "Where and how to record new information in a repository, the language and shape of a document, and what a document or code comment must never carry. Use when leaving a note, documenting a design, or cleaning up documentation."
 ---
 
 # Documentation Conventions — What Goes Where

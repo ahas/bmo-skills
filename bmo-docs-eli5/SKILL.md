@@ -1,7 +1,7 @@
 ---
 name: bmo-docs-eli5
 bundle: worker
-description: Explain a topic like I'm a 5 year old. Use when the user types /bmo-docs-eli5 <topic> or asks for a dead-simple picture explainer of how something works.
+description: "Explain a topic like I'm a 5 year old. Use when the user types /bmo-docs-eli5 <topic> or asks for a dead-simple picture explainer of how something works."
 license: MIT — the eli5 plugin 1.0.0 by Thariq Shihipar, from Anthropic's claude-community marketplace (github.com/anthropics/claude-plugins-community, eli5/skills/eli5)
 ---
 

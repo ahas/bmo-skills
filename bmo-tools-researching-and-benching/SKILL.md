@@ -2,7 +2,7 @@
 name: "bmo-tools-researching-and-benching"
 bundle: worker
 version: "1.2.1"
-description: "How a job researches, benches or tunes something the lab runs — an engine, a model, a library, a card, a setting: the maker's own material first, then what the lab can do with it, then measurement; every option tried until none the job can try is left, with none handed back to the owner and no interim report; one final document in the deployment's 아티팩트, reported once its narration is spoken; and the bench lock released before the report. Use before the first step of any item that measures, compares, tunes or researches something to run on the lab's machines."
+description: "How a job researches, benches or tunes something the lab runs: the maker's material first, every option tried, one final document in the deployment's 아티팩트. Use before the first step of any item that measures, compares, tunes or researches."
 ---
 
 # Researching and benching

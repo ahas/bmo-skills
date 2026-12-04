@@ -1,6 +1,6 @@
 ---
 name: bmo-research-routine
-description: "Read when researching, measuring or reporting on a thing somebody made (a model, an engine, a library, a tool, a dataset, a service, a recipe for running one) or a claim about one, a job re-measuring a maker's figures on the lab's own machines among them: the three shapes a report takes, its opening, its skeleton, the line saying when and from what it was researched, the mark every figure carries, how a measurement is run and kept, and how a report ends."
+description: "Read when researching, measuring or reporting on a thing somebody made — a model, engine, library, tool, dataset or service — or a claim about one, on the lab's machines among them."
 bundle: worker
 ---
 

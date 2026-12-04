@@ -53,7 +53,7 @@ the skill's rules, read whole when the skill is loaded.
 | Key | Required | Meaning |
 |---|---|---|
 | `name` | yes | The skill's name, equal to its folder's name; consumers call it by this name |
-| `description` | yes | When the skill is read: the situation it is for and what it covers. It is what an agent sees before loading the skill, so it names the situation rather than summarising the rules |
+| `description` | yes | When the skill is read, in one line of at most 240 characters: the situation it is for and what it covers. It is what an agent sees before loading the skill and what the listing every worker and coder request carries, so it names the situation rather than summarising the rules, and keeps any word that triggers the read |
 | `bundle` | yes | Which consumers receive the skill (「Bundles」 below): `worker`, `coder`, `producer` or `project` |
 | `version` | no | The skill's own version, in semantic versioning, raised when its rules change |
 | `license` | only for a skill copied from elsewhere | The licence and the origin: the maker, the package and the place it was copied from. A skill written here carries none |

@@ -2,7 +2,7 @@
 name: "bmo-open-source-audit"
 bundle: coder
 version: "1.1.0"
-description: "What a public BMO repository must never carry and how to check before a commit, a push or a repository going public: secrets, personal data, internal addresses, the names of the owner's other projects and machines, and any runtime default that would send an outside user's machine to the owner's own hosts, read from a private list kept outside every repository. Use before committing in any public BMO repository, before changing a repository's visibility, when writing tests, fixtures, docs or examples that need a sample value, when adding a default address, an installer, an updater or a download, and when a scan finds a hit."
+description: "What a public BMO repository must never carry and how to check before a commit, a push or going public. Use before committing in a public repository, changing its visibility, writing sample values, or adding defaults and downloads."
 ---
 
 # Open-source audit

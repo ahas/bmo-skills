@@ -2,7 +2,7 @@
 name: "ahas-video-code-rendered"
 bundle: producer
 version: "1.0.0"
-description: "How to make a video as code, in which every frame is a pure function of time: a treatment and style bible first, timing data measured from the audio, one module per scene, an agent that looks at its own frames, a contact-sheet review loop, parallel scene authors under a written guide, and an offline render with motion blur. Read beside ahas-video-shotcraft for any video that should look authored rather than templated."
+description: "How to make a video as code, every frame a pure function of time: a style bible first, timing measured from the audio, one module per scene, a contact-sheet review loop. Read beside ahas-video-shotcraft."
 ---
 
 # Making a video as code

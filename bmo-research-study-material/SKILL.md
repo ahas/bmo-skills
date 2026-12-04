@@ -1,6 +1,6 @@
 ---
 name: bmo-research-study-material
-description: "Read when someone asks to be taught a subject (study material, a textbook, lecture notes, a course to learn from) or a research's result shape is learning: the head, the heading levels, the frame its chapters are drawn from, and what the material carries."
+description: "Read when someone asks to be taught a subject — study material, a textbook, lecture notes, a course — or a research's result shape is learning."
 bundle: worker
 ---
 

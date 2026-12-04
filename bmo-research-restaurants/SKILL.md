@@ -1,6 +1,6 @@
 ---
 name: bmo-research-restaurants
-description: "Read when someone asks where or what to eat, for a restaurant or a delivery recommendation, or for good places to eat nearby: whose rule filters the places (the asker's own restaurant rule, else the default rule), how many places and how they are picked, the delivery checks, and the menu, pictures and reviews each place carries."
+description: "Read when someone asks where or what to eat, for a restaurant or delivery recommendation, or for good places nearby: whose rule filters, how places are picked, and the delivery checks."
 bundle: worker
 ---
 

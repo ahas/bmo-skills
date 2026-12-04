@@ -11,6 +11,9 @@ use support::{ROOT, files_under, front_matter, holds, read, skill, skill_names};
 /// The categories a skill's name takes after its scope (`docs/format.md`, 「Names」).
 const CATEGORIES: [&str; 6] = ["code", "ux", "docs", "tools", "video", "research"];
 
+/// The cap a description holds to, in characters (`docs/format.md`, 「`SKILL.md`」).
+const DESCRIPTION_MAX_CHARS: usize = 240;
+
 #[test]
 fn every_skill_name_opens_with_its_scope_then_its_category() {
   for name in skill_names() {
@@ -32,6 +35,22 @@ fn every_skill_says_when_it_is_read() {
   for name in skill_names() {
     let description = front_matter(&name).description.unwrap_or_default();
     assert!(!description.trim().is_empty(), "{name} has no description");
+  }
+}
+
+#[test]
+fn every_description_is_one_line_within_its_cap() {
+  for name in skill_names() {
+    let description = front_matter(&name).description.unwrap_or_default();
+    assert!(
+      !description.contains('\n'),
+      "{name}'s description spans lines; it is one line of when the skill is read"
+    );
+    let chars = description.chars().count();
+    assert!(
+      chars <= DESCRIPTION_MAX_CHARS,
+      "{name}'s description runs to {chars} characters, over the {DESCRIPTION_MAX_CHARS}-character cap"
+    );
   }
 }
 
