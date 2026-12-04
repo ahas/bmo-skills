@@ -7,170 +7,30 @@ use crate::support;
 use support::{holds, lacks, skill, skill_flat};
 
 #[test]
-fn makes_the_checking_the_jobs_own_work() {
-  holds(
-    "bmo-closing-a-job",
-    &skill_flat("bmo-closing-a-job"),
-    &[
-      "Verifying your own work is your own work.",
-      "the work is not done",
-      "go and check it here",
-    ],
-  );
-}
-
-#[test]
-fn closes_a_job_by_handing_its_commit_over_after_the_whole_suite_where_the_change_reaches_it() {
+fn closes_a_job_on_the_review_s_turn_and_checks_the_work_by_machine() {
   let closing = skill_flat("bmo-closing-a-job");
+
   holds(
     "bmo-closing-a-job",
     &closing,
     &[
-      "where your change reaches what the whole suite runs, the close runs the suite once, at the end",
-      "you may skip it, the judgement is yours, and the report says in one line why it was skipped",
-      "A passing close hands your commit over as waiting to go live; you do not deploy",
-      "Say in the report that a commit is waiting to go live",
-      "A failing suite is yours to mend in this same job",
+      "The close is a turn the review hands you",
+      "it runs no suite",
+      "You never deploy",
+      "Verifying your work is yours",
+      "never by reading a screenshot",
+      "Nothing a check could settle is reported unchecked",
+      "Closing without it is the ordinary ending",
+      "No job raises a row.",
+      "Left never proposes, suggests or defers an improvement",
+      "load `ahas-ux-design-rules` again at the end",
+      "it declares no check step the testbed already runs",
     ],
   );
   lacks(
     "bmo-closing-a-job",
     &closing,
-    &["put the change live", "the deploy job", "scripts/suite-deploy.ts"],
-  );
-}
-
-#[test]
-fn excuses_only_what_no_machine_can_reach_and_still_demands_an_account_of_it() {
-  holds(
-    "bmo-closing-a-job",
-    &skill_flat("bmo-closing-a-job"),
-    &[
-      "what no machine can reach",
-      "you write what you did check and what exactly is beyond a machine and why",
-      "The only thing that excuses a check left undone is what no machine can reach",
-    ],
-  );
-}
-
-#[test]
-fn reports_nothing_unchecked_that_a_check_could_settle_and_names_only_what_is_beyond_reach() {
-  holds(
-    "bmo-closing-a-job",
-    &skill_flat("bmo-closing-a-job"),
-    &[
-      "Nothing a check could settle is reported as unchecked.",
-      "check first, in the maker's own material, the code, the issues and pull requests, and a real run",
-      "Only what no job can reach now",
-      "Left lists only the rows this job raised, by number, a fact the next reader needs, and what no job can reach now",
-    ],
-  );
-}
-
-#[test]
-fn keeps_a_task_handed_to_the_owner_out_of_the_unfinished_note() {
-  holds(
-    "bmo-closing-a-job",
-    &skill_flat("bmo-closing-a-job"),
-    &["is work somebody has to pick up next, never a task handed to"],
-  );
-}
-
-#[test]
-fn makes_closing_with_no_unfinished_note_the_ordinary_ending_rather_than_a_blank_field() {
-  holds(
-    "bmo-closing-a-job",
-    &skill_flat("bmo-closing-a-job"),
-    &[
-      "Closing without it is the ordinary ending and the good one",
-      "never a record of what you merely did not do",
-    ],
-  );
-}
-
-#[test]
-fn keeps_a_row_from_becoming_the_other_way_out_of_finishing_it() {
-  holds(
-    "bmo-closing-a-job",
-    &skill_flat("bmo-closing-a-job"),
-    &[
-      "a row is not the other way out",
-      "a row a job raises is a second run, and one its labels do not let start unattended waits as a draft for the owner's approval",
-      "raising one to be rid of something only moves the same work into a second run",
-      "finishing it here is cheaper than the row, the approval and the second run put together",
-    ],
-  );
-}
-
-#[test]
-fn raises_a_row_only_for_a_defect_and_says_a_missing_feature_in_the_report() {
-  holds(
-    "bmo-closing-a-job",
-    &skill_flat("bmo-closing-a-job"),
-    &[
-      "A row is for a defect on its own: something broken now in another part of the machine the item never touched",
-      "A next step, a feature still missing, a part of the same undertaking nobody asked for yet, or an improvement beyond the item is no row",
-      "it is said once in the report's Left part as a fact",
-      "or a defect you found beyond the item, as the paragraph on structural fixes above bounds it",
-    ],
-  );
-}
-
-#[test]
-fn keeps_a_structural_fix_the_work_needs_inside_the_job_and_leaves_only_what_it_cannot_reach() {
-  holds(
-    "bmo-closing-a-job",
-    &skill_flat("bmo-closing-a-job"),
-    &[
-      "A structural fix the work needs is never left behind, as a note or as a row.",
-      "a defect on the same code path as your own change",
-      "is yours to design, implement and test inside this job",
-      "\"it needs a design of its own\" or \"it is a larger change\" is not a reason to stop short of it",
-      "--unfinished is for work this job's hands could not reach: what only",
-      "can give — a password or an account of his that no saved secret holds, a judgement of his own taste, a change to STRUCTURE.md",
-    ],
-  );
-}
-
-#[test]
-fn leaves_no_improvement_behind_as_a_proposal_and_names_what_only_the_owner_can_give() {
-  holds(
-    "bmo-closing-a-job",
-    &skill_flat("bmo-closing-a-job"),
-    &[
-      "the report's Left part is never a list of improvements or proposals",
-      "The closing refuses a Left part, and a",
-      "strand, that proposes, suggests or defers an improvement",
-      "An improvement is never anybody's strand",
-    ],
-  );
-}
-
-#[test]
-fn sends_the_job_to_finish_it_in_the_same_pass_or_to_raise_a_row_instead_of_writing_a_note() {
-  holds(
-    "bmo-closing-a-job",
-    &skill_flat("bmo-closing-a-job"),
-    &[
-      "If the same pass finishes it, do it and write nothing",
-      "raise it as its own row on your own judgement instead of leaving it as a note",
-    ],
-  );
-}
-
-#[test]
-fn sends_a_job_that_changed_a_screen_back_through_the_design_rules_before_it_closes() {
-  holds(
-    "bmo-closing-a-job",
-    &skill_flat("bmo-closing-a-job"),
-    &[
-      "sweep it against",
-      "design rules before you close",
-      "where it changed none, skip this paragraph whole",
-      "load the skill again at the end",
-      "fix what the sweep finds in this same pass",
-      "write the sweep into the report under Checked",
-    ],
+    &["the close runs the suite once", "put the change live", "the deploy job", "STRUCTURE.md"],
   );
 }
 
