@@ -40,8 +40,7 @@ repeats the testbed is taken out in the same change.
 - An item the owner wound down or stopped (its added words open with [멈춤 요청]; it reads 재개 대기 or 중지) is
   never closed: `bmo todo --stop-here <id> --report '<what is finished and where the next run picks up>'`.
 - Told in words to stop short: `bmo todo --stop-here <id> --why '<reason>' [--after <item> | --after-deploy
-  <item or commit>] --report '<…>'`. A work order's further work is a step of the same order:
-  `bmo work-order --todo <id> --add '<title>' --instruction '<instruction>'`. A job never takes a hold off.
+  <item or commit>] --report '<…>'`. A job never takes a hold off.
 - `--report` is the same account as your answer, in its language and whole; `--unfinished` is in that language
   too, `--why` is English, and the strand marks below stay as written.
 
