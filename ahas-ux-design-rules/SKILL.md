@@ -1,7 +1,7 @@
 ---
 name: "ahas-ux-design-rules"
 bundle: coder
-version: "1.21.0"
+version: "1.22.0"
 description: "The owner's design rules for every user interface a worker builds, restyles or reviews: the stack and component choice, type, contrast and spacing, layout, forms, states and motion, notices and indicators, controls and bars, tables and lists, navigators, search, overlays, the back gesture, mobile, and UI wording. Use before the first edit of any screen, when reviewing one, and again before the work on a screen is closed, to sweep what the change touched against these rules."
 ---
 
@@ -104,8 +104,9 @@ The owner's rules; every one binds. A rule that does not fit a screen is reporte
 Read the area files the work reaches before the first edit, and again for the sweep.
 
 - `layout.md` — page layout and content width, scrolling, tab bars, view switches, toolbars and top bars.
-- `controls.md` — forms, buttons and menus, search: where a submit button stands, asking before changes are
-  thrown away, a select whose list searches.
+- `controls.md` — forms, buttons and menus, search: where a field's description and error stand, where a
+  submit button stands, asking before changes are thrown away, how wide a dropped list is, a select whose
+  list searches.
 - `notices.md` — messages, notices, confirmations and always-visible indicators.
 - `lists.md` — tables, list items, reordering and choosing, navigators, conversations.
 - `floating.md` — modals, drawers, popovers, sheets, tooltips and Back.
@@ -137,5 +138,8 @@ Read the area files the work reaches before the first edit, and again for the sw
 - The common word is written, Sino-Korean or loanword included ('위치', '툴바', '빌트인'), never a purified
   coinage; no English inside Korean text but identifiers, commands, file and product names. Read
   `bmo-ux-wording` before writing Korean text.
+- A running sentence, the words under a field among them, breaks its lines between words, never
+  inside a Korean word; a string with no space in it, an address or a path, still breaks inside its
+  box rather than run past it. It is set once in the base stylesheet, never per screen.
 - No sentence introducing what a screen is; guidance only in an empty or error state, in one line. A screen
   never explains its own internals or fallbacks.

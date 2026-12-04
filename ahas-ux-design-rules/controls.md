@@ -11,6 +11,22 @@ every screen answers to and the sweep.
   2. The field takes the rest of the row.
   3. Every row of the form uses that one column width, so the fields start on one line down the
      form.
+- A field's description stands under its control, never between its label and its control.
+  1. Fields standing side by side therefore start their controls on one line, whether each has a
+     description or not, and a button beside a field lines up with the control, never with the
+     words under it.
+  2. A description is written only where the label does not already say it: a shape the value must
+     take, a limit, what an empty value does, what a change sets off. A sentence that says the label
+     again in more words is not written.
+  3. A field's error stands in its description's place, 8px under the control, and the description
+     is not shown while the error stands. A field without a description shows its error in the same
+     place. Nothing but these stands between a control and the field below it.
+  4. A hint in the label's own row is a word or a figure (`선택`, `12/200`); anything longer is a
+     description.
+  5. It is set once, in the shared field; no screen places a field's words or its error itself.
+  - Wrong: 역할 and 모델 side by side, 모델 carrying '고르지 않으면 역할에 맞는 에이전트가 맡습니다'
+    between its label and its select, so its select stands a line lower than 역할's.
+  - Right: both selects on one line, the sentence under 모델's select.
 - A text box that shares a row with anything else must be allowed to shrink with the row: its
   default width is, on a narrow screen, wider than the whole row and pushes what stands beside it
   off the edge.
@@ -164,18 +180,29 @@ every screen answers to and the sweep.
   by an underline.
 - Buttons of one group each take their own content's width with the same inner padding, so the group
   reads even; none is stretched to fill a share of the row, and none is narrower than its content.
-- A dropdown must be its content's own width — at least as wide as its longest item, so no item is
-  cut — capped at the screen less a small gutter each side, so it is never wider than the screen.
-  1. Only a control that shows the value it drops for — a select, an input with a list — floors that
-     width, at its own, so the list lines up under what it replaces. Nothing else does: not the
-     button a menu drops from, whose width says nothing of the menu's content; not the fixed minimum
-     a component library gives every menu; never a minimum of "fit content". The first two leave a
-     short menu standing half empty, and the last, since a minimum always beats a maximum, runs the
-     list off a narrow screen.
+- A list that drops for a value a control shows, a select or an input with a list, is exactly as
+  wide as that control, so it lines up under what it replaces.
+  1. A choice's name and the line under it are one line each; past the list's width each is cut
+     with an ellipsis at its end. A control that chooses is given the width its names need, the
+     field's row in a form, its longest name in a toolbar, so a name is cut only where the screen
+     itself runs short.
+  2. The line under a choice's name stands only where the name alone does not tell it from another
+     choice: on choices whose name another choice of the list shares. A line that describes a choice
+     whose name is its own is not shown.
+  3. It is set once, in the shared select; no screen widens its list or shows a line under a name
+     itself.
+  - Wrong: a select of roles whose list runs half the screen wide because every role carries a
+    sentence about itself.
+- A menu dropped from a button or a pointer is its content's own width: at least as wide as its
+  longest item, so no item is cut, capped at the screen less a small gutter each side.
+  1. Nothing floors that width: not the button it drops from, whose width says nothing of the menu's
+     content; not the fixed minimum a component library gives every menu; never a minimum of "fit
+     content". The first two leave a short menu standing half empty, and the last, since a minimum
+     always beats a maximum, runs the list off a narrow screen.
   2. A column an item reserves for a check, a key or a submenu arrow takes no room, gap included,
      on a row where it holds nothing.
   3. Past the cap the items scroll horizontally together, uncut; none ends in an ellipsis.
-  4. The rule is set once for every select, dropdown menu and context menu, not per screen.
+  4. The rule is set once for every dropdown menu and context menu, not per screen.
 - Only one context menu may stand at a time. Pressing for a menu elsewhere closes the open one first.
 - A dropdown or popover must be aligned to an edge of the button that opened it.
 - A button that floats over a scrolling list — one fixed to a corner of the screen above the
@@ -218,7 +245,7 @@ every screen answers to and the sweep.
   3. The search field stands at the top of the opened list, above the choices, with its search icon
      leading. Opened by a pointer or a key, it takes the focus, so typing searches at once; opened by
      a finger, it does not, so the keyboard covers nothing until the field is pressed.
-  4. It matches every text a choice shows, its label and the line under it, through the shared
+  4. It matches every text a choice shows, its label and the line under it where it stands, through the shared
      search module, and marks the matched part where it stands. A group heading stays while any
      choice under it stays, and a separator stands only between groups that both stay.
   5. Its words are one set everywhere: the search placeholder, the line for nothing matched, and
