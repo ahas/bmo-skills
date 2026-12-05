@@ -57,7 +57,7 @@ guide.
 - When the fix shows the guide lacks the concept's word, add the term first, then fix the use.
 - Report every use the work fixed in the job's report under Checked: the screen, what it said, what the
   guide gives, and that the pack and the guide now agree.
-- A use the job cannot fix — on a screen outside its checkout, or a word only the owner can settle — is
+- A use the job cannot fix — on a screen outside its checkout, or a word only the platform's operator can settle — is
   named in the report with why. Where it is real work somebody must pick up, it goes into `--unfinished`
   or up as its own row.
 - Do not add a test or a check for the guide, and do not report a use the guide allows.
