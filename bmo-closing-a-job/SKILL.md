@@ -9,7 +9,7 @@ description: "How a job ends: the commit and the close, the item marked done or 
 
 ## A screen the job changed
 
-Where the job changed a screen, load `ahas-ux-design-rules` again at the end, sweep each screen you touched on
+Where the job changed a screen, load `bmo-ux-design-rules` again at the end, sweep each screen you touched on
 the running screen, fix what the sweep finds in the same pass, and write the sweep under Checked.
 
 ## A testbed declaration the job changed

@@ -16,17 +16,9 @@ readers did.
 
 ## Names
 
-- **A skill's name opens with its scope, `bmo` or `ahas`, then its category,** then the skill's own
-  words: lower-case words joined by dashes, as `ahas-code-clean` or `bmo-code-korean-out`. The scope
-  tells a skill that works in any harness from one tied to this system, and the category says what kind
-  of work it is for, so a listing falls into groups by itself and a reader knows both by the name alone.
-- **The scopes are these two,** and a skill takes the one its use calls for:
-
-| Scope | Holds |
-|---|---|
-| `bmo` | A skill that means something only where this system stands: a procedure of its own jobs, or work carried out through its commands, its archive, its services or its worker's texts |
-| `ahas` | A skill whose rules hold in any harness and any project without this system: the owner's own standards and the outside tools used anywhere. A line naming how this system carries out one of its rules leaves it `ahas` |
-
+- **A skill's name opens with `bmo`, then its category where it takes one,** then the skill's own words:
+  lower-case words joined by dashes, as `bmo-code-clean` or `bmo-code-korean-out`. The category says what kind of work the
+  skill is for, so a listing falls into groups by itself and a reader knows it by the name alone.
 - **The categories are these six,** and a skill takes the one its work belongs to:
 
 | Category | Holds |
@@ -38,12 +30,14 @@ readers did.
 | `video` | How a video is made: the studio it is made with, its shots and timing, the render and the frames checked before it goes out |
 | `research` | How a question is researched and its result written: which kind of request it is, what each kind reads, checks and attaches, and the shape and the words its document takes |
 
-- **An `ahas` skill always takes a category.** A `bmo` skill takes one where its work belongs to one of
-  them, and a procedure of this system's own jobs takes none: its words follow the scope, as
-  `bmo-closing-a-job`.
-- **A third scope or a seventh category is added here first,** with what it holds, and the structure
-  check's lists with it; a skill in a scope and category already here changes nothing outside its
-  folder.
+- **A skill whose rules hold in any harness and any project always takes a category:** a standard of
+  how the work is done, or an outside tool used anywhere. A line naming how this system carries out one
+  of its rules does not change that. A skill that means something only where this system stands, work
+  carried out through its commands, its archive, its services or its worker's texts, takes one where its
+  work belongs to one of them, and a procedure of this system's own jobs takes none: its words follow
+  `bmo`, as `bmo-closing-a-job`.
+- **A seventh category is added here first,** with what it holds; a skill in a category already here
+  changes nothing outside its folder.
 
 ## `SKILL.md`
 
@@ -82,7 +76,7 @@ Every bundle but `project` is placed as the `bmo-worker` plugin, so its skills a
   folder, saying when to read it. A file nothing names is never read.
 - **A skill names another skill by its name,** and every skill so named exists in this repository.
 
-## `ahas-ux-design-rules`
+## `bmo-ux-design-rules`
 
 - **Its core stays under 500 lines.** Loading the skill loads `SKILL.md` whole, so the rules every screen
   answers to stand there, and the detail of each area stands in an area file beside it.

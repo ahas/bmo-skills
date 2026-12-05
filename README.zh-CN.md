@@ -2,8 +2,8 @@
 
 # bmo-skills
 
-分发给作业工作者（job worker）的技能，以及负责交付它们的放置器（placer）。每个技能一个目录，目录名以作用域（`bmo`
-或 `ahas`）和类别开头。每个技能由一个 `SKILL.md` 及其引用的文件组成，front matter 中注明它属于哪个包：所有通用
+分发给作业工作者（job worker）的技能，以及负责交付它们的放置器（placer）。每个技能一个目录，目录名以 `bmo`
+和类别开头。每个技能由一个 `SKILL.md` 及其引用的文件组成，front matter 中注明它属于哪个包：所有通用
 作业工作者都会拿到的 `worker`，编码者的编码与设计运行拿到的 `coder`，制作者的视频运行拿到的 `producer`，以及某个
 仓库的检出自行保留的技能 `project`。本仓库本身不运行任何东西：由使用方的部署执行 `bmo-skills place`，把工作者插件
 按 Claude Code 的标准插件布局，或者把单个技能放进它自己的目录，写入使用方的目录树。
@@ -13,25 +13,18 @@
 | 目录 | 内容 |
 |---|---|
 | `.claude-plugin/` | `bmo-worker` 插件的清单，所有放置的包都写成这个插件 |
-| `ahas-code-boundaries/` | 一个变化点应归属何处、人工编辑的列表放在哪里，以及如何向基础库贡献 |
-| `ahas-code-clean/` | 重构中逐行处理的一轮，附原则以及 Rust 和 TypeScript 笔记 |
-| `ahas-code-design-patterns/` | 重构中结构层面的一轮，附模式目录 |
-| `ahas-code-refactoring/` | 重构中模块与函数层面的一轮，附重构目录和代码坏味道 |
-| `ahas-code-test-writing/` | 编写测试的规则 |
-| `ahas-docs-git/` | git 工作流、文档和变更日志的规则 |
-| `ahas-tools-find-skills/` | 在公开技能中为任务寻找合适的技能 |
-| `ahas-tools-playwright-cli/` | 操作浏览器并编写 Playwright 测试，附参考资料 |
-| `ahas-ux-design-rules/` | 适用于所有用户界面的设计规则，按领域划分 |
-| `ahas-ux-nuxt-style/` | Node.js、TypeScript 以及 Vue 或 Nuxt 项目的编码风格 |
-| `ahas-ux-nuxt-ui/` | 用 Nuxt UI 构建界面，附组件和布局参考 |
-| `ahas-video-code-rendered/` | 用代码制作视频，每一帧都是时间的函数，包括创意方案、实测时间、场景模块和离线渲染 |
-| `ahas-video-shotcraft/` | 用 video-shotcraft 工作室（Remotion）制作视频，从搭建到渲染以及许可声明 |
 | `bmo-asking/` | 向主管询问作业自己无法决定的事项，以及为所有者提交文档 |
 | `bmo-beyond-the-checkout/` | 当工作超出自身检出范围时，作业需要负责的事项 |
 | `bmo-closing-a-job/` | 作业如何结束：收尾、可以留下什么，以及报告 |
+| `bmo-code-boundaries/` | 一个变化点应归属何处、人工编辑的列表放在哪里，以及如何向基础库贡献 |
+| `bmo-code-clean/` | 重构中逐行处理的一轮，附原则以及 Rust 和 TypeScript 笔记 |
+| `bmo-code-design-patterns/` | 重构中结构层面的一轮，附模式目录 |
 | `bmo-code-korean-out/` | 从一批代码文件中移除韩语 |
+| `bmo-code-refactoring/` | 重构中模块与函数层面的一轮，附重构目录和代码坏味道 |
+| `bmo-code-test-writing/` | 编写测试的规则 |
 | `bmo-docs-conventions/` | 新信息应在仓库中记录在哪里、如何记录 |
 | `bmo-docs-eli5/` | 用图示把一个主题讲得尽可能简单 |
+| `bmo-docs-git/` | git 工作流、文档和变更日志的规则 |
 | `bmo-docs-plain-writing/` | 写任何给人读的文字，不让它读起来像机器写的 |
 | `bmo-open-source-audit/` | 公开仓库绝不能包含的内容，以及提交或发布前的检查 |
 | `bmo-research-deep-dives/` | 深度调研如何提出问题、先读制作方的资料，以及页面如何被审阅 |
@@ -44,8 +37,15 @@
 | `bmo-research-routine/` | 调研、测量并报告别人做出的东西 |
 | `bmo-research-security-advisories/` | 回答漏洞或安全公告：暴露情况、修复与补丁步骤 |
 | `bmo-research-study-material/` | 撰写教授一个主题的学习资料 |
+| `bmo-tools-find-skills/` | 在公开技能中为任务寻找合适的技能 |
+| `bmo-tools-playwright-cli/` | 操作浏览器并编写 Playwright 测试，附参考资料 |
 | `bmo-tools-researching-and-benching/` | 调研、基准测试或调优实验室运行的东西 |
+| `bmo-ux-design-rules/` | 适用于所有用户界面的设计规则，按领域划分 |
+| `bmo-ux-nuxt-style/` | Node.js、TypeScript 以及 Vue 或 Nuxt 项目的编码风格 |
+| `bmo-ux-nuxt-ui/` | 用 Nuxt UI 构建界面，附组件和布局参考 |
 | `bmo-ux-wording/` | 控制台 UI 用语指南放在哪里、如何添加术语以及如何修正用法 |
+| `bmo-video-code-rendered/` | 用代码制作视频，每一帧都是时间的函数，包括创意方案、实测时间、场景模块和离线渲染 |
+| `bmo-video-shotcraft/` | 用 video-shotcraft 工作室（Remotion）制作视频，从搭建到渲染以及许可声明 |
 | `bmo-warm-prefix/` | 修改运行中的会话作为缓存前缀保留的内容 |
 | `src/` | `bmo-skills` 放置器：读取、列出和放置技能 |
 | `tests/` | 放置器的测试，以及检查技能是否符合格式的测试 |

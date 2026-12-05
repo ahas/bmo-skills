@@ -38,7 +38,7 @@ description: "What a job owns and where it may write once the work reaches past 
 
 ## Reaching the infrastructure
 
-- **The estate is written down and you read it rather than remember it**: the owner's infrastructure repository, which the owner's standing rules name, its
+- **The estate is written down and you read it rather than remember it**: the platform's infrastructure repository, which the standing rules name, its
   `CLAUDE.md` first and then the document under its `docs/` that covers the area you are about to
   touch.
   - The machines and their names, how each is logged into, what a proxy host is actually made of,

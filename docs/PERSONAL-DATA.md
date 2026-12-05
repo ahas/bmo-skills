@@ -24,8 +24,8 @@ without a person, and a made-up line rather than a real one.
 
 ## The values allowed
 
-Two values stand as they are: `ahas`, the name this repository and its skill scope carry, and
-`dev@ahas.io`. No other person, account, machine or domain is allowed.
+Two values stand as they are: `ahas`, the handle of the platform's operator that the licence
+carries, and `dev@ahas.io`. No other person, account, machine or domain is allowed.
 
 ## The check
 

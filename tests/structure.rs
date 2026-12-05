@@ -8,25 +8,14 @@ use std::collections::BTreeSet;
 use std::path::Path;
 use support::{ROOT, files_under, front_matter, holds, read, skill, skill_names};
 
-/// The categories a skill's name takes after its scope (`docs/format.md`, 「Names」).
-const CATEGORIES: [&str; 6] = ["code", "ux", "docs", "tools", "video", "research"];
-
 /// The cap a description holds to, in characters (`docs/format.md`, 「`SKILL.md`」).
 const DESCRIPTION_MAX_CHARS: usize = 240;
 
 #[test]
-fn every_skill_name_opens_with_its_scope_then_its_category() {
+fn every_skill_name_opens_with_bmo_then_lower_case_words_joined_by_dashes() {
+  let shape = Regex::new(r"^bmo(?:-[a-z0-9]+)+$").expect("a name");
   for name in skill_names() {
-    let words: Vec<&str> = name.split('-').collect();
-    let opens = match words.as_slice() {
-      ["ahas", category, _, ..] => CATEGORIES.contains(category),
-      ["bmo", _, ..] => true,
-      _ => false,
-    };
-    assert!(
-      opens,
-      "{name} opens with neither `bmo-` nor `ahas-` and one of the categories {CATEGORIES:?}"
-    );
+    assert!(shape.is_match(&name), "{name} is not `bmo` and lower-case words joined by dashes");
   }
 }
 
@@ -106,13 +95,13 @@ fn every_skill_a_skill_names_is_there() {
 
 #[test]
 fn the_design_rules_keep_their_core_under_500_lines_and_name_every_area_file_beside_it() {
-  let core = skill("ahas-ux-design-rules");
+  let core = skill("bmo-ux-design-rules");
   assert!(core.lines().count() < 500, "the core is {} lines", core.lines().count());
-  holds("ahas-ux-design-rules", &core, &["## The rules by area"]);
+  holds("bmo-ux-design-rules", &core, &["## The rules by area"]);
 
   let entry = Regex::new(r"(?m)^- `([a-z-]+\.md)` — ").expect("an area entry");
   let entries: BTreeSet<String> = entry.captures_iter(&core).map(|found| found[1].to_owned()).collect();
-  let areas: BTreeSet<String> = files_under(&Path::new(ROOT).join("ahas-ux-design-rules"))
+  let areas: BTreeSet<String> = files_under(&Path::new(ROOT).join("bmo-ux-design-rules"))
     .iter()
     .map(|path| path.file_name().expect("a file name").to_string_lossy().into_owned())
     .filter(|file| file.ends_with(".md") && file != "SKILL.md")
@@ -122,8 +111,8 @@ fn the_design_rules_keep_their_core_under_500_lines_and_name_every_area_file_bes
   for area in &areas {
     holds(
       area,
-      &read(&format!("ahas-ux-design-rules/{area}")),
-      &["Part of the `ahas-ux-design-rules` skill"],
+      &read(&format!("bmo-ux-design-rules/{area}")),
+      &["Part of the `bmo-ux-design-rules` skill"],
     );
   }
 }

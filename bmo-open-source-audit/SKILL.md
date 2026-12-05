@@ -18,27 +18,28 @@ tests, fixtures, docs, commit messages, branch names or file names.
   handed to their consumer by path; a test uses an obvious stand-in (`test-token`), never a value copied from a
   real file.
 - **Personal data:** a real person's name, phone, address, mail address, chat id or account, other than the two
-  values each repository's personal-data check allows (the owner's handle and his one public mail address).
+  values each repository's personal-data check allows (the platform's operator's handle and one public mail
+  address).
   Samples are invented: a name such as One, a mail address at `example.com`, a phone number of all zeros.
-- **The owner's private room and chat ids,** and any real room, group or chat number.
+- **Anyone's private room and chat ids,** and any real room, group or chat number.
 - **Internal addresses:** the lab's and the home network's addresses and host names. A sample address comes from
   the ranges set aside for documentation (RFC 5737 for IPv4, RFC 3849 for IPv6) and a sample host is under
   `example.org`.
-- **The owner's other projects, machines and employers,** by name. The list is private and is not written in any
+- **The platform's operator's other projects, machines and employers,** by name. The list is private and is not written in any
   repository: read it from `$BMO_DATA_DIR/env/oss-forbidden-names` (one pattern per line, `#` comments, a line
   `name => replacement` giving the neutral word to use). Use the replacement it names, so every repository agrees.
 - **Services kept private,** by more than their bare existence: the company-specific services listed in the same
   file under `[private]` are not described, linked or depended on by a public repository.
-- **A default that reaches the owner's own hosts.** The owner's servers cannot carry outside traffic, so nothing an
+- **A default that reaches the platform's operator's own hosts.** Those servers cannot carry outside traffic, so nothing an
   outside user installs may send their machine there on its own: no code constant or compiled-in value, default
   setting, example config an install recipe copies as it stands, installer or updater feed, download or model URL,
   tool source template, plugin or skill marketplace address, telemetry endpoint, or document telling a reader to
   install from such an address. The hosts are listed in the same private file under `[hosts]`. Such a default
   becomes either no default, the program refusing to start or asking, with a message naming the setting, or the
   public service the program is meant to use (GitHub Releases, Hugging Face), whichever the unit's documents make
-  right. The owner's own value moves into his deployment's settings under the data root, and is written there
-  before the change can deploy, so his deployment keeps working. GitHub, Hugging Face and the static project site
-  are not his servers; a link a person clicks is no runtime reach.
+  right. The operator's own value moves into the operator's deployment settings under the data root, and is written there
+  before the change can deploy, so that deployment keeps working. GitHub, Hugging Face and the static project site
+  are not the operator's servers; a link a person clicks is no runtime reach.
 
 ## How to check
 
@@ -49,7 +50,7 @@ tests, fixtures, docs, commit messages, branch names or file names.
    Then the hosts scan over the whole tree, since a default may already stand there:
    `git grep -n -I -E -f <(sed -n '/^\[hosts\]/,/^\[/{/^\[/d; /^#/d; /^$/d; p}' "$BMO_DATA_DIR/env/oss-forbidden-names")`.
    Every hit is read: a runtime default as above is a finding and is fixed before the repository is published or
-   pushed; the owner's host named in prose, in a deployment document of his own or in history is the names rule's
+   pushed; the operator's host named in prose, in a deployment document of the operator's own or in history is the names rule's
    business, not this one's.
 2. **Before a repository goes public, and after any doubt,** scan what has not been scanned since the last
    audit: the commits since the commit the last audit of that repository recorded in
@@ -66,8 +67,8 @@ tests, fixtures, docs, commit messages, branch names or file names.
    An audit that ends clean writes the commit it reached into that file, so the next one starts there.
 3. **A hit in the tree** is replaced in a commit of its own with the list's neutral word or a documentation-range
    sample, and the check run again. **A hit in the history** of a repository that is or will be public needs the
-   history rewritten: that is the owner's step (a forced push rewrites a repository's history); prepare the
-   rewritten copy and its verification, and hand him the one command.
+   history rewritten: that is the platform's operator's step (a forced push rewrites a repository's history); prepare the
+   rewritten copy and its verification, and hand the operator the one command.
 4. **Never print a secret** while checking: compare values in a program and print only where they matched.
 
 ## What may stay

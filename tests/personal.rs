@@ -13,7 +13,7 @@ use std::sync::LazyLock;
 use support::{ROOT, files_under, shown, skill_names};
 
 /// The hosts that stand as they are, each also allowing its subdomains: the public sites a skill
-/// teaches about or sends a search to, and the repository's own domain.
+/// teaches about or sends a search to, and the platform's operator's domain.
 const ALLOWED_HOSTS: [&str; 19] = [
   "github.com",
   "skills.sh",
@@ -36,7 +36,7 @@ const ALLOWED_HOSTS: [&str; 19] = [
   "ssg.com",
 ];
 
-/// What may follow an `@`: the repository's own name, the public package scopes, CSS at-rules, Vue's
+/// What may follow an `@`: the platform's operator's handle, the public package scopes, CSS at-rules, Vue's
 /// event shorthand and doc comment tags.
 const ALLOWED_AFTER_AT: [&str; 19] = [
   "ahas",

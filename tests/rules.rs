@@ -23,7 +23,7 @@ fn closes_a_job_on_the_review_s_turn_and_checks_the_work_by_machine() {
       "Closing without it is the ordinary ending",
       "No job raises a row.",
       "Left never proposes, suggests or defers an improvement",
-      "load `ahas-ux-design-rules` again at the end",
+      "load `bmo-ux-design-rules` again at the end",
       "it declares no check step the testbed already runs",
     ],
   );
@@ -52,8 +52,8 @@ fn the_workers_own_rules_stand_in_the_workers_own_texts_and_the_skill_says_where
 fn the_restructuring_passes_are_found_by_the_owners_words_for_the_work_and_skipped_where_nothing_is_restructured()
  {
   holds(
-    "ahas-code-design-patterns",
-    &skill_flat("ahas-code-design-patterns"),
+    "bmo-code-design-patterns",
+    &skill_flat("bmo-code-design-patterns"),
     &[
       "and reviewing a design mean the same",
       "Never start at a later pass and never reorder them.",
@@ -110,7 +110,7 @@ fn with_the_estate_to_be_read_rather_than_remembered_and_no_credential_of_its_ow
     &skill_flat("bmo-beyond-the-checkout"),
     &[
       "The estate is written down and you read it rather than remember it",
-      "the owner's infrastructure repository, which the owner's standing rules name, its `CLAUDE.md` first and then the document under its `docs/`",
+      "the platform's infrastructure repository, which the standing rules name, its `CLAUDE.md` first and then the document under its `docs/`",
       "none of it is copied here",
       "A key, a token or a password never appears in a document or in a report",
       "The permission is bounded by the service it was given for",
@@ -146,8 +146,8 @@ fn the_rules_only_some_jobs_meet_stand_in_skills_of_their_own_each_saying_when_i
     ],
   );
   holds(
-    "ahas-code-test-writing",
-    &skill_flat("ahas-code-test-writing"),
+    "bmo-code-test-writing",
+    &skill_flat("bmo-code-test-writing"),
     &[
       "A test never waits on the real clock.",
       "A test that starts a process takes it down itself",
@@ -160,13 +160,13 @@ fn the_rules_only_some_jobs_meet_stand_in_skills_of_their_own_each_saying_when_i
     &["`bmo job borrow <repository>`"],
   );
   holds(
-    "ahas-code-boundaries",
-    &skill("ahas-code-boundaries"),
+    "bmo-code-boundaries",
+    &skill("bmo-code-boundaries"),
     &["## A list a person edits is a table"],
   );
   holds(
-    "ahas-code-refactoring",
-    &skill_flat("ahas-code-refactoring"),
+    "bmo-code-refactoring",
+    &skill_flat("bmo-code-refactoring"),
     &[
       "It also carries the rule that a name never becomes a wrong name later",
       "- **A name is chosen so that it never becomes a wrong name later.**",
@@ -176,8 +176,8 @@ fn the_rules_only_some_jobs_meet_stand_in_skills_of_their_own_each_saying_when_i
     ],
   );
   holds(
-    "ahas-code-clean",
-    &skill_flat("ahas-code-clean"),
+    "bmo-code-clean",
+    &skill_flat("bmo-code-clean"),
     &["「Names that stay true」 is that rule and its test."],
   );
 }
@@ -185,8 +185,8 @@ fn the_rules_only_some_jobs_meet_stand_in_skills_of_their_own_each_saying_when_i
 #[test]
 fn the_design_rules_carry_the_sweep_the_closing_skill_sends_a_job_back_to() {
   holds(
-    "ahas-ux-design-rules",
-    &skill("ahas-ux-design-rules"),
+    "bmo-ux-design-rules",
+    &skill("bmo-ux-design-rules"),
     &[
       "## Sweeping a screen before the work is closed",
       "Sweep only the screens this change built or touched",
@@ -199,16 +199,15 @@ fn the_design_rules_carry_the_sweep_the_closing_skill_sends_a_job_back_to() {
 #[test]
 fn the_three_restructuring_skills_each_name_the_order_and_their_place_in_it() {
   holds(
-    "ahas-code-design-patterns",
-    &skill_flat("ahas-code-design-patterns"),
+    "bmo-code-design-patterns",
+    &skill_flat("bmo-code-design-patterns"),
     &[
       "## Where this pass sits",
       "design patterns, then refactoring, then clean code",
       "The order is by reach",
     ],
   );
-  for (name, place) in [("ahas-code-refactoring", "Second of three"), ("ahas-code-clean", "Last of three")]
-  {
+  for (name, place) in [("bmo-code-refactoring", "Second of three"), ("bmo-code-clean", "Last of three")] {
     let body = skill_flat(name);
     holds(
       name,
@@ -216,7 +215,7 @@ fn the_three_restructuring_skills_each_name_the_order_and_their_place_in_it() {
       &[
         "## Where this pass sits",
         &format!("{place}: design patterns, then refactoring, then clean code"),
-        "`ahas-code-design-patterns` 「Where this pass sits」",
+        "`bmo-code-design-patterns` 「Where this pass sits」",
       ],
     );
     lacks(name, &body, &["The order is by reach"]);
