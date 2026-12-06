@@ -16,13 +16,13 @@ every screen answers to and the sweep.
     table takes only its own height.
 - When a table leads to a detail page per row, and the detail page has action buttons for that
   row, the table must offer the same actions in a more-menu at the right of each row.
-- A table that edits settings must edit each value in its own cell.
-  1. Pressing a cell opens a dropdown aligned to that cell, holding that cell's value and nothing
-     else: a list for a choice, an input for a number or a text.
-  2. A cell must never open a modal of the whole row's settings.
-  3. A cell that only shows a derived value is not pressable.
-- When a table leads to no detail page but needs an edit form of more than one cell's value, the
-  form must open in a modal from the row's more-menu.
+- A table of settings — agents, roles, providers and every other row of settings — shows each value
+  in its own cell and edits it in the row's settings modal.
+  1. A cell shows its value and is not pressable; a switch shows as its on or off word.
+  2. A settings button stands at the trailing edge of each row, beside its more-menu, and opens a
+     modal holding every setting of that row, saved at its foot.
+  3. The more-menu holds the row's other actions — its session, a stop, its log, a removal — never
+     its settings.
 - A table's columns behave as a spreadsheet's do — in a word, 「그냥 엑셀 생각해봐」. Every
   column, the one carrying the row's title among them, stands at its own width, and no column takes
   the width left over.
