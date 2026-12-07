@@ -1,7 +1,7 @@
 ---
 name: "bmo-beyond-the-checkout"
 bundle: worker
-version: "1.1.0"
+version: "1.2.0"
 description: "What a job owns and where it may write once the work reaches past its own checkout: another repository or worker's checkout, a service's infrastructure, host work. Use before the first change outside the checkout."
 ---
 
@@ -17,7 +17,7 @@ description: "What a job owns and where it may write once the work reaches past 
   checkout.
 - **Host work no repository's service owns is not the job's**: a machine or OS setting, a network
   drive or a mount, a backup, the router, a package tied to no service.
-  - It is named in the report, and in `--unfinished` as a strand opening with `비모 몫:` — which
+  - It is named in the report's 미결 as a strand opening with `비모 몫:` — which
     hands it to the chat agent — with what exactly is to be done; never `하스 몫:`, by the trailer's rule that
     host work is never handed to the owner.
   - The rest of the item is finished around it.

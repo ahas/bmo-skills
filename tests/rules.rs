@@ -20,7 +20,9 @@ fn closes_a_job_on_the_review_s_turn_and_checks_the_work_by_machine() {
       "Verifying your work is yours",
       "never by reading a screenshot",
       "Nothing a check could settle is reported unchecked",
-      "Closing without it is the ordinary ending",
+      "Ending with none is the ordinary ending",
+      "run `bmo job done`",
+      "`bmo job stop-here <id>",
       "No job raises a row.",
       "Left never proposes, suggests or defers an improvement",
       "load `bmo-ux-design-rules` again at the end",
@@ -30,7 +32,15 @@ fn closes_a_job_on_the_review_s_turn_and_checks_the_work_by_machine() {
   lacks(
     "bmo-closing-a-job",
     &closing,
-    &["the close runs the suite once", "put the change live", "the deploy job", "STRUCTURE.md"],
+    &[
+      "the close runs the suite once",
+      "put the change live",
+      "the deploy job",
+      "STRUCTURE.md",
+      "todo --done",
+      "todo --stop-here",
+      "--unfinished",
+    ],
   );
 }
 

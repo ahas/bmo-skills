@@ -1,8 +1,8 @@
 ---
 name: "bmo-closing-a-job"
 bundle: worker
-version: "1.8.0"
-description: "How a job ends: the commit and the close, the item marked done or held, what a 미결 strand may carry, and the three-part report. Use before the first commit of a job's change, and again before writing its report."
+version: "2.0.0"
+description: "How a job ends: the commit and the close, saying the work is done or stopping short, what a 미결 strand may carry, and the three-part report. Use before the first commit of a job's change, and again before writing its report."
 ---
 
 # Closing a job
@@ -33,25 +33,30 @@ repeats the testbed is taken out in the same change.
 - A stage the plan marks as live is handed to you once the commits are live; a check that needs the live
   system and has no such stage is named under what you did not confirm.
 
-## Marking the item
+## Saying the work is done
 
-- Done only once its work is finished and its tests passed:
-  `bmo todo --done <id> --report '<how the work was done>' --unfinished '<what it left behind>'`.
-- An item the owner wound down or stopped (its added words open with [멈춤 요청]; it reads 재개 대기 or 중지) is
-  never closed: `bmo todo --stop-here <id> --report '<what is finished and where the next run picks up>'`.
-- Told in words to stop short: `bmo todo --stop-here <id> --why '<reason>' [--after <item> | --after-deploy
-  <item or commit>] --report '<…>'`. A job never takes a hold off.
-- `--report` is the same account as your answer, in its language and whole; `--unfinished` is in that language
-  too, `--why` is English, and the strand marks below stay as written.
+- Once nothing of a turn's work is left but what comes after it — the next stage, the close, the deployment, or
+  a check on the live system once it is live — run `bmo job done` in the job's shell before the turn ends,
+  naming each such check with `--live-check '<what to check>'`. It refuses while files stand outside a commit,
+  and a commit after it leaves it behind: say it again after any later commit.
+- The review reads that word alone, never a mark or a line of your report. A turn that leaves it unsaid is read
+  by your supervisor, so leave it unsaid exactly where a 미결 stands or something else is left.
+- An item the owner wound down or stopped (its added words open with [멈춤 요청]; it reads 재개 대기 or 중지), or
+  one you are told in words to stop short on, is never said done:
+  `bmo job stop-here <id> --report '<what is finished and where the next run picks up>'`. A job never takes a hold
+  off.
+- `--report` is the same account as your answer, in its language and whole; the strand marks below stay as
+  written.
 
 ## What a 미결 may carry
 
-- `--unfinished` is only for what this job's hands could not reach. Closing without it is the ordinary ending;
-  it is never a record of what you did not do or a check you did not make.
+- A 미결 is only what this job's hands could not reach, written in the report under 미결 and left unsaid with
+  `bmo job done`, so your supervisor reads it. Ending with none is the ordinary ending; it is never a record of
+  what you did not do or a check you did not make.
 - Number the strands, one to a line, each opened with `비모 몫:` (host work no repository's service owns — a
   machine or OS setting, a mount, a backup, the router — with its exact steps) or `하스 몫:` (the one thing only
   the owner holds, from the trailer's list). A strand with neither mark, or a `하스 몫:` that reads as host
-  work, is refused.
+  work, is sent back.
 - An improvement is never a strand: make it. Work the domain rule of the `bmo-beyond-the-checkout` skill gives a
   repository is done here or said in the report's Left part as a fact.
 

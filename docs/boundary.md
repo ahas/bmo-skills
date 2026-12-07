@@ -97,15 +97,15 @@ a skill is a major change (「Versions」).
 
 A skill reaches another unit only through words it tells a job to run or to read. A `bmo` command is
 bmo-cli's, which hands it to the unit that serves it, as bmo-cli's own boundary document states: `job
-ask`, `job borrow`, `job wait`, `job close` and `todo` go to bmo-job; `artifact doc` to
-bmo-artifact; `check` and `cargo` to bmo-testbed; `reload` to bmo-agency; `query` and `voice
-brief` stand there as not served yet.
+ask`, `job wait`, `job close`, `job stop-here` and `todo` go to bmo-job; `job borrow`, `job done` and `reload`
+to bmo-agency; `artifact doc` to bmo-artifact; `check` and `cargo` to bmo-testbed; `query` and `voice brief` stand
+there as not served yet.
 
 | Skill | What it calls | The unit that answers | Skills it names |
 |---|---|---|---|
 | `bmo-asking` | `job ask`, both to ask and to answer a talk; `artifact doc`; `brief-attach` | bmo-job; bmo-artifact; the unit command of that name | `bmo-closing-a-job`, `bmo-docs-conventions`, `bmo-tools-researching-and-benching`, `bmo-research-kinds` |
-| `bmo-beyond-the-checkout` | `job borrow`; the close's `--unfinished`; the checkout's own `CLAUDE.md`; the platform's infrastructure repository | bmo-agency; bmo-job; the checkout; outside every unit | |
-| `bmo-closing-a-job` | `todo` with `--done`, `--stop-here` and `--add`; the close and the suite it runs; the testbed declaration's check steps and the static and change checks that make a Cargo step redundant; the document reload; `STRUCTURE.md` | bmo-job; bmo-job; bmo-testbed; bmo-agency; the umbrella repository | `bmo-beyond-the-checkout`, `bmo-tools-researching-and-benching`, `bmo-ux-design-rules` |
+| `bmo-beyond-the-checkout` | `job borrow`; the report's 미결; the checkout's own `CLAUDE.md`; the platform's infrastructure repository | bmo-agency; the job's supervisor; the checkout; outside every unit | |
+| `bmo-closing-a-job` | `job done`; `job stop-here` and `todo` with `--add`; the close and the suite it runs; the testbed declaration's check steps and the static and change checks that make a Cargo step redundant; the document reload; `STRUCTURE.md` | bmo-agency; bmo-job; bmo-job; bmo-testbed; bmo-agency; the umbrella repository | `bmo-beyond-the-checkout`, `bmo-tools-researching-and-benching`, `bmo-ux-design-rules` |
 | `bmo-code-boundaries` | | | |
 | `bmo-code-clean` | | | `bmo-code-design-patterns`, `bmo-code-refactoring` |
 | `bmo-code-design-patterns` | | | `bmo-code-clean`, `bmo-code-refactoring` |
@@ -139,7 +139,7 @@ brief` stand there as not served yet.
 
 The skills keep these exactly as written, since another unit reads them as written.
 
-- **The close's strand marks,** read by bmo-job: `미결`, and the two marks that open each strand of one,
+- **A report's strand marks,** read by the job's supervisor: `미결`, and the two marks that open each strand of one,
   `비모 몫:` and `하스 몫:`.
 - **The item states and the stop mark the close and the hold verbs read,** bmo-job's: `재개 대기`, `중지`
   and `[멈춤 요청]`.

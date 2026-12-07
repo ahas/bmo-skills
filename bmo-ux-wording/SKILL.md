@@ -1,7 +1,7 @@
 ---
 name: "bmo-ux-wording"
 bundle: coder
-version: "1.0.0"
+version: "1.1.0"
 description: "The console's UI wording guide: where WORDING.md stands, when to read it, how a term is added to it. Use before writing or changing any Korean text a screen shows."
 ---
 
@@ -58,7 +58,7 @@ guide.
 - Report every use the work fixed in the job's report under Checked: the screen, what it said, what the
   guide gives, and that the pack and the guide now agree.
 - A use the job cannot fix — on a screen outside its checkout, or a word only the platform's operator can settle — is
-  named in the report with why. Where it is real work somebody must pick up, it goes into `--unfinished`
+  named in the report with why. Where it is real work somebody must pick up, it goes into the report's 미결
   or up as its own row.
 - Do not add a test or a check for the guide, and do not report a use the guide allows.
 

@@ -1,7 +1,7 @@
 ---
 name: "bmo-ux-design-rules"
 bundle: coder
-version: "1.22.0"
+version: "1.23.0"
 description: "The design rules for every screen a worker builds, restyles or reviews. Use before the first edit of any screen, when reviewing one, and before the work on a screen is closed."
 ---
 
@@ -17,7 +17,7 @@ Every rule here binds. A rule that does not fit a screen is reported, never bent
 - Close every dialog, sheet and page form the change reached: untouched, or changed and changed back, it
   must not ask; changed, it must ask, and Back on the question keeps it open with the change.
 - Fix what the sweep finds in the same pass. Report the sweep under Checked, naming these rules.
-  A place left unmet is named, with why; real work left for somebody goes into `--unfinished`.
+  A place left unmet is named, with why; real work left for somebody goes into the report's 미결.
 
 ## Stack and components
 

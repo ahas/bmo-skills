@@ -225,7 +225,7 @@ account-shaped package scope. No IP address, room id or other machine name occur
 - **The agent engine's copy as the model.** bmo-agency's copy of the worker skills had already replaced
   these names in 17 of the files; its wording is taken as it stands, but for the sentences where it
   named its own repository, which name the repository that owns each thing instead.
-- **What stays as written.** The keywords a process matches on: 미결 and the two strand marks that
-  open each of its strands, which bmo-job's close reads (`boundary.md`). The 12 paths of the installed
+- **What stays as written.** The keywords a reader matches on: 미결 and the two strand marks that
+  open each of its strands, which the job's supervisor reads in a report (`boundary.md`). The 12 paths of the installed
   `bmo` entry point, which carry no account or machine name.
   The deep dive rule path gives way to the research skills' names (「Research skills」).
