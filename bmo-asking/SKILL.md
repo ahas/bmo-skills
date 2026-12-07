@@ -1,7 +1,7 @@
 ---
 name: "bmo-asking"
 bundle: worker
-version: "2.4.0"
+version: "2.4.1"
 description: "How a job asks: a real choice between genuinely open options goes to its supervisor with bmo job ask, and a document for the owner is filed in the deployment's 아티팩트. Use before asking anything or handing the owner any document."
 ---
 
@@ -29,7 +29,7 @@ description: "How a job asks: a real choice between genuinely open options goes 
   them: `bmo job ask` refuses such words and opens nothing. A long reading goes into the archive (below) and its
   address into the question.
 - **The command:**
-  `bmo job ask --todo <id> --question '<무엇을 정해야 하는지>' --why '<왜 네가 못 정하는지 한 줄>' --option '<하나>' --option '<다른 하나>' --recommend <추천 번호>`.
+  `bmo job ask --item <id> --question '<무엇을 정해야 하는지>' --why '<왜 네가 못 정하는지 한 줄>' --option '<하나>' --option '<다른 하나>' --recommend <추천 번호>`.
   - **A question is a decision, never a talk, an order or a request.** It always puts two options or more, each
     genuinely open to doubt, and the one you would take named by its number; `bmo job ask` refuses one with fewer
     and opens nothing. What only the supervisor's reach grants — a command on a node your account does not reach —
