@@ -95,9 +95,9 @@ a skill is a major change (「Versions」).
 
 ## What each skill calls on another unit
 
-A skill reaches another unit only through words it tells a job to run or to read. A `bmo` command is
-bmo-cli's, which hands it to the unit that serves it, as bmo-cli's own boundary document states: `job
-ask`, `job wait`, `job close`, `job stop-here` and `todo` go to bmo-job; `job borrow`, `job done` and `reload`
+A skill reaches another unit only through words it tells a job to run or to read. A `bmo` command is bmo-cli's,
+which hands it to the unit that serves it, as bmo-cli's own boundary document states: `job ask`, `job wait`, `job
+close`, `job stop-here`, `job add`, `job set` and `job account` go to bmo-job; `job borrow`, `job done` and `reload`
 to bmo-agency; `artifact doc` to bmo-artifact; `check` and `cargo` to bmo-testbed; `query` and `voice brief` stand
 there as not served yet.
 
@@ -105,7 +105,7 @@ there as not served yet.
 |---|---|---|---|
 | `bmo-asking` | `job ask`, both to ask and to answer a talk; `artifact doc`; `brief-attach` | bmo-job; bmo-artifact; the unit command of that name | `bmo-closing-a-job`, `bmo-docs-conventions`, `bmo-tools-researching-and-benching`, `bmo-research-kinds` |
 | `bmo-beyond-the-checkout` | `job borrow`; the report's 미결; the checkout's own `CLAUDE.md`; the platform's infrastructure repository | bmo-agency; the job's supervisor; the checkout; outside every unit | |
-| `bmo-closing-a-job` | `job done`; `job stop-here` and `todo` with `--add`; the close and the suite it runs; the testbed declaration's check steps and the static and change checks that make a Cargo step redundant; the document reload; `STRUCTURE.md` | bmo-agency; bmo-job; bmo-job; bmo-testbed; bmo-agency; the umbrella repository | `bmo-beyond-the-checkout`, `bmo-tools-researching-and-benching`, `bmo-ux-design-rules` |
+| `bmo-closing-a-job` | `job done`; `job stop-here` and `job add`; the close and the suite it runs; the testbed declaration's check steps and the static and change checks that make a Cargo step redundant; the document reload; `STRUCTURE.md` | bmo-agency; bmo-job; bmo-job; bmo-testbed; bmo-agency; the umbrella repository | `bmo-beyond-the-checkout`, `bmo-tools-researching-and-benching`, `bmo-ux-design-rules` |
 | `bmo-code-boundaries` | | | |
 | `bmo-code-clean` | | | `bmo-code-design-patterns`, `bmo-code-refactoring` |
 | `bmo-code-design-patterns` | | | `bmo-code-clean`, `bmo-code-refactoring` |

@@ -37,8 +37,7 @@ fn closes_a_job_on_the_review_s_turn_and_checks_the_work_by_machine() {
       "put the change live",
       "the deploy job",
       "STRUCTURE.md",
-      "todo --done",
-      "todo --stop-here",
+      "bmo todo",
       "--unfinished",
     ],
   );

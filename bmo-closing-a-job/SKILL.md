@@ -1,7 +1,7 @@
 ---
 name: "bmo-closing-a-job"
 bundle: worker
-version: "2.0.0"
+version: "2.1.0"
 description: "How a job ends: the commit and the close, saying the work is done or stopping short, what a 미결 strand may carry, and the three-part report. Use before the first commit of a job's change, and again before writing its report."
 ---
 
@@ -89,7 +89,7 @@ repeats the testbed is taken out in the same change.
 ## Filing a row
 
 Only where the owner's own word asks for that row:
-`bmo todo --add --title '<제목>' --judgement '<무엇이고 왜 남았고 무엇을 하자는 것인지>' [--from-todo <id>:<미결 번호>]
+`bmo job add --title '<제목>' --judgement '<무엇이고 왜 남았고 무엇을 하자는 것인지>' [--from-todo <id>:<미결 번호>]
 --raised-by <네 항목 id> [--repository <저장소 이름>]`. The title and the 판단 are Korean, listed in numbered lines.
 
 ## The report
