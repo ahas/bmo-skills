@@ -53,10 +53,10 @@ repeats the testbed is taken out in the same change.
 - A 미결 is only what this job's hands could not reach, written in the report under 미결 and left unsaid with
   `bmo job done`, so your supervisor reads it. Ending with none is the ordinary ending; it is never a record of
   what you did not do or a check you did not make.
-- Number the strands, one to a line, each opened with `비모 몫:` (host work no repository's service owns — a
-  machine or OS setting, a mount, a backup, the router — with its exact steps) or `하스 몫:` (the one thing only
-  the owner holds, from the trailer's list). A strand with neither mark, or a `하스 몫:` that reads as host
-  work, is sent back.
+- Number the strands, one to a line, each opened with `감독자 몫:` (host work no repository's service owns — a
+  machine or OS setting, a mount, a backup, the router — with its exact steps, which the supervisor does) or
+  `요청자 몫:` (the one thing only the person who asked holds, from the trailer's list). A strand with neither
+  mark, or a `요청자 몫:` that reads as host work, is sent back.
 - An improvement is never a strand: make it. Work the domain rule of the `bmo-beyond-the-checkout` skill gives a
   repository is done here or said in the report's Left part as a fact.
 

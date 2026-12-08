@@ -140,7 +140,7 @@ there as not served yet.
 The skills keep these exactly as written, since another unit reads them as written.
 
 - **A report's strand marks,** read by the job's supervisor: `미결`, and the two marks that open each strand of one,
-  `비모 몫:` and `하스 몫:`.
+  `감독자 몫:` and `요청자 몫:`, each naming a part in the work and never a person or an agent.
 - **The item states and the stop mark the close and the hold verbs read,** bmo-job's: `재개 대기`, `중지`
   and `[멈춤 요청]`.
 - **The skill name bmo-job's closing policy reads in a report,** `bmo-ux-design-rules`, as 「Who receives
