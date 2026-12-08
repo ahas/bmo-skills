@@ -18,7 +18,7 @@ Code의 표준 플러그인 구조로, 또는 스킬 하나를 그 자체 폴더
 | `bmo-beyond-the-checkout/` | 작업이 자기 체크아웃 밖까지 닿을 때 잡이 책임지는 것 |
 | `bmo-closing-a-job/` | 잡을 끝내는 방법: 마감, 남겨도 되는 것, 보고 |
 | `bmo-code-boundaries/` | 변형이 어디에 속하는지, 사람이 편집하는 목록을 어디에 두는지, 기반 라이브러리에 어떻게 기여하는지 |
-| `bmo-code-clean/` | 코드를 바꿀 때마다 지키는 원칙(동의 없는 fallback·결정 금지, 허용하지 않은 권한은 모두 거부)과 리팩터링의 줄 단위 패스. Rust·TypeScript 노트 포함 |
+| `bmo-code-clean/` | 코드를 바꿀 때마다 지키는 원칙(정해 둔 기본값 밖의 동의 없는 fallback·결정 금지, 서비스 모드에서 허용하지 않은 권한은 모두 거부)과 리팩터링의 줄 단위 패스. Rust·TypeScript 노트 포함 |
 | `bmo-code-design-patterns/` | 리팩터링의 구조 패스. 패턴 카탈로그 포함 |
 | `bmo-code-korean-out/` | 코드 파일 묶음에서 한국어 빼내기 |
 | `bmo-code-refactoring/` | 리팩터링의 모듈·함수 패스. 카탈로그와 냄새 목록 포함 |

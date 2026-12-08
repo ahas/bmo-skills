@@ -17,7 +17,7 @@
 | `bmo-beyond-the-checkout/` | 当工作超出自身检出范围时，作业需要负责的事项 |
 | `bmo-closing-a-job/` | 作业如何结束：收尾、可以留下什么，以及报告 |
 | `bmo-code-boundaries/` | 一个变化点应归属何处、人工编辑的列表放在哪里，以及如何向基础库贡献 |
-| `bmo-code-clean/` | 每次改代码都要遵守的原则（未经同意不设回退、不做决定，未明确允许的权限一律拒绝），以及重构中逐行处理的一轮，附 Rust 和 TypeScript 笔记 |
+| `bmo-code-clean/` | 每次改代码都要遵守的原则（除已设定的默认值外，未经同意不设回退、不做决定；服务模式下未明确允许的权限一律拒绝），以及重构中逐行处理的一轮，附 Rust 和 TypeScript 笔记 |
 | `bmo-code-design-patterns/` | 重构中结构层面的一轮，附模式目录 |
 | `bmo-code-korean-out/` | 从一批代码文件中移除韩语 |
 | `bmo-code-refactoring/` | 重构中模块与函数层面的一轮，附重构目录和代码坏味道 |

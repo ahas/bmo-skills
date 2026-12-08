@@ -18,7 +18,7 @@ plugin in Claude Code's standard plugin layout, or one skill into its own folder
 | `bmo-beyond-the-checkout/` | What a job owns once its work reaches past its own checkout |
 | `bmo-closing-a-job/` | How a job ends: the close, what it may leave and the report |
 | `bmo-code-boundaries/` | Where a variation belongs, where a list a person edits is kept, and how a base library is contributed to |
-| `bmo-code-clean/` | The principles every change to code keeps, among them no fallback or decision without consent and no permission not granted, and the line-level pass of a refactoring, with its Rust and TypeScript notes |
+| `bmo-code-clean/` | The principles every change to code keeps, among them no fallback or decision without consent beyond a default the owner set and no permission not granted in service mode, and the line-level pass of a refactoring, with its Rust and TypeScript notes |
 | `bmo-code-design-patterns/` | The structural pass of a refactoring, with its pattern catalogues |
 | `bmo-code-korean-out/` | Taking the Korean out of a bundle of code files |
 | `bmo-code-refactoring/` | The module and function pass of a refactoring, with its catalogue and smells |

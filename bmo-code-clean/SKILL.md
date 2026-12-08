@@ -1,8 +1,8 @@
 ---
 name: "bmo-code-clean"
 bundle: coder
-version: "2.4.0"
-description: "Read before writing or changing code: the standing principles (no fallback or decision without consent, no permission not granted) and the line pass, run third after design patterns and refactoring, or alone for readability or a Rust crate."
+version: "2.5.0"
+description: "Read before writing or changing code: the standing principles (no fallback or decision without consent, permissions by mode) and the line pass, run third after design patterns and refactoring, or alone for readability or a Rust crate."
 ---
 
 # Clean Code — The Line Pass
@@ -83,12 +83,16 @@ Each area's demand, broken shape, overuse and exceptions, and TypeScript form ar
 ## What a change never decides alone
 
 - **No functional fallback is built without the owner's consent.** A second path that takes over when
-  the first fails (another source, a default value, a guessed answer, a looser rule, a retry against
-  something else) hides the failure and decides in the owner's place. Without consent the code fails
-  plainly where the first path fails and says what is missing.
-- **The one fallback the owner has allowed is an agent's supply roads:** an agent's roads stand in a
+  the first fails (another source, a value the code makes up, a guessed answer, a looser rule, a retry
+  against something else) hides the failure and decides in the owner's place. Without consent the code
+  fails plainly where the first path fails and says what is missing.
+- **A default the owner has set is that consent.** A default value stated where the owner decides it, in
+  the request, a document, the configuration or the code's declared defaults, is the owner's word to use
+  that value in that case, and the code uses it without asking again. Only a value nobody set, invented
+  by the change for a case it does not know, is the fallback above.
+- **The other fallback the owner has allowed is an agent's supply roads:** an agent's roads stand in a
   list, and a later road answers only where those above it cannot answer for a clear reason. No other
-  fallback is taken as allowed by likeness to this one.
+  fallback is taken as allowed by likeness to these two.
 - **Where the work needs a decision, nothing goes on without consent.** A choice the request, the
   documents and the code around it do not settle (a behaviour, a data shape, a trade-off, what to do
   when something is missing) is asked first, and no work goes on until the answer: not the step that
@@ -96,8 +100,17 @@ Each area's demand, broken shape, overuse and exceptions, and TypeScript form ar
 
 ## Every permission is hostile
 
-- **What is not explicitly allowed is denied.** Access, an action, a caller, a scope, a feature: a
-  permission exists only where something grants it in so many words, and everything else is refused.
+- **Permissions follow the mode the service's start-up configuration names.** A service runs in one of
+  two modes, stated there: service mode, attached to the BMO web console, and standalone mode, used on
+  its own under any harness with a personal configuration. The rules below hold in service mode;
+  standalone mode checks no permission at all.
+- **No mode is ever guessed.** A configuration that names no mode, or names one that is not known, stops
+  the start and says the mode is missing. Nothing falls from service mode to standalone mode: not when
+  the console cannot be reached, not when a read fails, not on any other failure (「What a change never
+  decides alone」).
+- **In service mode, what is not explicitly allowed is denied.** Access, an action, a caller, a scope, a
+  feature: a permission exists only where something grants it in so many words, and everything else is
+  refused.
 - **Doubt refuses.** A value that is missing, a read that fails, a policy that cannot be parsed and a
   check that cannot decide each end in refusal. None ends in allowing, in a looser rule, or in going on
   as if the permission were granted.
