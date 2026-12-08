@@ -52,8 +52,9 @@ bundle: worker
 
 ## What every result carries
 
-- **It still stands here.** Claims cite pages with `[n]` and close with `SOURCE [n]:` lines; a
-  diagram or screen worth seeing is an `IMAGE:` line; code stands in fenced blocks.
+- **It still stands here.** Claims cite pages with `[n]` and close with `SOURCE [n]:` lines; every
+  section carries the pictures that fit it, a diagram or a screen among them, each an `IMAGE:` line,
+  as `bmo-research-kinds` 「Pictures」 sets; code stands in fenced blocks.
 - **What could not be confirmed is the last top-level heading**, `what could not be confirmed`, a numbered
   list, in place of an `UNCONFIRMED:` line: a structure heading there would stand above the parts
   and break the contents.

@@ -1,11 +1,15 @@
 ---
 name: "bmo-code-clean"
 bundle: coder
-version: "2.3.0"
-description: "The line-level pass of a refactoring, judged against SOLID, DRY, KISS and the standing principles. Use third and last, after the design-patterns and refactoring passes, or alone when code is read for readability or a Rust crate is laid out."
+version: "2.4.0"
+description: "Read before writing or changing code: the standing principles (no fallback or decision without consent, no permission not granted) and the line pass, run third after design patterns and refactoring, or alone for readability or a Rust crate."
 ---
 
 # Clean Code — The Line Pass
+
+- **Two parts:** what every change to code keeps, written or refactored, which is read before the first
+  line is written (「What a change never decides alone」, 「Every permission is hostile」, 「The standing
+  principles」), and the line pass of a refactoring, which runs where the next section says.
 
 ## Where this pass sits
 
@@ -63,7 +67,8 @@ Each area's demand, broken shape, overuse and exceptions, and TypeScript form ar
   data and carry none; no hybrids. Chains through service objects are the smell, through plain data
   not.
 - **Error handling** — never swallow an error; expected failures as values, invariant breaks and
-  unrecoverable faults as thrown `Error`s; no `null` passed around.
+  unrecoverable faults as thrown `Error`s; no `null` passed around; no second path standing in for a
+  failure (「What a change never decides alone」).
 - **Boundaries** — wrap outside code; parse outside input once at the edge; never assert an outside
   shape with `as`.
 - **Tests** — fast, independent, repeatable, self-validating, timely; one concept each; names read
@@ -74,6 +79,30 @@ Each area's demand, broken shape, overuse and exceptions, and TypeScript form ar
   returned or explicitly voided.
 - **Design heuristics** — configurable data at a high level, without over-configurability; value
   objects; no negative conditionals; leave the code cleaner than found.
+
+## What a change never decides alone
+
+- **No functional fallback is built without the owner's consent.** A second path that takes over when
+  the first fails (another source, a default value, a guessed answer, a looser rule, a retry against
+  something else) hides the failure and decides in the owner's place. Without consent the code fails
+  plainly where the first path fails and says what is missing.
+- **The one fallback the owner has allowed is an agent's supply roads:** an agent's roads stand in a
+  list, and a later road answers only where those above it cannot answer for a clear reason. No other
+  fallback is taken as allowed by likeness to this one.
+- **Where the work needs a decision, nothing goes on without consent.** A choice the request, the
+  documents and the code around it do not settle (a behaviour, a data shape, a trade-off, what to do
+  when something is missing) is asked first, and no work goes on until the answer: not the step that
+  depends on it, not a guess, and not a version built for now to be changed later.
+
+## Every permission is hostile
+
+- **What is not explicitly allowed is denied.** Access, an action, a caller, a scope, a feature: a
+  permission exists only where something grants it in so many words, and everything else is refused.
+- **Doubt refuses.** A value that is missing, a read that fails, a policy that cannot be parsed and a
+  check that cannot decide each end in refusal. None ends in allowing, in a looser rule, or in going on
+  as if the permission were granted.
+- **A permission's default grants nothing,** and a refusal says which permission was missing, so it can
+  be granted where it belongs.
 
 ## The standing principles
 

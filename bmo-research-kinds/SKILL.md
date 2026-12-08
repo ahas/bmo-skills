@@ -126,17 +126,18 @@ bundle: worker
 
 ## Pictures
 
-- **Attach a picture wherever the thing itself is worth seeing**: a dish, a product, a place, a
-  chart, a screen, a design. The line is "IMAGE: <url> :: <caption>", the caption saying in a few
-  words of the question's language what the picture shows and what it belongs to, so it reads on its
-  own.
+- **Every part of a document is shown with pictures that fit what it says**: each `SECTION:` block,
+  each entry of a set and each section of study material carries its own pictures of the thing, the
+  place, the person, the screen, the design, the chart, the diagram or the scene that part is about.
+  A part's pictures are chosen for that part, so no picture stands for two parts. The line is
+  "IMAGE: <url> :: <caption>", the caption saying in a few words of the question's language what the
+  picture shows and what it belongs to, so it reads on its own.
 - **The line goes where what it shows is written about**: inside the entry it belongs to where
-  the result is a set of things, never loose after it, and in the body where the answer itself
-  is the thing looked at.
+  the result is a set of things, never loose after it, and inside the section it shows otherwise.
   - A question about a design, a screen, a layout, a style or a piece of work is not answered by
     prose alone: pictures of the actual designs or screens are the material, not decoration.
   - A market question gets a chart.
-  - At most six IMAGE lines for the body.
+  - One to three pictures for a section, an entry taking as many as the rules below set.
 - **The address serves the picture itself**: a direct link to an image file, one that itself
   serves the image (typically ending in .jpg, .jpeg, .png, .webp or .gif), never a page, a
   thumbnail wrapper or a search-result link. A page's pictures are not in the text it returns:
@@ -168,12 +169,12 @@ bundle: worker
   - Where fewer pass than that, the entry says how many were found, rather than filling a group
     with pictures that failed.
   - A place to eat gets the groups `bmo-research-restaurants` sets.
-- **Never force one.** Where a thing worth showing has nothing that passes, its entry says so in a
-  line "PICTURES: none :: <where you looked and what each page lacked>", which stands in place of
-  its pictures; a reason written loose in the body excuses no entry, and a "PICTURES:" line
-  naming no reason states a fact alone. A price, a rate, a date or a version takes no picture
-  either way, since a question after one value or one fact is answered by that value, and a
-  picture nobody asked for is noise.
+- **Never force one.** Where a part has nothing that passes, it says so in a line
+  "PICTURES: none :: <where you looked and what each page lacked>", which stands in place of its
+  pictures; a reason written loose in the body excuses no part, and a "PICTURES:" line naming no
+  reason states a fact alone. A brief result is held to this too: its grounds are shown with what
+  the value belongs to, the product, the place or the chart its source publishes, never with a
+  picture of the value written out.
 - **The deployment keeps its own copy of every picture you name**, stored beside the search's document after
   the run, so an address that later stops working costs the record nothing: give the address you
   actually saw the picture at.
@@ -253,6 +254,8 @@ The request's options may give any of these; one not given is decided from the q
   - **Importance first** where the facts are themselves the answer: a comparison, a catalogue,
     the kinds of a thing, options to pick between: what matters most stands first.
   - Neither is a set of parts to fill; a section with nothing of its own is not written.
+- **Every section carries its pictures,** as 「Pictures」 sets: a section without one, and without a
+  `PICTURES: none` line saying where it looked, is not finished.
 - **A section is named for what it holds.** Each opens with `SECTION: <its name>`, the name saying
   what stands in it: the dispute so far, what the maker says, how the options divide. Never a
   generic word like body, background or conclusion standing for any content.
@@ -278,7 +281,7 @@ The request's options may give any of these; one not given is decided from the q
   can later ask which page a value came from, and never in the chat.
 - **Its shape:** the head, `VERDICT:` with the value and its as-of time, `SECTION: Grounds` with a
   few lines on what the value rests on and how it was checked against a second source, the
-  `SOURCE` lines that close it, and `UNCONFIRMED:`.
+  `SOURCE` lines that close it, the pictures 「Pictures」 sets for it, and `UNCONFIRMED:`.
 - **It is the same cut as the brief shape.** Options asking for the brief shape ask for this result
   whatever the question; a question with more in it than one value takes the body the rest of this
   rulebook sets.
@@ -286,9 +289,10 @@ The request's options may give any of these; one not given is decided from the q
 ## The narration
 
 - **Every result carries one:** a script for the ear, written apart from the document, which the
-  chat agent's voice speaks and the document keeps at its top, so its reader can listen while
-  looking at the page. A brief result's is as short as the result, a deep dive's as long as the
-  rule below allows.
+  chat agent's voice speaks. Its sound is the document's "들으면서 보세요" voice version, kept at the
+  very top of the document above the verdict, so its reader listens while looking at the page. A
+  research document is not finished without it. A brief result's is as short as the result, a deep
+  dive's as long as the rule below allows.
 - **It is not the document read out.** It tells a listener what the thing is, the verdict and the
   two or three things deciding it, what is still uncertain and what to try next, in sentences of
   its own.

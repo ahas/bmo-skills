@@ -1,7 +1,7 @@
 ---
 name: "bmo-code-boundaries"
 bundle: coder
-version: "1.2.0"
+version: "1.3.0"
 description: "Where a variation belongs when family members or services on a shared base each need their own value. Use when factoring a supertype, designing a framework or base package, adding a registry or name-based branch, or building a service."
 ---
 
@@ -46,7 +46,8 @@ consumer implements PermissionPolicy and hands it in at startup
 ```
 
 The default must be expressible without naming anyone; if writing it requires knowing the
-consumers, the contract is drawn at the wrong level.
+consumers, the contract is drawn at the wrong level. A permission's default grants nothing
+(`bmo-code-clean`, 「Every permission is hostile」).
 
 ## When a registry is legitimate
 

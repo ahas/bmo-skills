@@ -19,7 +19,7 @@ front matter にどのバンドルに属するかを記します。バンドル�
 | `bmo-beyond-the-checkout/` | 作業が自分のチェックアウトの外に及ぶとき、ジョブが責任を持つこと |
 | `bmo-closing-a-job/` | ジョブの終え方: クローズ、残してよいもの、レポート |
 | `bmo-code-boundaries/` | バリエーションをどこに置くか、人が編集するリストをどこに置くか、基盤ライブラリへの貢献のしかた |
-| `bmo-code-clean/` | リファクタリングの行単位のパス。原則と Rust・TypeScript のノート付き |
+| `bmo-code-clean/` | コードを変えるたびに守る原則（同意のないフォールバックや判断をしない、許可されていない権限はすべて拒否）と、リファクタリングの行単位のパス。Rust・TypeScript のノート付き |
 | `bmo-code-design-patterns/` | リファクタリングの構造のパス。パターンカタログ付き |
 | `bmo-code-korean-out/` | コードファイル一式から韓国語を取り除く |
 | `bmo-code-refactoring/` | リファクタリングのモジュール・関数のパス。カタログとコードの臭い付き |
