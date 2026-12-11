@@ -28,6 +28,7 @@ Code의 표준 플러그인 구조로, 또는 스킬 하나를 그 자체 폴더
 | `bmo-docs-git/` | git 작업 흐름, 문서화, 변경 기록 규칙 |
 | `bmo-docs-plain-writing/` | 사람이 읽는 모든 글을 기계가 쓴 것처럼 읽히지 않게 쓰기 |
 | `bmo-open-source-audit/` | 공개 저장소에 절대 들어가면 안 되는 것과, 커밋·공개 전 검사 |
+| `bmo-release-audit/` | 세 원칙(관리자 특례 금지, 적대적 권한, 설계되지 않은 fallback 금지)을 깨는 것과, 릴리즈 전 훑기, 감사마다 내는 보고서 |
 | `bmo-research-deep-dives/` | 딥다이브가 질문을 세우고, 만든 쪽 자료부터 읽고, 페이지를 검토받는 방법 |
 | `bmo-research-economy-brief/` | 하루치 경제 뉴스와 수치를 브리프로 쓰기 |
 | `bmo-research-investment/` | 돈을 어디에 둘지 답하기: 전략, 종목, 진입과 청산 |

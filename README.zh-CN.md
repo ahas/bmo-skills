@@ -27,6 +27,7 @@
 | `bmo-docs-git/` | git 工作流、文档和变更日志的规则 |
 | `bmo-docs-plain-writing/` | 写任何给人读的文字，不让它读起来像机器写的 |
 | `bmo-open-source-audit/` | 公开仓库绝不能包含的内容，以及提交或发布前的检查 |
+| `bmo-release-audit/` | 破坏三条原则（禁止管理员特例、敌对式权限、禁止未设计的回退）的情形、发布前的清查，以及每次审计必须提交的报告 |
 | `bmo-research-deep-dives/` | 深度调研如何提出问题、先读制作方的资料，以及页面如何被审阅 |
 | `bmo-research-economy-brief/` | 撰写一天的经济新闻与数据简报 |
 | `bmo-research-investment/` | 回答钱该放在哪里：策略、选股、进场与离场 |

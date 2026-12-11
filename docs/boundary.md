@@ -116,6 +116,7 @@ there as not served yet.
 | `bmo-docs-eli5` | `artifact doc --html` | bmo-artifact | |
 | `bmo-docs-git` | the checkout's own `AGENTS.md`, `CHANGELOG.md` and `README.md` | the checkout | |
 | `bmo-docs-plain-writing` | the chat agent's answer-shape rulebook; the send path's dash replacement | bmo-agency; bmo-agency | |
+| `bmo-release-audit` | the relation rules, the install steps that write relation tuples and the declared defaults of the repositories a release holds; the report's document | the units that hold them; bmo-artifact | `bmo-asking`, `bmo-beyond-the-checkout`, `bmo-code-clean` |
 | `bmo-research-deep-dives` | `web_fetch` | the web tools of the tool host's `web` namespace | `bmo-research-routine`, `bmo-research-kinds` |
 | `bmo-research-economy-brief` | | | `bmo-research-kinds`, `bmo-research-investment`, `bmo-research-routine`, `bmo-docs-plain-writing` |
 | `bmo-research-investment` | the site tools the task's catalogue lists | the web tools of the tool host's `web` namespace | `bmo-research-kinds` |

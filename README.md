@@ -28,6 +28,7 @@ plugin in Claude Code's standard plugin layout, or one skill into its own folder
 | `bmo-docs-git/` | The git workflow, documentation and changelog rules |
 | `bmo-docs-plain-writing/` | Writing any text a person reads so it does not read as machine-written |
 | `bmo-open-source-audit/` | What a public repository never carries, and the checks before a commit or a publication |
+| `bmo-release-audit/` | What breaks the three principles (no admin special case, hostile permissions, no undesigned fallback), the sweep before a release, and the report every audit files |
 | `bmo-research-deep-dives/` | How a deep dive frames its question, reads a made thing's maker first and has its page reviewed |
 | `bmo-research-economy-brief/` | Writing a brief of a day's economic news and figures |
 | `bmo-research-investment/` | Answering where to put money: strategies, picks, entry and exit |
