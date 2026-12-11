@@ -1,15 +1,15 @@
 ---
 name: "bmo-code-clean"
 bundle: coder
-version: "2.5.0"
-description: "Read before writing or changing code: the standing principles (no fallback or decision without consent, permissions by mode) and the line pass, run third after design patterns and refactoring, or alone for readability or a Rust crate."
+version: "2.6.0"
+description: "Read before writing or changing code: standing principles (no admin special case, hostile permissions, no fallback without consent) and the line pass, third after design patterns and refactoring, or alone for readability or a Rust crate."
 ---
 
 # Clean Code — The Line Pass
 
 - **Two parts:** what every change to code keeps, written or refactored, which is read before the first
-  line is written (「What a change never decides alone」, 「Every permission is hostile」, 「The standing
-  principles」), and the line pass of a refactoring, which runs where the next section says.
+  line is written (「What a change never decides alone」, 「Every permission is hostile」, 「No administrator
+  is special-cased」, 「The standing principles」), and the line pass of a refactoring, which runs where the next section says.
 
 ## Where this pass sits
 
@@ -90,9 +90,12 @@ Each area's demand, broken shape, overuse and exceptions, and TypeScript form ar
   the request, a document, the configuration or the code's declared defaults, is the owner's word to use
   that value in that case, and the code uses it without asking again. Only a value nobody set, invented
   by the change for a case it does not know, is the fallback above.
-- **The other fallback the owner has allowed is an agent's supply roads:** an agent's roads stand in a
-  list, and a later road answers only where those above it cannot answer for a clear reason. No other
-  fallback is taken as allowed by likeness to these two.
+- **The other fallback the owner has allowed is a supply road:** an agent's roads stand in a list, and a
+  person's own account supply follows that person's supply order; in both, a later road answers only where
+  those above it cannot answer for a clear reason. Only a declared default and a supply road remain; no
+  other fallback is taken as allowed by likeness to these.
+- **A fallback met in the code a change touches is removed in that change,** unless it is a declared
+  default or a supply road. It is never left because it was there before.
 - **Where the work needs a decision, nothing goes on without consent.** A choice the request, the
   documents and the code around it do not settle (a behaviour, a data shape, a trade-off, what to do
   when something is missing) is asked first, and no work goes on until the answer: not the step that
@@ -116,6 +119,19 @@ Each area's demand, broken shape, overuse and exceptions, and TypeScript form ar
   as if the permission were granted.
 - **A permission's default grants nothing,** and a refusal says which permission was missing, so it can
   be granted where it belongs.
+- **An allowance the design makes is a relation tuple the install creates.** Access that was always meant
+  to be allowed is not a branch in the code or a looser default; it is a relation tuple, written by the
+  install, and what no tuple grants is not allowed.
+
+## No administrator is special-cased
+
+- **Service code does not tell an administrator from anyone else.** No branch on an `is_admin` column, an
+  `Owner-Role` header, an `is_superuser` check or a comparison with a role name; every caller is asked
+  the same relation check.
+- **That an administrator can create, read, change and delete every resource is written once, in the
+  relation rules:** an `admin` of `platform:root` passes every check. The code holds nothing of it.
+- **"Can handle everything" is not "shows as mine."** A view of your own (your usage, your Bmos, your
+  settings) lists only what you own, an administrator included.
 
 ## The standing principles
 
