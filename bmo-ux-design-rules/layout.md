@@ -11,8 +11,10 @@ every screen answers to and the sweep.
     own width: a container's left and right padding is added outside it, never taken out of it. A
     highlight, hover or selection box drawn around an item keeps inner padding of its own, also
     outside the 768px, so the item's content keeps its full width and never touches the box's edge.
-  - **Repeated, uniform records** — database views, admin tables: the listing component must fill
-    its container edge to edge with no margin.
+  - **Repeated, uniform records** — database views, admin tables: on a screen that shows one such
+    listing and nothing else, the listing component must fill its container edge to edge with no
+    margin. A listing that shares its screen with other content stands at the width of the column
+    the screen's content stands in (`lists.md`, 「Tables」).
   - **Monitoring dashboards** — tiles and charts of live figures read across, such as a hardware
     monitor: the content fills the container rather than standing in the 768px column.
     1. Filling the container is not stretching every card across it. Tiles of one kind stand as
@@ -34,7 +36,8 @@ every screen answers to and the sweep.
   2. The grab area is drawn over the regions' edges, never as room beside the line: room there
      reads as a stray margin down both sides of every region.
 - A list or a table must reach its region's edges, with no strip of margin down its sides. Its own
-  rows keep their inner padding inside that edge.
+  rows keep their inner padding inside that edge. A table that shares its screen with other content
+  reaches the edges of the column that content stands in instead (`lists.md`, 「Tables」).
 - A value of its own length shown whole — a path, a breadcrumb trail, an address — must never be cut
   or squeezed on a narrow screen.
   1. Where the row it stands in has no room for it, it takes a line of its own under that row.

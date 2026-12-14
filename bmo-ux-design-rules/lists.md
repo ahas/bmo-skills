@@ -12,8 +12,11 @@ every screen answers to and the sweep.
   2. Scrolls horizontally, so it shows every cell in full and never cuts one.
   3. Fits the container's height exactly even when its rows are few, so the horizontal scrollbar
      sits on the container's bottom edge.
-  - Exception: where a screen holds more than one table, or one table above other content, each
-    table takes only its own height.
+  - A table fills the screen's whole width and height only where the screen shows that one table
+    and nothing else, apart from the header, footer and toolbar that operate it.
+  - Exception: where a screen holds more than one table, or a table with other content such as a
+    section, a form or a card, each table takes only the width of the column the screen's content
+    stands in — 768px on a settings page — and only its own height.
 - When a table leads to a detail page per row, and the detail page has action buttons for that
   row, the table must offer the same actions in a more-menu at the right of each row.
 - A table of settings — agents, roles, providers and every other row of settings — shows each value
