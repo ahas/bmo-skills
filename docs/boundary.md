@@ -120,7 +120,7 @@ there as not served yet.
 | `bmo-research-deep-dives` | `web_fetch` | the web tools of the tool host's `web` namespace | `bmo-research-routine`, `bmo-research-kinds` |
 | `bmo-research-economy-brief` | | | `bmo-research-kinds`, `bmo-research-investment`, `bmo-research-routine`, `bmo-docs-plain-writing` |
 | `bmo-research-investment` | the site tools the task's catalogue lists | the web tools of the tool host's `web` namespace | `bmo-research-kinds` |
-| `bmo-research-kinds` | `eye/see`; `web_fetch` and the site tools the task's catalogue lists; the voice that speaks the narration; `research/run`, the one way a research runs | bmo-eye; the web tools of the tool host's `web` namespace; bmo-voice; bmo-research | `bmo-research-products`, `bmo-research-restaurants`, `bmo-research-investment`, `bmo-research-study-material`, `bmo-research-deep-dives` |
+| `bmo-research-kinds` | `eye/see`; `web_search`, `web_fetch` and the site tools the task's catalogue lists; the voice that speaks the narration; `research/run`, the one way a research runs | bmo-eye; the web tools of the tool host's `web` namespace; bmo-voice; bmo-research | `bmo-research-products`, `bmo-research-restaurants`, `bmo-research-investment`, `bmo-research-study-material`, `bmo-research-deep-dives` |
 | `bmo-research-products` | `web_fetch` and the site tools the task's catalogue lists; the chat agent's answer-shape rulebook | the web tools of the tool host's `web` namespace; bmo-agency | `bmo-research-kinds`, `bmo-docs-plain-writing` |
 | `bmo-research-references` | | the drawing service reads the dossier | |
 | `bmo-research-restaurants` | `eye/see`; the asker's own rule, through `research/rulebook` in a run and `research/skill` elsewhere | bmo-eye; bmo-research | `bmo-research-kinds` |

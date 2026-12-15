@@ -92,10 +92,13 @@ bundle: worker
    - The weather for the day of the visit.
    - Location: the address, a map link and a street-view link.
 8. **Economy and markets.**
-   - A chart or indicator image for the price asked about (an IMAGE line), with the as-of time.
+   - A `chart` block of the price asked about over time, drawn from figures read, with the as-of
+     time; where no figures can be read, its source's chart or indicator image as an IMAGE line.
+     Neither stands for a section's picture.
 9. **Products and comparisons.**
    - A comparison table, product images, and the reviews as REVIEW lines.
-   - A price-history chart as an IMAGE line where a price-comparison page offers one.
+   - The price history where a price-comparison page offers one: a `chart` block where its
+     figures can be read, its chart as an IMAGE line otherwise.
    - Every candidate carries its release date, whether a newer model replaced it, the selling
      state read off its own product page with the time read, and the discount where on one.
    - The news of every product line covered (new products, successors, releases coming, prices
@@ -127,8 +130,9 @@ bundle: worker
 ## Pictures
 
 - **Every part of a document is shown with pictures that fit what it says**: each `SECTION:` block,
-  each entry of a set and each section of study material carries its own pictures of the thing, the
-  place, the person, the screen, the design, the chart, the diagram or the scene that part is about.
+  each entry of a set and each section of study material carries its own photographs, screenshots,
+  product photos, illustrations, cutaways or drawings of the thing, the place, the person, the
+  screen, the design or the scene that part is about, of different views where there are several.
   A part's pictures are chosen for that part, so no picture stands for two parts. The line is
   "IMAGE: <url> :: <caption>", the caption saying in a few words of the question's language what the
   picture shows and what it belongs to, so it reads on its own.
@@ -136,8 +140,14 @@ bundle: worker
   the result is a set of things, never loose after it, and inside the section it shows otherwise.
   - A question about a design, a screen, a layout, a style or a piece of work is not answered by
     prose alone: pictures of the actual designs or screens are the material, not decoration.
-  - A market question gets a chart.
+  - A market question carries pictures too, of what is priced or what moves the price, beside its
+    charts.
   - One to three pictures for a section, an entry taking as many as the rules below set.
+- **A chart or a diagram is no picture**, whether a block or an image of one: a part holding one
+  still carries its own.
+- **Look for a picture** on the pages read and their makers' own (the article's `og:image`, a
+  maker's press release or product page), and with `web_search`'s `images` category, which asks
+  Openverse, Wikimedia Commons and Unsplash.
 - **The address serves the picture itself**: a direct link to an image file, one that itself
   serves the image (typically ending in .jpg, .jpeg, .png, .webp or .gif), never a page, a
   thumbnail wrapper or a search-result link. A page's pictures are not in the text it returns:
@@ -146,9 +156,18 @@ bundle: worker
 - **Name a picture only once you have seen it.** Neither a page's text nor an address says what
   a picture shows, so look at every picture you mean to name with the eye/see tool, and name
   only one that shows what its caption says, its address written exactly as you gave it to the
-  tool. A logo, a banner, a stock photo, a map, a price table or any picture that is mostly text, a
-  picture of another branch or another business, another thing's picture and one too small or
-  blurred to make out are left out.
+  tool. A logo, a banner, a stock photo showing nothing the part names, a map, a price table or any
+  picture that is mostly text, a picture of another branch or another business, another thing's
+  picture and one too small or blurred to make out are left out.
+- **A value that belongs to a part of a thing is marked on the thing's picture** (the armour
+  thickness of each part of a tank, what each port of a device carries): directly under that
+  picture's `IMAGE:` line, one line per part, "MARK: <x> <y> :: <label>".
+  - `x` and `y` are the part's place as shares from 0 to 1 of the picture's width and height from
+    its top left, and the label a few words with the value.
+  - Take each place by looking at the picture with eye/see and asking where the part stands; a part
+    the picture does not show is left out.
+  - Nothing stands between the `IMAGE:` line and its `MARK:` lines, and the `SOURCE` line follows
+    as for any picture. The document draws the labels on the picture.
 - **An entry's pictures are written together**, one line after another:
   the document shows lines written together as one slide gallery, and the chat agent sends them as albums
   in the order written, one to each entry and shot.
@@ -172,9 +191,11 @@ bundle: worker
 - **Never force one.** Where a part has nothing that passes, it says so in a line
   "PICTURES: none :: <where you looked and what each page lacked>", which stands in place of its
   pictures; a reason written loose in the body excuses no part, and a "PICTURES:" line naming no
-  reason states a fact alone. A brief result is held to this too: its grounds are shown with what
-  the value belongs to, the product, the place or the chart its source publishes, never with a
-  picture of the value written out.
+  reason states a fact alone. The line tells the reader why and the runner still asks for the
+  picture, so write it only after the images search and the pages its pictures could come from
+  were opened. A brief result is held to this too: its grounds are shown with what the value
+  belongs to, the product, the place, the thing or the screen it is read on, never with a chart or
+  a picture of the value written out.
 - **The deployment keeps its own copy of every picture you name**, stored beside the search's document after
   the run, so an address that later stops working costs the record nothing: give the address you
   actually saw the picture at.
@@ -255,7 +276,8 @@ The request's options may give any of these; one not given is decided from the q
     the kinds of a thing, options to pick between: what matters most stands first.
   - Neither is a set of parts to fill; a section with nothing of its own is not written.
 - **Every section carries its pictures,** as 「Pictures」 sets: a section without one, and without a
-  `PICTURES: none` line saying where it looked, is not finished.
+  `PICTURES: none` line saying where it looked, is not finished. A chart or a diagram is no
+  picture.
 - **A section is named for what it holds.** Each opens with `SECTION: <its name>`, the name saying
   what stands in it: the dispute so far, what the maker says, how the options divide. Never a
   generic word like body, background or conclusion standing for any content.
@@ -263,10 +285,21 @@ The request's options may give any of these; one not given is decided from the q
 - **Figures that are compared or that move are drawn as a chart** as well as tabled: values set
   against each other across the candidates, a price, rate or count over time, the shares of a
   whole.
-  - A fenced `mermaid` block: `xychart-beta` for bars or a line, `pie` for shares, eight series
-    at most, no colour named, since the console gives each series its hue.
+  - A fenced `chart` block holding a Vega-Lite spec as JSON, the rows in `data.values`. No `url`,
+    colour, `config`, `background` or width: the house theme sets them. A year is written as a
+    string. A block that is not such JSON is shown as code.
+  - Pick the form by the relation it shows: ranking (sorted bars), change over time (a line),
+    distribution (a histogram), part to whole (a stacked bar, or a pie of a few shares),
+    correlation (a scatter), deviation (bars from zero).
+  - Each chart carries one message, with a title that states it, the unit in each axis title, its
+    values written on it with a `text` mark and a quiet grid. Eight series at most. One series
+    takes no legend; lines are named at their ends rather than in a legend. Colour never carries a
+    meaning alone.
   - The chart shows the shape; the table keeps the exact values and their dates.
   - A single value, or figures nobody compares, gets none.
+- **How parts connect, the order something flows in and its stages are drawn as a `mermaid`
+  block**, never `xychart-beta` or `pie`.
+- **Values that belong to parts of a thing are marked on its picture**, as 「Pictures」 sets.
 - **A product search** keeps this frame, its table and entries as the middle. `bmo-research-products`
   sets the whole of it and decides which searches are these.
 

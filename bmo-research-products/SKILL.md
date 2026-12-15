@@ -136,8 +136,9 @@ an unchecked value is told from one that does not exist.
   charged in a year is no discount, and an answer reporting one as a reason to buy now has been
   used.
 - **Compare the offer against what the thing has actually been selling for**: Danawa's lowest
-  across the shops today, the price-history chart where the comparison page offers one, and the
-  launch price where the listing carries it.
+  across the shops today, the price history where the comparison page offers one, and the launch
+  price where the listing carries it. A history whose figures can be read is drawn as a `chart`
+  block, as `bmo-research-kinds` 「The shape of the body」 sets.
 - **Say which it is in the third field of the `DEAL:` line** (same as the usual price, lowest in the last three months,
   a card discount on top) and `authenticity unchecked` where it could not be told.
 - A coupon, a card discount or a first-purchase price counts in what the thing costs only when the

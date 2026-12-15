@@ -29,7 +29,8 @@ bundle: worker
 
 - **The levels are markdown headings.** `#` a part, `##` a chapter, `###` a section. A subject
   too small for parts starts at chapters: `#` a chapter, `##` a section. No fourth
-  level: under a section stand its paragraphs, lists, tables, code and pictures. No `SECTION:`,
+  level: under a section stand its paragraphs, lists, tables, code, charts, diagrams and
+  pictures. No `SECTION:`,
   `NAME:`, `===ITEM===` or `MORE:` line: the headings are the structure.
 - **The frame the chapters are drawn from**: the skeleton technical books share:
   - **introduction**: who it is for, what to know first, what to have ready, how it is laid out.
@@ -53,8 +54,12 @@ bundle: worker
 ## What every result carries
 
 - **It still stands here.** Claims cite pages with `[n]` and close with `SOURCE [n]:` lines; every
-  section carries the pictures that fit it, a diagram or a screen among them, each an `IMAGE:` line,
-  as `bmo-research-kinds` 「Pictures」 sets; code stands in fenced blocks.
+  section carries the pictures that fit it, a photograph, a screen or a drawing, each an `IMAGE:`
+  line, as `bmo-research-kinds` 「Pictures」 sets, with `MARK:` lines where values belong to parts
+  of a thing; code stands in fenced blocks.
+- **Figures that are compared or that move are `chart` blocks and structures are `mermaid`
+  blocks**, as `bmo-research-kinds` 「The shape of the body」 sets; neither stands for a section's
+  picture.
 - **What could not be confirmed is the last top-level heading**, `what could not be confirmed`, a numbered
   list, in place of an `UNCONFIRMED:` line: a structure heading there would stand above the parts
   and break the contents.
