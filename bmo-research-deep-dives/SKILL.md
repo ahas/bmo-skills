@@ -1,6 +1,6 @@
 ---
 name: bmo-research-deep-dives
-description: "Read before a deep dive, a research at the thorough or exhaustive depth, whatever its question: how it frames the question, reads the maker first, and reviews its page."
+description: "Read before a deep dive, a research whose map is not simple, whatever its question: how it frames the question, reads the maker first, and reviews its page."
 bundle: worker
 ---
 
@@ -13,8 +13,8 @@ bundle: worker
 
 ## Whether this rulebook applies at all
 
-- **It applies** to every run at the thorough or exhaustive depth: such a run is a deep dive,
-  whatever its question. A run at the basic depth is none.
+- **It applies** to every research whose map is not `simple`: such a run is a deep dive,
+  whatever its question. A research on the `simple` map is none.
 - **How much binds depends on the result.** Every rule here binds a deep dive whose result has a
   body; a brief result and study material keep only 「The maker's word first」 and the done
   condition in 「The question」.

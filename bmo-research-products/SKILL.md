@@ -77,7 +77,7 @@ an unchecked value is told from one that does not exist.
   shipping next month, a new memory size of a candidate or a price raise the maker announced
   yesterday is on no seller's page yet, and an answer built on listings alone recommends an old
   lineup at an old price. So the news is searched on every product search, beside the sellers and
-  never instead of them, whatever the depth.
+  never instead of them, whatever the map.
 - **What is looked for**, in the last three months up to the moment asked, and the latest
   successor whenever it came:
   - a new product or a new variant of a candidate announced or released;

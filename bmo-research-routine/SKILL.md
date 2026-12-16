@@ -19,12 +19,12 @@ bundle: worker
 
 ## Whether this rulebook applies at all
 
-- **It applies** to every deep dive, a run at the thorough or exhaustive depth, whose subject is a
+- **It applies** to every deep dive, a research whose map is not `simple`, whose subject is a
   thing somebody made — a model, an engine, a library, a tool, a dataset, a service, a recipe for
   running one — or a claim or an event about such a thing: what it is, what its maker says it does,
   whether it holds, what it is worth to us. It also binds a job that re-measures a maker's figures on
   the lab's own machines.
-- **It does not apply** to a run at the basic depth, to a product to buy, a place to go, an
+- **It does not apply** to a research on the `simple` map, to a product to buy, a place to go, an
   investment or study material, which their own rulebooks shape, nor to a question that only touches
   a made thing on its way to something else.
 
