@@ -24,7 +24,10 @@ Use this skill when the user:
 The Skills CLI (`npx skills`) is the package manager for the open agent skills ecosystem. Skills are modular packages that extend agent capabilities with specialized knowledge, workflows, and tools. Browse them at https://skills.sh/.
 
 - `npx skills find [query] [--owner <owner>]` searches interactively or by keyword, optionally scoped to a GitHub owner.
-- **Nothing is installed or updated through it here.** `npx skills add` (with `-g` or without), `npx skills update` and `npx skills init` write a machine's or a project's skill folder; a worker's skills are the bmo-skills repository's own files. An adopted skill is written into its own folder `<name>/` of that repository by a job, under that repository's `CLAUDE.md` 「Writing a skill」 — a skill copied whole keeps its origin and licence in its frontmatter alone — and `~/.claude` is left alone.
+- **Nothing is installed or updated through it here.** `npx skills add` (with `-g` or without), `npx skills update` and `npx skills init` write a machine's or a project's skill folder, and `~/.claude` is left alone.
+- **A skill a person asks to add is their personal skill by default,** which the chat agent saves with `bmo/skill_put`. A job does not hold that tool: it names the save in its report, with the skill it found, as the chat agent's step.
+- **It is built-in (빌트인: a skill a deployment ships, committed to a repository) only when that person plainly says so,** in whatever language. A job then writes it into its own folder `<name>/` of the bmo-skills repository, under that repository's `CLAUDE.md` 「Writing a skill」; a skill copied whole keeps its origin and licence in its frontmatter alone.
+- **A refused personal save is told to the person,** and the skill is never made built-in instead.
 
 ## How to Help Users Find Skills
 
@@ -58,7 +61,7 @@ For each relevant skill, give:
 2. The install count and source
 3. A link to learn more at `https://skills.sh/<owner>/<repo>/<skill>`
 
-Where one is to be adopted, it is written into this repository as above, never installed.
+Where one is to be adopted, it is adopted as above (personal by default), never installed.
 
 ## Common Skill Categories
 
@@ -82,4 +85,4 @@ Where one is to be adopted, it is written into this repository as above, never i
 
 1. Say that no existing skill was found
 2. Offer to help with the task directly using your general capabilities
-3. Where the task recurs, suggest a skill of the bmo-skills repository's own for it, written into a folder of its own there by a job under that repository's `CLAUDE.md` 「Writing a skill」
+3. Where the task recurs, suggest a personal skill of the person's for it, saved as above; a repository skill only on the person's plain word

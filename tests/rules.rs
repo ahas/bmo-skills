@@ -230,3 +230,33 @@ fn the_three_restructuring_skills_each_name_the_order_and_their_place_in_it() {
     lacks(name, &body, &["The order is by reach"]);
   }
 }
+
+#[test]
+fn a_skill_a_person_asks_to_add_is_personal_unless_they_plainly_say_built_in() {
+  let find = skill_flat("bmo-tools-find-skills");
+
+  holds(
+    "bmo-tools-find-skills",
+    &find,
+    &[
+      "A skill a person asks to add is their personal skill by default,",
+      "the chat agent saves with `bmo/skill_put`",
+      "names the save in its report, with the skill it found, as the chat agent's step",
+      "only when that person plainly says so,",
+      "A refused personal save is told to the person,",
+      "never made built-in instead",
+      "adopted as above (personal by default), never installed",
+      "suggest a personal skill of the person's for it",
+      "Nothing is installed or updated through it here.",
+      "`~/.claude` is left alone",
+    ],
+  );
+  lacks(
+    "bmo-tools-find-skills",
+    &find,
+    &[
+      "suggest a skill of the bmo-skills repository's own",
+      "it is written into this repository as above",
+    ],
+  );
+}

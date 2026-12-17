@@ -127,7 +127,7 @@ there as not served yet.
 | `bmo-research-routine` | the brain; the arbiter's card holds; the archive; the voice | bmo-brain; bmo-arbiter; bmo-artifact; bmo-voice | `bmo-research-deep-dives`, `bmo-research-study-material`, `bmo-research-kinds` |
 | `bmo-research-security-advisories` | | | `bmo-research-deep-dives`, `bmo-research-routine`, `bmo-research-kinds` |
 | `bmo-research-study-material` | | | `bmo-research-kinds` |
-| `bmo-tools-find-skills` | the skills.sh directory and its `npx skills` commands; this repository's rule for writing a skill | outside every unit; this repository | |
+| `bmo-tools-find-skills` | the skills.sh directory and its `npx skills` commands; `bmo/skill_put`, the chat agent's save of a personal skill; this repository's rule for writing a built-in skill | outside every unit; bmo-agency; this repository | |
 | `bmo-tools-playwright-cli` | the `playwright-cli` program, `npx` and `npm` | outside every unit | |
 | `bmo-tools-researching-and-benching` | `job ask`; `artifact doc`; `brief-attach`; the brain's knowledge chunk on the compute nodes; a card's hold through its node's arbiter | bmo-job; bmo-artifact; the unit command of that name; bmo-brain; bmo-arbiter | `bmo-asking`, `bmo-research-deep-dives`, `bmo-research-routine`, `bmo-research-kinds` |
 | `bmo-ux-design-rules` | | | `bmo-ux-nuxt-ui`, `bmo-ux-wording` |
