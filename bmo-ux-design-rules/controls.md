@@ -27,6 +27,22 @@ every screen answers to and the sweep.
   - Wrong: 역할 and 모델 side by side, 모델 carrying '고르지 않으면 역할에 맞는 에이전트가 맡습니다'
     between its label and its select, so its select stands a line lower than 역할's.
   - Right: both selects on one line, the sentence under 모델's select.
+- A row of several controls must show a visible label for each of them, so each still says what it is once
+  a value stands in it.
+  1. Two kinds of control need no label of their own: one the setting row's own label already names —
+     the row's switch or main select; and one whose shown value names what it sets (`하위 조직 허용`).
+  2. A placeholder names a field only while it is empty: a control that can hold a value takes the label,
+     and a placeholder that would only repeat the label is not written — a placeholder stays only where it
+     shows the shape the value must take (`https://…`).
+  3. Each control is wrapped in the shared field with its label; no screen places a field's words itself.
+     The first row of a repeated list shows its labels above the controls, so they read as the column
+     heads and line up with the fields at every width; a later row shows its labels only where the row
+     wraps, below the `sm` breakpoint, where each field stands on a line of its own.
+  4. A row that only shows values, never edits them, is a properties list: each value stands under its
+     name, never bare values side by side.
+  - Wrong: an 주소 row of three fields under the one group label, showing `lab`, a URL and `2`, so once
+    filled none of them says which is the node, which the address and which the limit.
+  - Right: the same row with each field labelled — `노드 이름`, `URL`, `동시 요청`.
 - A text box that shares a row with anything else must be allowed to shrink with the row: its
   default width is, on a narrow screen, wider than the whole row and pushes what stands beside it
   off the edge.

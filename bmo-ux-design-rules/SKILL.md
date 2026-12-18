@@ -1,7 +1,7 @@
 ---
 name: "bmo-ux-design-rules"
 bundle: coder
-version: "1.30.0"
+version: "1.31.0"
 description: "The design rules for every screen a worker builds, restyles or reviews. Use before the first edit of any screen, when reviewing one, and before the work on a screen is closed."
 ---
 
@@ -118,9 +118,9 @@ Every rule here binds. A rule that does not fit a screen is reported, never bent
 Read the area files the work reaches before the first edit, and again for the sweep.
 
 - `layout.md` — page layout and content width, scrolling, tab bars, view switches, toolbars and top bars.
-- `controls.md` — forms, buttons and menus, search: where a field's description and error stand, where a
-  submit button stands, asking before changes are thrown away, how wide a dropped list is, a select whose
-  list searches.
+- `controls.md` — forms, buttons and menus, search: where a field's description and error stand, a row of
+  several fields, where a submit button stands, asking before changes are thrown away, how wide a dropped
+  list is, a select whose list searches.
 - `notices.md` — messages, notices, confirmations and always-visible indicators.
 - `lists.md` — tables, list items, reordering and choosing, navigators, conversations.
 - `floating.md` — modals, drawers, popovers, sheets, tooltips and Back.
