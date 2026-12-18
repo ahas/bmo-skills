@@ -268,3 +268,17 @@ every screen answers to and the sweep.
      at, builds a search field of its own, or words these lines itself.
   - Wrong: a select of three choices opening on a search field, a select of forty without one, or one
     screen's select given a search field above its list by hand.
+- A search that shows how many it found shows it inside the box, never on a line of its own.
+  1. The count stands at the right end of the field as its suffix, in small muted tabular text,
+     before the clear button where there is one. A search that steps through its hits reads
+     `{at}/{n}`; a list's search reads `{n}`. With nothing found it reads 0 (`0/0` when stepping),
+     and the box keeps its place. Where the search is folded to its button, the same figure
+     stands right beside the button.
+  2. No "N found" line and no "nothing found" line is set beside or under the box. An empty
+     list body and a select's line for nothing matched (point 5 of the select's rules) are not
+     this rule.
+  3. A search inside a long record — a room's conversation, a log — searches the whole record on
+     the server and goes to each hit, reading the lines around it. It never searches only what is
+     loaded, and it offers no "load more to search".
+  - Wrong: a search that shows "3 found" in a line under its box, "no messages found" when it
+    finds none, or "search only the loaded messages — load older ones" beside a conversation's search.
