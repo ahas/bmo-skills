@@ -13,6 +13,12 @@ every screen answers to and the sweep.
   something to fill in, a small form, a rename, a search — must stay a centered modal on mobile too,
   never a drawer. A question never stands in the message pill (`notices.md`).
 - A list to pick from, opened at a point on the screen, must be a popover at every width.
+- A menu, a context menu or a dropdown, must open on the press itself; no fetch is ever awaited before it
+  opens.
+  1. What it can offer without a read stands in it at once.
+  2. What needs a read is one disabled loading entry at the end, in place of a skeleton, and the read's
+     entries fill in there when it returns: nothing already under the pointer moves.
+  3. The check: with the menu's reads held back, the press still brings the menu up.
 - A modal on mobile must be centered in the visible part of the screen, so the virtual keyboard never
   covers its fields or its buttons.
 - A modal's layout must be designed for the modal. A list/detail layout made for a narrow side
