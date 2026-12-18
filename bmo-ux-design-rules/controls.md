@@ -235,6 +235,19 @@ every screen answers to and the sweep.
      under the row, so it is clear where it matched.
   4. List search must not be built separately per screen: it must use the project's shared search
      module.
+- A search box with under 240px of room, heading a narrow column or sharing a row with tabs or
+  actions, must stand as the shared search button, never as a narrow box.
+  1. The room is the width of the search's own place, never the window's: a narrow column on a wide
+     screen folds it, and a drawer with the room keeps the box.
+  2. The button is an icon button with the search icon, named by what it searches. Pressing it drops
+     the field from one of its edges at a comfortable width, 288px and never wider than the screen
+     less a gutter each side, and gives the field the focus, by a finger too.
+  3. It closes as any floating thing does (`floating.md`), and when the focus leaves it. The words
+     stay, and while they narrow the list the button stands marked.
+  4. It is built once: in bmo-ui it is `SearchButton`, folded by `useSearchFolds`, and the shared side
+     list folds its own. No screen draws a narrow box, a fold or a search button of its own.
+  - Wrong: a search box a few characters wide beside a row of tabs, or one squeezed between a narrow
+    list's edge and the buttons at its head.
 - A dropdown that picks a value — a select of one value or of several — searches by what its list
   holds, never by a screen's choice.
   1. It searches once it holds more than seven choices, and with seven or fewer it does not, save
