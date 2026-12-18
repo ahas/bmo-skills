@@ -235,6 +235,9 @@ every screen answers to and the sweep.
   bubble corner 8px (the large tier), bubble inner room 8px top and foot and 12px sides, 8px between
   bubbles of a run, 24px between runs, a 32px photo 8px from its bubble, a 14px meta line on a
   20px line with 4px between its parts.
+- The line saying a message's time stands beside the last line of its words. Where the words end in a block no
+  line runs through — a code block, a table, a card — it takes a row under the block, and the block keeps the
+  bubble's whole width.
 - Messages one after another from the same sender on the same side form a run, read as one block.
   1. Inside a run the bubbles stand a small step apart; between one run and the next stands a larger
      step, the same between every pair of runs.

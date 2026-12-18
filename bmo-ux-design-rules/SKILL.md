@@ -18,6 +18,9 @@ Every rule here binds. A rule that does not fit a screen is reported, never bent
   must not ask; changed, it must ask, and Back on the question keeps it open with the change.
 - Fix what the sweep finds in the same pass. Report the sweep under Checked, naming these rules.
   A place left unmet is named, with why; real work left for somebody goes into the report's 미결.
+- A fault of a design more than one screen can carry is fixed, in the same job, on every screen carrying the
+  pattern — found by searching the code, not only the screen pointed at — and its rule is written into this
+  skill. The report lists the screens swept and fixed and the rule added.
 
 ## Stack and components
 
@@ -88,6 +91,15 @@ Every rule here binds. A rule that does not fit a screen is reported, never bent
   measured on the row's highlight box.
 - Everything side by side in a header — title, marks, icons, avatars, badges, buttons — is centred on one
   axis, set once on the row.
+
+## Boxes and what they show
+
+- A box ends where what it shows ends: a line folded, clamped or scrolled out of sight takes no height and
+  keeps no room, in the layout and in any measurement taken of it.
+- A block inside a box — a quote, a code block, a table, a card, a folding block — takes the box's whole width,
+  folded or open, and folding or opening it never changes the box's width.
+- Room kept for something laid over one corner of a box narrows only what stands beside that thing, never a
+  block above it.
 
 ## Borders and dividers
 
