@@ -1,7 +1,7 @@
 ---
 name: "bmo-ux-design-rules"
 bundle: coder
-version: "1.24.0"
+version: "1.25.0"
 description: "The design rules for every screen a worker builds, restyles or reviews. Use before the first edit of any screen, when reviewing one, and before the work on a screen is closed."
 ---
 

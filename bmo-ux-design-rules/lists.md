@@ -309,6 +309,15 @@ every screen answers to and the sweep.
   1. When the answer takes its place, the answer's ground grows from the box the row's words stood in
      to the answer's bubble.
   2. The words are laid out at the bubble's size from the first frame and only move; nothing scales.
+- Whatever a speaker shows besides its messages — reasoning, tool calls, work in progress, a row
+  saying it is listening or waiting — wears the photo that speaker's messages wear in that
+  conversation.
+  1. The photo's size, its leading edge and its slide while messages are being chosen are the same as
+     an answer's, and what wears it slides with it.
+  2. Such blocks one after another from the same speaker share one photo, its foot level with the last
+     block's foot.
+  3. Where that speaker's messages wear no face, none of these does.
+  4. A line the screen says about a round, rather than the speaker, is a notice and wears none.
 - A reply shows what it answers at the head of its bubble: who said it and one line of it, and a small
   preview of what it carried where it carried something to see.
 - What arrives at the end of a conversation being read comes in moving, and nothing standing moves.
