@@ -321,6 +321,10 @@ every screen answers to and the sweep.
      block's foot.
   3. Where that speaker's messages wear no face, none of these does.
   4. A line the screen says about a round, rather than the speaker, is a notice and wears none.
+  5. The content of such a block stands in from the block's edge by the same inner room, the same
+     tokens, that the conversation's bubble keeps for its words, so its letters start where an
+     answer's letters start; a component's own default padding gives way to it, and the block still
+     takes no bubble ground.
 - A reply shows what it answers at the head of its bubble: who said it and one line of it, and a small
   preview of what it carried where it carried something to see.
 - What arrives at the end of a conversation being read comes in moving, and nothing standing moves.
