@@ -63,7 +63,7 @@ an unchecked value is told from one that does not exist.
   successor or newer model of the line, named, with when it came out and what changed: a new
   variant of the same model (another memory size, another edition) and a model only announced so
   far count too, with their announced price and date. `none` where the search looked and there is none; the runner reads it and the document does not
-  show it. Where no successor changes the choice, the answer says so in a sentence with the lines searched. It is filled from the line's news search, never from the seller pages
+  show it. Only where the absence of a successor changes the choice does the answer say so, in one sentence with the lines searched. It is filled from the line's news search, never from the seller pages
   alone, which list only what is already in stock; `unchecked` is written only where that news search
   ran and still could not settle it.
 - `STOCK: <the state> :: <when it was read> :: <the page it was read on>`: the selling state in
