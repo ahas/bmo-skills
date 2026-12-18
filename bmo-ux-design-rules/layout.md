@@ -159,6 +159,18 @@ every screen answers to and the sweep.
      toolbar, not into the tab bar's action area.
   5. Otherwise the content's action buttons must not be scattered; they are gathered at the right
      end of the tab bar row.
+  6. The tabs of a TODO list each hold one kind of waiting, and an item stands only in the tab its
+     state belongs to.
+     - **결재** holds items waiting for the owner's approval; it is never called '대기'.
+     - **대기** holds items waiting for their turn; it is never called '대기열'.
+     - **보류** holds only items the owner directly instructed to be held. No other person and no
+       program may put an item into this tab.
+     - Every other waiting stands in '대기' and is told apart by a chip: waiting on an earlier item
+       is '후속 대기', waiting on a deployment is '배포 대기'. A hold the owner did not instruct
+       carries a chip naming what it waits for, and that chip never uses the word '보류'.
+     - An item's chip never contradicts the tab the item stands in: a state belonging to another
+       tab is never written on a chip.
+     - Tabs stand in work-priority order, '결재' before '대기'.
 - **View switch**
   1. A view that is either on or off — original or translation, wrapped or not — must be a state
      toggle, not a split bar.
