@@ -206,6 +206,8 @@ every screen answers to and the sweep.
      draws one, and never a second.
   3. Information in the top bar must be a button that opens a popover, unless it is useful to see at
      all times. On mobile it must always be a button with a popover.
+  4. The top bar never repeats what a side panel already lists. The queue's Jobs stand in the TODO
+     panel alone, and a top-bar indicator of things under way carries only what no panel lists.
 - **Bars lying over a conversation**
   1. A view read as a conversation lays its top bar and its input bar over the list: each runs the
      view's full width with no rounding and no margin round it, on a translucent ground that blurs what
