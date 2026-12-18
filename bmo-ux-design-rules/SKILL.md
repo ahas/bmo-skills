@@ -1,7 +1,7 @@
 ---
 name: "bmo-ux-design-rules"
 bundle: coder
-version: "1.28.0"
+version: "1.29.0"
 description: "The design rules for every screen a worker builds, restyles or reviews. Use before the first edit of any screen, when reviewing one, and before the work on a screen is closed."
 ---
 
@@ -98,6 +98,8 @@ Every rule here binds. A rule that does not fit a screen is reported, never bent
   keeps no room, in the layout and in any measurement taken of it.
 - A block inside a box — a quote, a code block, a table, a card, a folding block — takes the box's whole width,
   folded or open, and folding or opening it never changes the box's width.
+- A folding block standing folded to a cut-off part of its contents shows a soft fade at its foot, so
+  folded reads apart from open; opened, it has none.
 - Room kept for something laid over one corner of a box narrows only what stands beside that thing, never a
   block above it.
 

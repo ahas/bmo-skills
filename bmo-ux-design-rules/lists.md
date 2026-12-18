@@ -294,7 +294,8 @@ every screen answers to and the sweep.
      line wherever that line leaves it room, and on its own line under the words only where it does
      not, so a short message is one line tall. Chips at its leading end, how long the turn took,
      anything standing between the words and the line, and words ending in a block no line runs
-     through put it on its own line, its trailing end at the bubble's trailing edge.
+     through or in a folding block, open or folded, put it on its own line, its trailing end at the
+     bubble's trailing edge. The line never covers a letter or a mark of the words.
   4. The line breaks between its two ends before it breaks inside its leading part: where they do
      not fit on one line, the leading part keeps a line of its own and the trailing end takes the
      line under it, at the trailing edge.
