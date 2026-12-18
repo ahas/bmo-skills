@@ -237,7 +237,8 @@ every screen answers to and the sweep.
   20px line with 4px between its parts.
 - The line saying a message's time stands beside the last line of its words. Where the words end in a block no
   line runs through — a code block, a table, a card — it takes a row under the block, and the block keeps the
-  bubble's whole width.
+  bubble's whole width. That row stands 8px clear of the block, the same gap as beside a last line of words,
+  folded or open and at every screen width.
 - Messages one after another from the same sender on the same side form a run, read as one block.
   1. Inside a run the bubbles stand a small step apart; between one run and the next stands a larger
      step, the same between every pair of runs.
