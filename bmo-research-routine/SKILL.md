@@ -82,8 +82,7 @@ bundle: worker
   `When and from what`), one line: the span of the research in KST with the minute's last digit
   blurred (`2026-10-21 03:26~05:1x KST`), the primary sources swept and what they were checked
   against (`1차 출처(공식 저장소 · 모델카드 · PyPI API) 전수 + 한국·영어 보도 대조`), and what the
-  research did not do, each counted at zero: `설치 0 · 빌드 0 · 실행 0 · 가중치 다운로드 0`. What it
-  did do is counted the same way: `우리 카드는 읽기만 했습니다`, `등록 정보와 258개 파일 목록`.
+  research did, counted: `우리 카드는 읽기만 했습니다`, `등록 정보와 258개 파일 목록`.
 - **The narration's own line is not the run's to write.** The document keeps the narration at its
   top with its length, and `bmo-research-kinds` 「The narration」 sets the script; the run writes `LISTEN:`
   and nothing about listening in the body.
@@ -98,8 +97,8 @@ bundle: worker
   1. `만든 곳 · 공개일 · 크기 · 라이선스` — the registry's own figures (the byte total, the file
      count, the licence file's words), and what the licence allows and forbids in one paragraph.
   2. `어떻게 만들어졌나 (논문 요약)` — the paper's method and evaluation, read whole; where there
-     is none, the section opens `논문 없음 —` and names what stands in for it (the card, the blog,
-     the repository).
+     is none, the section is not written and the section after it names what stands in for it (the
+     card, the blog, the repository).
   3. `제조사는 어떻게 구동하나` — the maker's own way of running it, the engine and the versions it
      names, the commands as the maker writes them. A dataset's reads `제조사는 어떻게 불러오나`.
   4. `제조사는 어떻게 쓰라고 하나` — the inputs, the settings, the prompt or template, and what the
@@ -126,8 +125,7 @@ bundle: worker
   10. `읽은 자료 목록 · 못 읽은 것` — every primary material read, each with its size (`카드 원문
       (26,990자)`, `논문 PDF 13쪽 전문`) and how far it was read (`전문`, `구조만 확인`, `요약만`);
       then `못 읽은 것.`, numbered, each with why (a gate, a login, a 404, a page drawn by script,
-      a file not downloaded by the order's rule) and whether its absence moves the conclusion; `없음`
-      where nothing was missed. What a source does not say is not among them: that is
+      a file not downloaded by the order's rule) and whether its absence moves the conclusion; where nothing was missed, `못 읽은 것.` is not written. What a source does not say is not among them: that is
       `적혀 있지 않은 것`, said where the value would have stood.
 - **A thing with no weights** (a skill bundle, a recipe, a test bed) keeps the skeleton and says in
   section 7 why the arithmetic does not apply, rather than dropping the section.
@@ -144,19 +142,17 @@ bundle: worker
     the first table rules the look-alikes in or out (`혼동 후보 전수`) so the reader knows which
     thing is meant.
   - `주장 심사` — the maker's claims judged in layers, with the table `제조사 주장 vs 제3자 측정 —
-    대조표`: columns `수치·주장 | 조건 | 잰 사람 | 날짜 | 출처 | 판정`, a row `제3자 측정 | 없음`
-    where nobody outside the maker measured, and `반대편 논거` set beside it.
+    대조표`: columns `수치·주장 | 조건 | 잰 사람 | 날짜 | 출처 | 판정`, no row for a measurement nobody outside the maker made (the sentence `제3자 재현 없음 (확인 시각)` says it), and `반대편 논거` set beside it.
   - `같은 범주 앞선 조사와 견주기` (English: `How it stands against earlier research`) — the earlier
     reports the question brought, each by its document number and title: what this subject changes from
     them, what it supersedes, what still holds, and which of their documents this research updates.
-    Where the question says none stands, one line says the category held no earlier report and nothing
-    is compared; never a comparison invented.
+    Where the question says none stands, the section is not written; never a comparison invented.
   - `우리 카드 산수` — 「Calculations shown whole」.
   - `쓸모 판정` — one of three, written with its mark: `ⓐ 시험하자`, `ⓑ 조각만 가져오자`,
     `ⓒ 안 씀, 계속 지켜봄`; ⓐ and ⓑ carry a `발주서 초안` for the job that follows: the grounds,
     the measurement plan, the rollback and what the job will not do.
   - `연표` — one table, dated.
-  - `사장님이 정하실 것` — opens with how urgent the decision is (`지금 급한 결정은 없다` where none),
+  - `사장님이 정하실 것` — opens with how urgent the decision is (written only where something is urgent),
     then the options as a table `선택지 | 무엇 | 사람 시간 | 레인 점유 | 되돌림`, and one line
     `권하는 순서`.
   - `아직 모르는 것` — the `UNCONFIRMED:` list, under that name.
@@ -165,7 +161,7 @@ bundle: worker
 
 - **Its sections, in this order,** under the origin line, which names the manual it follows from:
   - `결론` — the verdict, one paragraph: whether the maker's figures were reproduced, what was kept,
-    and what the owner has to do, `사장님이 하실 일은 없습니다` where nothing.
+    and what the owner has to do, left out where nothing.
   - `무엇이고 어디에 쓰나` — the opening (「The opening」).
   - `이걸로 정하실 것` — numbered options, each with `비용` and `되돌림`; `지금은 보관만(비용 0)`
     is always one of them, and the one recommended says `(권장)`.

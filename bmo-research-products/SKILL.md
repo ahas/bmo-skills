@@ -44,8 +44,8 @@ prompt does. Read it first; where the answer is no, none of what follows applies
   4. `SECTION: New products and prices`: the product line's news, set out in 「The product line's news」;
   5. one entry per candidate, between `===ITEM===` lines, each opening with `NAME:`;
   6. `UNCONFIRMED:`: what could not be checked.
-- **The verdict, the news section and what could not be confirmed are never left out**, whatever
-  else is.
+- **The verdict is never left out.** The news section and `UNCONFIRMED:` stand only where they
+  have something to hold; with none, the heading is not written either.
 - A one-product question (what does this cost, is this still sold) is a brief result like any
   one-value question, with no entries, no table and no section. Its line's news is searched all the
   same, and a successor or an announced price change found is a line of its own in the verdict.
@@ -62,8 +62,8 @@ an unchecked value is told from one that does not exist.
 - `NEWER: <the successor or the newest model>`: whether the same maker has since put out a
   successor or newer model of the line, named, with when it came out and what changed: a new
   variant of the same model (another memory size, another edition) and a model only announced so
-  far count too, with their announced price and date. `none` where the search looked and there is none, which is
-  itself worth knowing. It is filled from the line's news search, never from the seller pages
+  far count too, with their announced price and date. `none` where the search looked and there is none; the runner reads it and the document does not
+  show it. Where no successor changes the choice, the answer says so in a sentence with the lines searched. It is filled from the line's news search, never from the seller pages
   alone, which list only what is already in stock; `unchecked` is written only where that news search
   ran and still could not settle it.
 - `STOCK: <the state> :: <when it was read> :: <the page it was read on>`: the selling state in
@@ -95,8 +95,7 @@ an unchecked value is told from one that does not exist.
 - **It is written in `SECTION: New products and prices`**, after the comparison table and before the
   entries, so the news stands apart from the prices: one numbered line per item, newest first,
   `<date> · <the product> · <what happened> · <the price announced>` with its footnote, and a
-  rumour marked rumour. Where the period held nothing, the section says so in one line, naming the
-  period and the lines searched, which is itself worth knowing.
+  rumour marked rumour. Where the period held nothing, the section is left out.
 - **What the news changes in the answer**:
   - a product announced that can be bought or pre-ordered now is a candidate like any other, with
     its own entry;
@@ -274,8 +273,8 @@ Before writing the answer, check two things:
   photos as `IMAGE:` lines under it.
 - **Every product the answer sets before the reader is one to be seen, in its own entry and by
   itself.** Its entry carries the `IMAGE:` lines the bullets below ask for, or a line
-  "PICTURES: none :: <where you looked and what each page lacked>" saying a picture was looked for
-  and could not be had. A picture in one product's entry shows no other, and a product whose
+  "PICTURES: none :: <where you looked and what each page lacked>" saying to the runner that a
+  picture was looked for and could not be had; the document does not show that line. A picture in one product's entry shows no other, and a product whose
   entry carries neither is asked for again by the fill and sent back by the review before filing.
 - **Attach pictures for every product mentioned.**
   - How a thing looks is half of whether to buy it, and look-alike Chinese product lines cannot

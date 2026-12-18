@@ -87,7 +87,7 @@ bundle: worker
   figure, on which set, with which settings, about how long it takes, and whether the maker
   publishes the script and the data.
 - **What was read and what was not** is the middle's last section: every primary material read,
-  and every one that could not be read with what it answered, or none.
+  and every one that could not be read with what it answered.
 - **Tables and lists stand on lines of their own,** never run into a paragraph.
 - **A table is written whole:** its header row, then on the next line the separator row, a cell of
   dashes under each header cell, then one line per row; every line opens and closes with a pipe and

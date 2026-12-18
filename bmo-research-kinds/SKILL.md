@@ -188,12 +188,12 @@ bundle: worker
   - Where fewer pass than that, the entry says how many were found, rather than filling a group
     with pictures that failed.
   - A place to eat gets the groups `bmo-research-restaurants` sets.
-- **Never force one.** Where a part has nothing that passes, it says so in a line
-  "PICTURES: none :: <where you looked and what each page lacked>", which stands in place of its
-  pictures; a reason written loose in the body excuses no part, and a "PICTURES:" line naming no
-  reason states a fact alone. The line tells the reader why and the runner still asks for the
-  picture, so write it only after the images search and the pages its pictures could come from
-  were opened. A brief result is held to this too: its grounds are shown with what the value
+- **Never force one.** Where a part has nothing that passes, it carries a line
+  "PICTURES: none :: <where you looked and what each page lacked>" in place of its pictures. The
+  runner reads that line and the document does not show it, so the body never says that a picture
+  or a value is missing; a reason written loose in the body excuses no part, and a "PICTURES:" line
+  naming no reason states a fact alone. The runner still asks for the picture, so write the line
+  only after the images search and the pages its pictures could come from were opened. A brief result is held to this too: its grounds are shown with what the value
   belongs to, the product, the place, the thing or the screen it is read on, never with a chart or
   a picture of the value written out.
 - **The deployment keeps its own copy of every picture you name**, stored beside the search's document after
@@ -237,7 +237,8 @@ The request's options may give any of these; one not given is decided from the q
   is the shape of a search's answer; study material is its own kind, shaped wholly by
   `bmo-research-study-material`, and nothing here binds it.
 - **Two places are fixed and the middle is not.** Every result with a body opens with the
-  verdict and closes with what could not be confirmed. What stands between is the question's,
+  verdict and, where something could not be confirmed, closes with it; with nothing to confirm
+  `UNCONFIRMED:` is not written. What stands between is the question's,
   and no part is required: no introduction and no conclusion, since what was asked is the head's `TOPIC:` and
   the answer is the verdict.
 
@@ -276,7 +277,8 @@ The request's options may give any of these; one not given is decided from the q
     the kinds of a thing, options to pick between: what matters most stands first.
   - Neither is a set of parts to fill; a section with nothing of its own is not written.
 - **Every section carries its pictures,** as 「Pictures」 sets: a section without one, and without a
-  `PICTURES: none` line saying where it looked, is not finished. A chart or a diagram is no
+  `PICTURES: none` line saying where it looked (a line the runner reads and the document does
+  not show), is not finished. A chart or a diagram is no
   picture.
 - **A section is named for what it holds.** Each opens with `SECTION: <its name>`, the name saying
   what stands in it: the dispute so far, what the maker says, how the options divide. Never a

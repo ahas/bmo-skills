@@ -85,6 +85,17 @@ bundle: worker
   hope this helps".
   - Never written.
 
+## Nothing to show is not written
+
+- A line, a label, a table row or a whole section whose only content is that there is nothing to
+  show is not written: `사진: 없음`, `비고: 없음`, `해당 없음`, "Notes: none". Where nothing stands under a
+  heading, the heading goes too.
+- The fact that something is absent is written, as one sentence with its grounds, only where it
+  answers the question asked or would change the reader's decision: a product sold out (with the
+  page and the time it was read), a value that could not be confirmed (with what was tried).
+- A table cell that says a value is unknown or not published stays: it tells the reader how far
+  to trust the row.
+
 ## Words in Korean
 
 - Plain means the word people commonly say, not a native one. A Sino-Korean word or a loanword in
