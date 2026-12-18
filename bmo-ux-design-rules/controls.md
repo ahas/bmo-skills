@@ -98,8 +98,14 @@ every screen answers to and the sweep.
      that module's `useCloseGuard` guards a dialog or a sheet and `useLeaveGuard` a page, both fed
      by its helper that keeps a form's opened-with values once its data has loaded. No screen keeps a
      dirty flag of its own or writes its own question.
+  7. A press, a click, a focus, or leaving a field with its value unchanged is never a change,
+     including a press made before the form's data has landed. Each block that reads its own data
+     takes its opened-with values only once that read has landed. A value filled in as a default
+     stays no change until the reader changes it.
   - Wrong: a dialog opened and closed untouched asking whether to throw changes away, because the
     values it compares against were read before its data arrived.
+  - Wrong: clicking the name field of a settings modal marks it changed because a section further down
+    finished loading after the click.
 - A setting's choices must be its real values only; no choice stands for "the default" in place of a
   value.
   1. The value equal to the default carries `(기본값)` after it: in the list of choices, in the cell or
