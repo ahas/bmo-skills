@@ -1,6 +1,7 @@
 //! Reading the skill folders at a repository's root, as `docs/format.md` states them.
 
 use crate::Fault;
+use clap::ValueEnum;
 use gray_matter::Matter;
 use gray_matter::engine::YAML;
 use serde::{Deserialize, Serialize};
@@ -11,7 +12,7 @@ use std::path::{Path, PathBuf};
 pub const SKILL_FILE: &str = "SKILL.md";
 
 /// Which consumers receive a skill, as the skill's own front matter declares it.
-#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize)]
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, ValueEnum)]
 #[serde(rename_all = "lowercase")]
 pub enum Bundle {
   /// The plugin every general job worker is given.
@@ -20,29 +21,24 @@ pub enum Bundle {
   Coder,
   /// The plugin a producer's video runs are given.
   Producer,
-  /// A project skill one repository's checkout receives into its own skills folder.
-  Project,
 }
 
 impl Bundle {
-  const ALL: [Bundle; 4] = [Bundle::Worker, Bundle::Coder, Bundle::Producer, Bundle::Project];
-
   pub fn as_str(self) -> &'static str {
     match self {
       Bundle::Worker => "worker",
       Bundle::Coder => "coder",
       Bundle::Producer => "producer",
-      Bundle::Project => "project",
     }
   }
 
   fn named(name: &str) -> Option<Bundle> {
-    Bundle::ALL.into_iter().find(|bundle| bundle.as_str() == name)
+    Bundle::value_variants().iter().copied().find(|bundle| bundle.as_str() == name)
   }
 }
 
 /// One skill folder: its name, its bundle and every file it holds.
-#[derive(Clone, Debug, Serialize)]
+#[derive(Debug, Serialize)]
 pub struct Skill {
   pub name: String,
   pub bundle: Bundle,

@@ -38,7 +38,7 @@ const ALLOWED_HOSTS: [&str; 19] = [
 
 /// What may follow an `@`: the platform's operator's handle, the public package scopes, CSS at-rules, Vue's
 /// event shorthand and doc comment tags.
-const ALLOWED_AFTER_AT: [&str; 19] = [
+const ALLOWED_AFTER_AT: [&str; 17] = [
   "ahas",
   "nuxt",
   "nuxtjs",
@@ -53,11 +53,9 @@ const ALLOWED_AFTER_AT: [&str; 19] = [
   "theme",
   "source",
   "deprecated",
-  "generated",
   "stop",
   "reload",
   "update",
-  "apply",
 ];
 
 /// A host name ending in a top-level domain, and the names RFC 2606 reserves for examples.
@@ -149,16 +147,18 @@ fn hits(path: &str, text: &str) -> Vec<String> {
 /// markdown.
 fn read_files() -> Vec<PathBuf> {
   let root = Path::new(ROOT);
-  let mut paths: Vec<PathBuf> =
-    skill_names().iter().flat_map(|name| files_under(&root.join(name))).collect();
-  paths.extend(files_under(&root.join(".claude-plugin")));
-  paths.extend(files_under(&root.join("src")));
-  paths.extend(files_under(&root.join("docs")));
+  let folders = skill_names().into_iter().chain([".claude-plugin", "src", "docs"].map(str::to_owned));
+  let mut paths: Vec<PathBuf> = folders
+    .flat_map(|folder| {
+      let dir = root.join(folder);
+      files_under(&dir).into_iter().map(move |file| dir.join(file))
+    })
+    .collect();
   paths.extend(
-    ["README.md", "CLAUDE.md"]
-      .iter()
-      .map(|name| root.join(name))
-      .filter(|path| path.is_file()),
+    std::fs::read_dir(root)
+      .expect("the root reads")
+      .map(|entry| entry.expect("an entry reads").path())
+      .filter(|path| path.is_file() && path.extension().is_some_and(|extension| extension == "md")),
   );
   paths
 }

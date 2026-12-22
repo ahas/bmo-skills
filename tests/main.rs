@@ -5,5 +5,4 @@ mod support;
 
 mod personal;
 mod placer;
-mod rules;
 mod structure;

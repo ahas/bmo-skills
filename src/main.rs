@@ -2,7 +2,7 @@
 //! a consumer's tree (`docs/boundary.md`).
 
 use bmo_skills::{Bundle, Fault, VERSION, place_bundle, place_skill, read_skills};
-use clap::{Args, Parser, Subcommand, ValueEnum};
+use clap::{Args, Parser, Subcommand};
 use std::path::PathBuf;
 use std::process::ExitCode;
 
@@ -51,28 +51,10 @@ struct From {
 struct What {
   /// The bundle to write as a plugin.
   #[arg(long, value_enum)]
-  bundle: Option<PluginBundle>,
+  bundle: Option<Bundle>,
   /// The one skill to write.
   #[arg(long, value_name = "name")]
   skill: Option<String>,
-}
-
-/// The bundles a plugin is placed for.
-#[derive(Clone, Copy, ValueEnum)]
-enum PluginBundle {
-  Worker,
-  Coder,
-  Producer,
-}
-
-impl PluginBundle {
-  fn bundle(self) -> Bundle {
-    match self {
-      PluginBundle::Worker => Bundle::Worker,
-      PluginBundle::Coder => Bundle::Coder,
-      PluginBundle::Producer => Bundle::Producer,
-    }
-  }
 }
 
 fn main() -> ExitCode {
@@ -100,8 +82,8 @@ fn run(cli: Cli) -> Result<(), Fault> {
     }
     Verb::Place { what, into, from } => match (what.bundle, what.skill) {
       (Some(bundle), _) => {
-        let placed = place_bundle(&from.root, bundle.bundle(), &into)?;
-        let bundle = bundle.bundle().as_str();
+        let placed = place_bundle(&from.root, bundle, &into)?;
+        let bundle = bundle.as_str();
         println!("placed {} skills of the {bundle} bundle into {}", placed.skills, placed.path.display());
       }
       (None, Some(name)) => {

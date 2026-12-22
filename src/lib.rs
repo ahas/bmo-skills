@@ -51,5 +51,3 @@ impl fmt::Display for Fault {
     }
   }
 }
-
-impl std::error::Error for Fault {}

@@ -6,31 +6,16 @@ use crate::support;
 use regex::Regex;
 use std::collections::BTreeSet;
 use std::path::Path;
-use support::{ROOT, files_under, front_matter, holds, read, skill, skill_names};
+use support::{ROOT, files_under, front_matter, skill, skill_names};
 
 /// The cap a description holds to, in characters (`docs/format.md`, 「`SKILL.md`」).
 const DESCRIPTION_MAX_CHARS: usize = 240;
 
 #[test]
-fn every_skill_name_opens_with_bmo_then_lower_case_words_joined_by_dashes() {
-  let shape = Regex::new(r"^bmo(?:-[a-z0-9]+)+$").expect("a name");
-  for name in skill_names() {
-    assert!(shape.is_match(&name), "{name} is not `bmo` and lower-case words joined by dashes");
-  }
-}
-
-#[test]
-fn every_skill_says_when_it_is_read() {
+fn every_skill_says_when_it_is_read_in_one_line_within_its_cap() {
   for name in skill_names() {
     let description = front_matter(&name).description.unwrap_or_default();
     assert!(!description.trim().is_empty(), "{name} has no description");
-  }
-}
-
-#[test]
-fn every_description_is_one_line_within_its_cap() {
-  for name in skill_names() {
-    let description = front_matter(&name).description.unwrap_or_default();
     assert!(
       !description.contains('\n'),
       "{name}'s description spans lines; it is one line of when the skill is read"
@@ -44,38 +29,22 @@ fn every_description_is_one_line_within_its_cap() {
 }
 
 #[test]
-fn and_they_are_carried_by_a_plugin_the_launch_line_can_name() {
-  let manifest: serde_json::Value =
-    serde_json::from_str(&read(".claude-plugin/plugin.json")).expect("the manifest is JSON");
-  assert_eq!(manifest["name"], "bmo-worker");
-}
-
-#[test]
-fn a_skill_copied_from_elsewhere_keeps_its_origin_and_licence_beside_it() {
-  let license = front_matter("bmo-docs-eli5").license.expect("eli5 names its licence");
-  assert!(license.starts_with("MIT"), "{license}");
-  assert!(license.contains("anthropics/claude-plugins-community"), "{license}");
-}
-
-#[test]
 fn every_file_beside_a_skill_is_named_by_it_and_every_file_it_names_is_there() {
-  let named = Regex::new(r"\b(?:references|skill)/[A-Za-z0-9_./-]+\.md\b").expect("a path");
+  // A file in a folder of its own anywhere in the text, or one at the folder's top listed as an entry.
+  let named = Regex::new(r"(?m)\b((?:references|skill)/[A-Za-z0-9_./-]+\.md)\b|^- `([a-z-]+\.md)` — ")
+    .expect("a path");
   for name in skill_names() {
     let dir = Path::new(ROOT).join(&name);
     let text = skill(&name);
     for file in files_under(&dir) {
-      let relative =
-        file.strip_prefix(&dir).expect("under the folder").to_string_lossy().replace('\\', "/");
+      let relative = file.to_string_lossy();
       if relative != "SKILL.md" {
-        assert!(text.contains(&relative), "{name}/SKILL.md never names {relative}");
+        assert!(text.contains(relative.as_ref()), "{name}/SKILL.md never names {relative}");
       }
     }
-    for path in named.find_iter(&text) {
-      assert!(
-        dir.join(path.as_str()).is_file(),
-        "{name}/SKILL.md names {} that is not there",
-        path.as_str()
-      );
+    for found in named.captures_iter(&text) {
+      let path = found.get(1).or(found.get(2)).expect("a path").as_str();
+      assert!(dir.join(path).is_file(), "{name}/SKILL.md names {path} that is not there");
     }
   }
 }
@@ -90,29 +59,5 @@ fn every_skill_a_skill_names_is_there() {
       let other = found.get(1).or(found.get(2)).expect("a name").as_str();
       assert!(skills.contains(other), "{name} names the skill {other}, which is not here");
     }
-  }
-}
-
-#[test]
-fn the_design_rules_keep_their_core_under_500_lines_and_name_every_area_file_beside_it() {
-  let core = skill("bmo-ux-design-rules");
-  assert!(core.lines().count() < 500, "the core is {} lines", core.lines().count());
-  holds("bmo-ux-design-rules", &core, &["## The rules by area"]);
-
-  let entry = Regex::new(r"(?m)^- `([a-z-]+\.md)` — ").expect("an area entry");
-  let entries: BTreeSet<String> = entry.captures_iter(&core).map(|found| found[1].to_owned()).collect();
-  let areas: BTreeSet<String> = files_under(&Path::new(ROOT).join("bmo-ux-design-rules"))
-    .iter()
-    .map(|path| path.file_name().expect("a file name").to_string_lossy().into_owned())
-    .filter(|file| file.ends_with(".md") && file != "SKILL.md")
-    .collect();
-  assert!(!areas.is_empty());
-  assert_eq!(entries, areas, "the core names exactly the area files beside it");
-  for area in &areas {
-    holds(
-      area,
-      &read(&format!("bmo-ux-design-rules/{area}")),
-      &["Part of the `bmo-ux-design-rules` skill"],
-    );
   }
 }

@@ -5,8 +5,8 @@
 The skills a job worker is given, one folder per skill named by `bmo` and its category first, and the placer that
 hands them over. Each skill is a `SKILL.md` with the files it names; its front matter says which bundle
 it belongs to: the `worker` bundle every general job worker is given, the `coder` bundle a coder's
-coding and design runs are given, the `producer` bundle a producer's video runs are given, or `project`,
-a skill one repository's checkout keeps as its own. The repository runs nothing: a consumer's deployment runs `bmo-skills place`, which writes the worker
+coding and design runs are given, or the `producer` bundle a producer's video runs are given. The
+repository runs nothing: a consumer's deployment runs `bmo-skills place`, which writes the worker
 plugin in Claude Code's standard plugin layout, or one skill into its own folder, into the consumer's tree.
 
 ## Layout
