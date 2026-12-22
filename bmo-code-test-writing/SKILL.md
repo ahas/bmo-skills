@@ -1,13 +1,20 @@
 ---
 name: "bmo-code-test-writing"
 bundle: coder
-version: "1.0.0"
-description: "The three rules a test is written to: no waiting on the real clock, every process taken down with its descendants, and no check another test already makes. Use before writing or changing a test."
+version: "1.1.0"
+description: "Which test is worth writing, when a browser test is, and the rules it is written to: no real-clock wait, every process taken down, no check another test makes. Use before writing or changing a test."
 ---
 
 # Writing a test
 
-- **A test is paid for on every run of the suite after it**, so write it to these three rules.
+- **A test is paid for on every run of the suite after it**, so ask first whether it is worth
+  writing, then write it to the rules below.
+- **A test worth writing guards a behaviour whose break would hurt**: login, rights, secrets,
+  sending, saving, deleting, or logic others rely on. It never pins looks, wording or inner
+  structure, and never checks again what another test already checks.
+- **A browser test is written only for a flow whose break does serious harm** — login, rights,
+  secrets, sending, saving, deleting — and only where a browser is needed to show it; it runs once,
+  at one width. Everything else worth a test gets a fast one that starts no browser.
 - **A test never waits on the real clock.**
   - Where the code under it waits on an interval or a deadline, the module owning the wait gives a
     seam — a parameter, or an environment override it reads itself — and the test sets it short, so

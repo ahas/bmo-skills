@@ -159,7 +159,7 @@ every screen answers to and the sweep.
   4. Carried to the edge of the box that scrolls it, the list scrolls along.
   5. The keyboard moves it too: Space or Enter picks it up, the arrows move it a place at a time, Space or Enter
      sets it down, Escape puts it back.
-  6. It is worked by hand at a phone's width and on a wide screen, and a browser test keeps that working.
+  6. It is worked by hand at a phone's width and on a wide screen.
 - A list that can choose more than one item must let a drag choose a run of them.
   1. The drag chooses every item it passes, from where it began to where the pointer stands, and
      gives them up again when it comes back.

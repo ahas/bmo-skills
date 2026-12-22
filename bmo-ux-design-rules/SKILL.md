@@ -1,7 +1,7 @@
 ---
 name: "bmo-ux-design-rules"
 bundle: coder
-version: "1.34.0"
+version: "1.35.0"
 description: "The design rules for every screen a worker builds, restyles or reviews. Use before the first edit of any screen, when reviewing one, and before the work on a screen is closed."
 ---
 
@@ -14,6 +14,8 @@ Every rule here binds. A rule that does not fit a screen is reported, never bent
 - Load this skill again once a screen's work is done. Sweep only the screens this change built or touched,
   against this file's sections and the area files the change reaches, rule by rule on the running screen:
   hover, press, a scrollbar's edge, Back on a drawer, a phone's width.
+- A sweep is a look, done once by hand at a wide width and a phone's width. It leaves no test
+  behind, and it is not repeated for every theme, state, colour or surface.
 - Close every dialog, sheet and page form the change reached: untouched, or changed and changed back, it
   must not ask; changed, it must ask, and Back on the question keeps it open with the change.
 - Fix what the sweep finds in the same pass. Report the sweep under Checked, naming these rules.
@@ -57,7 +59,7 @@ Every rule here binds. A rule that does not fit a screen is reported, never bent
 ## Colour and contrast
 
 - Muted text still contrasts clearly. A badge's words read at 4.5:1 on every surface and theme: a darker step
-  of the same colour where needed, set once for every badge, measured in the browser and kept as a test.
+  of the same colour where needed, set once for every badge and measured in the browser once, when the shade is chosen.
 - Every clickable element differs from its rest colour on hover and on press (a Nuxt UI ghost button
   already does); a library component's own states, such as USwitch's, are left as shipped.
 - Waveforms, visualisers and progress fills are solid: the accent for done, one dimmed colour for the rest,
