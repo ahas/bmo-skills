@@ -50,9 +50,9 @@
 | `bmo-warm-prefix/` | 修改运行中的会话作为缓存前缀保留的内容 |
 | `src/` | `bmo-skills` 放置器：读取、列出和放置技能 |
 | `tests/` | 放置器的测试，以及检查技能是否符合格式的测试 |
-| `docs/` | 关于格式、边界和清单的权威文档 |
+| `docs/` | 关于格式、边界和个人数据规则的权威文档 |
 
-根目录下有 Cargo 清单、版本文件、附带韩语 ledger 的 `testbed.toml`、`rustfmt.toml`、`LICENSE` 和 `CLAUDE.md`。
+根目录下有 Cargo 清单、附带韩语 ledger 的 `testbed.toml`、`rustfmt.toml`、`LICENSE` 和 `CLAUDE.md`。
 本仓库采用 MIT 许可证。
 
 ## 文档
@@ -61,7 +61,6 @@
 |---|---|
 | `docs/format.md` | 技能目录的结构、front matter 与所属包，以及技能可以包含的内容 |
 | `docs/boundary.md` | 放置器的动词、清单、哪个单元从哪里接收哪些技能、每个技能会调用其他单元的什么，以及版本规则 |
-| `docs/inventory.md` | 每个文件的来源和位置、交给其他单元的内容、移植的测试，以及所有被替换的名称 |
 | `docs/PERSONAL-DATA.md` | 哪些个人数据绝不进入仓库、相应的值改放在哪里、允许的两个值，以及阻止它们进入的检查 |
 
 ## 版本

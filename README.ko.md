@@ -51,9 +51,9 @@ Code의 표준 플러그인 구조로, 또는 스킬 하나를 그 자체 폴더
 | `bmo-warm-prefix/` | 실행 중인 세션이 캐시된 프리픽스로 들고 있는 내용 바꾸기 |
 | `src/` | `bmo-skills` 배치기: 스킬 읽기, 나열하기, 배치하기 |
 | `tests/` | 배치기 테스트와, 스킬이 형식을 지키는지 보는 검사 |
-| `docs/` | 형식, 경계, 인벤토리에 대한 정식 문서 |
+| `docs/` | 형식, 경계, 개인정보 규칙에 대한 정식 문서 |
 
-루트에는 Cargo 매니페스트, 버전, 한국어 ledger를 곁들인 `testbed.toml`, `rustfmt.toml`, `LICENSE`, `CLAUDE.md`가
+루트에는 Cargo 매니페스트, 한국어 ledger를 곁들인 `testbed.toml`, `rustfmt.toml`, `LICENSE`, `CLAUDE.md`가
 있습니다. 이 저장소는 MIT 라이선스입니다.
 
 ## 문서
@@ -62,7 +62,6 @@ Code의 표준 플러그인 구조로, 또는 스킬 하나를 그 자체 폴더
 |---|---|
 | `docs/format.md` | 스킬 폴더의 형태, front matter와 번들, 스킬이 담을 수 있는 것 |
 | `docs/boundary.md` | 배치기의 동사, 매니페스트, 어느 유닛이 어디서 어떤 스킬을 받는지, 각 스킬이 다른 유닛에 무엇을 호출하는지, 버전 규칙 |
-| `docs/inventory.md` | 모든 파일의 출처와 위치, 다른 유닛에 넘긴 것, 이식한 테스트, 바뀐 모든 이름 |
 | `docs/PERSONAL-DATA.md` | 저장소에 절대 넣지 않는 개인정보, 그 값을 대신 두는 곳, 허용되는 두 값, 그리고 이를 막는 검사 |
 
 ## 버전

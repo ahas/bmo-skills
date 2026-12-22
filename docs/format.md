@@ -1,8 +1,8 @@
 # Format
 
-The shape a skill takes in this repository. The repository's tests hold every skill to it, and the
-placer reads it, so a consumer that keeps to `boundary.md` receives each skill the way the source tree's
-readers did.
+The shape a skill takes in this repository. The placer reads each skill's folder, name and bundle and
+refuses one that does not read; the repository's tests check the description, the files a skill names, the
+skills it names and personal values. The rest is held by review.
 
 ## One folder per skill
 

@@ -5,13 +5,12 @@ These rules hold every change to this repository.
 ## The documents come first
 
 - `docs/` is the canonical statement of what the repository holds and how it is read: `docs/format.md`
-  for the shape of a skill and its front matter, `docs/boundary.md` for the placer, who receives which
-  skills and what each skill calls on another unit, and `docs/inventory.md` for every file, where it comes
-  from and what replaced its personal values.
+  for the shape of a skill and its front matter, and `docs/boundary.md` for the placer, who receives which
+  skills and what each skill calls on another unit.
 - A change that would make a document wrong or incomplete repairs the document first, stating what is
   true now, and the skills, the placer or the checks are changed to match. A skill added, removed or
-  renamed is added to, removed from or renamed in the README's folder table and the boundary's call
-  table in the same commit.
+  renamed is added to, removed from or renamed in the README's folder table and, where it calls another
+  unit, the boundary's call table in the same commit.
 - A document states what is true now: no change history, no rationale told through an earlier design,
   no pasted source, signature or config fragment, and no file-and-line pins.
 
@@ -31,7 +30,7 @@ These rules hold every change to this repository.
 - **Every skill is one folder at the root,** named by the skill, holding its `SKILL.md` and the files it
   names; its front matter states its bundle (`docs/format.md`).
 - **A skill's whole is its own folder.** Adding one more skill changes its folder, the README's folder
-  table and the boundary's call table, and nothing in `src/` or `tests/`.
+  table and, where it calls another unit, the boundary's call table, and nothing in `src/` or `tests/`.
 
 ## Writing a skill
 
