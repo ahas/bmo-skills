@@ -1,7 +1,7 @@
 ---
 name: "bmo-ux-design-rules"
 bundle: coder
-version: "1.35.0"
+version: "1.36.0"
 description: "The design rules for every screen a worker builds, restyles or reviews. Use before the first edit of any screen, when reviewing one, and before the work on a screen is closed."
 ---
 
@@ -14,6 +14,8 @@ Every rule here binds. A rule that does not fit a screen is reported, never bent
 - Load this skill again once a screen's work is done. Sweep only the screens this change built or touched,
   against this file's sections and the area files the change reaches, rule by rule on the running screen:
   hover, press, a scrollbar's edge, Back on a drawer, a phone's width.
+- Work split into parts is swept once, in its last part, over every screen any part changed, in other
+  repositories too; a part that others follow takes no screen look.
 - A sweep is a look, done once by hand at a wide width and a phone's width. It leaves no test
   behind, and it is not repeated for every theme, state, colour or surface.
 - Close every dialog, sheet and page form the change reached: untouched, or changed and changed back, it

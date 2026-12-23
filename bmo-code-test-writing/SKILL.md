@@ -18,6 +18,8 @@ description: "Which test is worth writing, when a browser test is, and the rules
 - **A browser test is written only for a flow whose break does serious harm** — login, rights,
   secrets, sending, saving, deleting — and only where a browser is needed to show it; it runs once,
   at one width. Everything else worth a test gets a fast one that starts no browser.
+- **A failed browser test is mended from its own failure and run once more,** that test alone; no older
+  code is stood up to compare with. Work split into parts runs its browser tests in the last part alone.
 - **A test never waits on the real clock.**
   - Where the code under it waits on an interval or a deadline, the module owning the wait gives a
     seam — a parameter, or an environment override it reads itself — and the test sets it short, so

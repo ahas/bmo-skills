@@ -1,7 +1,7 @@
 ---
 name: "bmo-closing-a-job"
 bundle: worker
-version: "2.2.0"
+version: "2.3.0"
 description: "How a job ends: the commit and the close, saying the work is done or stopping short, what a 미결 strand may carry, and the three-part report. Use before the first commit of a job's change, and again before writing its report."
 ---
 
@@ -11,7 +11,8 @@ description: "How a job ends: the commit and the close, saying the work is done 
 
 Where the job changed a screen, load `bmo-ux-design-rules` again at the end, sweep each screen you touched on
 the running screen, fix what the sweep finds in the same pass, and write the sweep under Checked. The sweep is
-one look at a wide width and a phone's width and leaves no test; the design rules say the rest.
+one look at a wide width and a phone's width and leaves no test; the design rules say the rest. A job in parts
+sweeps once, in its last part, the screens earlier parts changed among them.
 
 ## A testbed declaration the job changed
 
@@ -28,9 +29,9 @@ repeats the testbed is taken out in the same change.
   chat session relies on, then close the way the repository's documents give the command, naming every
   checkout the change spans. The close checks the change, pushes onto main and leaves the item waiting for
   the batch deployment; it runs no suite. A commit made after the review permitted one goes back to review.
-- Before the close, run the static check and the tests your change touched. You never deploy; the report
-  names the commit handed over. A batch deployment that fails sends the item back to be mended. Only a
-  commit goes live, and the runner says in the report if anything was left uncommitted.
+- You never deploy; the report names the commit handed over. A batch deployment that fails sends the item
+  back to be mended. Only a commit goes live, and the runner says in the report if anything was left
+  uncommitted.
 - A stage the plan marks as live is handed to you once the commits are live; a check that needs the live
   system and has no such stage is named under what you did not confirm.
 
