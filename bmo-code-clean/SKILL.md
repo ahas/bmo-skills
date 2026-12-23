@@ -1,7 +1,7 @@
 ---
 name: "bmo-code-clean"
 bundle: coder
-version: "2.6.0"
+version: "2.7.0"
 description: "Read before writing or changing code: standing principles (no admin special case, hostile permissions, no fallback without consent) and the line pass, third after design patterns and refactoring, or alone for readability or a Rust crate."
 ---
 
@@ -28,6 +28,11 @@ description: "Read before writing or changing code: standing principles (no admi
 - **Numeric rules are signals, never gates.** A line count, an argument count, one assertion per
   test each say "look here", not "split this"; mechanically small functions are shallow, their logic
   entangled across them.
+- **A code file is comfortable at 600 to 800 lines, and past 2,000 it gets bad to read and change.**
+  Aim at 600 to 800 when writing new code. Neither number is an absolute cap: a somewhat larger file is
+  left alone, and one far past 2,000 or growing steadily is split. Never split just to reach a number,
+  and never reject a change for the length alone. Generated files and code vendored from elsewhere
+  don't count.
 - **The measure is the reader's load:** how much a developer must hold in mind to change this, and
   how plainly it is shown. A deep module, a simple interface over much hidden work, beats many
   shallow ones.

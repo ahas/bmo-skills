@@ -1,7 +1,7 @@
 ---
 name: "bmo-code-test-writing"
 bundle: coder
-version: "1.1.0"
+version: "1.2.0"
 description: "Which test is worth writing, when a browser test is, and the rules it is written to: no real-clock wait, every process taken down, no check another test makes. Use before writing or changing a test."
 ---
 
@@ -9,6 +9,9 @@ description: "Which test is worth writing, when a browser test is, and the rules
 
 - **A test is paid for on every run of the suite after it**, so ask first whether it is worth
   writing, then write it to the rules below.
+- **One run of a repository's tests aims at 5 minutes.** It is no absolute cap: somewhat over is
+  tolerated, and a change is never rejected for that alone. Where a run is far past it or keeps
+  growing, cut the slowest tests first.
 - **A test worth writing guards a behaviour whose break would hurt**: login, rights, secrets,
   sending, saving, deleting, or logic others rely on. It never pins looks, wording or inner
   structure, and never checks again what another test already checks.
