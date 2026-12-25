@@ -1,8 +1,8 @@
 ---
 name: "bmo-tools-researching-and-benching"
 bundle: worker
-version: "1.2.1"
-description: "How a job researches, benches or tunes something the lab runs: the maker's material first, every option tried, one final document in the deployment's 아티팩트. Use before the first step of any item that measures, compares, tunes or researches."
+version: "1.3.0"
+description: "How a job researches, benches or tunes something the lab runs: the maker's material first, every option tried, one final document in the deployment's document store. Use before the first step of any item that measures, compares, tunes or researches."
 ---
 
 # Researching and benching
@@ -15,9 +15,9 @@ flowchart TD
   B --> C[Measure]
   C --> D{An option left that a job can try now?}
   D -- yes --> E[Try the next option] --> C
-  D -- no --> F[Final document and its narration]
+  D -- no --> F[Final document]
   F --> G[Bench lock released]
-  G --> H[Narration spoken, then the report]
+  G --> H[Report]
 ```
 
 - **1. The maker's material first.** How the thing is built and how it is tuned are read from its
@@ -28,8 +28,7 @@ flowchart TD
   `bmo-research-deep-dives` skill, and the `bmo-research-routine` skill for the report it makes.
 - **2. What our lab can do with it.** The lab's machines and cards are read from the brain's chunk on
   the compute nodes, `knowledge/compute-nodes-gpu.md`, never from memory. GPU work goes on the GPU node
-  pool through each node's card arbiter: a card is taken by its hold, never by stopping
-  another's service by hand.
+  pool: a card is taken on a turn, by the way the deployment sets, never by stopping another's service by hand.
 - **3. Measure.** Every figure stands beside the maker's own for the same measure, with the
   conditions of each; a run is repeated and its spread written; raw logs stay where the repository
   keeps its measurements. A value that cannot be measured now is a calculation shown whole.
@@ -65,8 +64,8 @@ flowchart TD
 
 ## The final document
 
-- **A deep dive in the deployment's 아티팩트,** filed with `bmo artifact doc` and given its narration with
-  `bmo brief-attach` as the `bmo-asking` skill says: what the maker states first, then the method, the raw material,
+- **A deep dive in the deployment's document store,** filed as the `bmo-asking` skill says, with its narration
+  where that skill gives it one: what the maker states first, then the method, the raw material,
   the tables and figures, the reasoning behind the verdict, the configuration adopted, and the
   options for later.
 - **What was collected and what was made is shown in it.** Every reference gathered beforehand and every
@@ -74,16 +73,13 @@ flowchart TD
   skill's rule for a document's pictures says, never left as a list of attached files.
 - **What is still open is only what no job can reach now,** each with what puts it there. A value a
   job could have measured is measured, never marked `추정` or `확인 필요`.
-- **The narration** is written by the research skills' rule for it, the `bmo-research-kinds` skill's
-  「The narration」.
-- **It is reported only once its voice is ready.** `bmo brief-attach <document number> <file>` returns once the
-  document keeps its sound. Where it ends with a failure, run it again. Only then does the document's address
-  go into the report.
+- **A document that takes a narration is reported only once its sound is kept.** Where attaching it fails, it is
+  run again. Only then does the document's address go into the report.
 
 ## The bench lock
 
 - **A bench lock is whatever the job took so a measurement owns the lab:** a service stopped and its
-  requests refused, an engine emptied, a card held through its arbiter.
+  requests refused, an engine emptied, a card's turn held.
 - **The job releases it before it reports:** the best configuration brought back up and its health
   read through its own checks, requests let through again, every card hold let go. The report says
   what was released and at what time.

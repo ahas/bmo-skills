@@ -1,7 +1,7 @@
 ---
 name: "bmo-code-korean-out"
 bundle: coder
-version: "1.2.0"
+version: "1.2.1"
 description: "Taking the Korean out of a bundle of code files as the Korean-in-the-code ledger asks. Use when an item hands you files or a directory to clear of Korean, or before writing any Korean into a code file."
 ---
 
@@ -87,7 +87,7 @@ test expectations and the document that quotes it.
 
 - A: the running report, the TODO readings and verbs, the word chain, a work order's edits and
   checkout hold, a job's question, the resident turn's notes, the control routes' refusals and the
-  Telegram message kinds moved into the pack — the commit titled 「#1479 사람이 읽는 문장을 언어팩으로」.
+  chat message kinds moved into the pack — the commit titled 「#1479 사람이 읽는 문장을 언어팩으로」.
 - B: `chat/chat/kinds.test.ts` checking by key with neutral input, in the same commit.
 - C: the commit titled 「#1479 예시(주석): 주석의 오너를 the owner로」.
 - D: the commit titled 「#1479 예시(읽지 못하는 언어): KakaoChatServer.cs의 주석과 메시지를 영어로」.

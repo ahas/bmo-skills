@@ -1,8 +1,8 @@
 ---
 name: "bmo-asking"
 bundle: worker
-version: "2.4.1"
-description: "How a job asks: a real choice between genuinely open options goes to its supervisor with bmo job ask, and a document for the owner is filed in the deployment's 아티팩트. Use before asking anything or handing the owner any document."
+version: "2.5.0"
+description: "How a job asks: a real choice between genuinely open options goes to its supervisor with bmo job ask, and a document for the owner is filed in the deployment's document store. Use before asking anything or handing the owner any document."
 ---
 
 # Asking
@@ -26,8 +26,8 @@ description: "How a job asks: a real choice between genuinely open options goes 
 - **It is read at a glance.** The question in a few lines, each option one short line, the reason one line,
   all in English: the supervisor puts what reaches the owner into his language. A command the supervisor is to
   run is named in words, short; no script, code block, hash, long address or encoded payload goes into any of
-  them: `bmo job ask` refuses such words and opens nothing. A long reading goes into the archive (below) and its
-  address into the question.
+  them: `bmo job ask` refuses such words and opens nothing. A long reading goes into the document store (below)
+  and its address into the question.
 - **The command:**
   `bmo job ask --item <id> --question '<무엇을 정해야 하는지>' --why '<왜 네가 못 정하는지 한 줄>' --option '<하나>' --option '<다른 하나>' --recommend <추천 번호>`.
   - **A question is a decision, never a talk, an order or a request.** It always puts two options or more, each
@@ -94,21 +94,13 @@ description: "How a job asks: a real choice between genuinely open options goes 
 
 ## A document for him to read
 
-- **It goes into the deployment's own 아티팩트 and nowhere else.** Write it as markdown in your scratch folder
-  and file it with `bmo artifact doc --title '<제목>' --body <file>`,
-  or an HTML page with `--html <file>`. It prints the document's number and the address to hand over.
-  - With no `--chat` it is his own.
-  - `--replace <id>` rewrites it under its number as the design moves.
-  - A long reading he studies — how something is built, a deep investigation — also takes a narration:
-    `bmo brief-attach <document number> <file>` with a script for the ear by the research skills' rule for
-    a narration, the `bmo-research-kinds` skill's 「The narration」, spoken in the supervisor's
-    voice and kept at the document's head as its 들으며 보세요 band.
-  - The narration file is the written words, kept as the narration's transcript: names, acronyms and
-    figures stand as you would write them. The voice unit derives the spoken words from it, the same
-    words as a Korean reader says them aloud, and checks them.
-  - A document with a narration is handed over only once its sound is kept: `bmo brief-attach` returns
-    once it is, and ends with a failure where it is not, and then it is run again.
-  - The address it prints goes into your question, or opens your report as the
+- **It goes into the deployment's own document store and nowhere else.** Write it as markdown, or as an HTML
+  page, in your scratch folder and file it with the command a memory called up for this step gives; where none
+  is called up, put the document's content in your report.
+  - A long reading he studies — how something is built, a deep investigation — also takes a narration where a
+    called-up memory says how a document is given one: a script for the ear by the research skills' rule for
+    a narration, the `bmo-research-kinds` skill's 「The narration」. Where none is called up, it goes without one.
+  - The address filing it gives goes into your question, or opens your report as the
     `bmo-closing-a-job` skill sets.
 - **A page hosted elsewhere is out of his reach** once this session is gone, kept on somebody
   else's terms — a claude.ai artifact, a Claude Docs document, a gist, a paste. The tools that

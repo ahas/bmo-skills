@@ -98,16 +98,14 @@ a skill is a major change (「Versions」).
 A skill reaches another unit only through words it tells a job to run or to read. A `bmo` command is bmo-cli's,
 which hands it to the unit that serves it, as bmo-cli's own boundary document states: `job ask`, `job
 stop-here` and `job add` go to bmo-job; `job borrow`, `job done` and the document reload to bmo-agency;
-`artifact doc` to bmo-artifact; `brief-attach` to bmo-voice; `check` and `cargo` to bmo-testbed. A skill
-that calls no other unit has no row.
+`check` and `cargo` to bmo-testbed. A skill that calls no other unit has no row.
 
 | Skill | What it calls | The unit that answers |
 |---|---|---|
-| `bmo-asking` | `job ask`, both to ask and to answer a talk; `artifact doc`; `brief-attach` | bmo-job; bmo-artifact; bmo-voice |
+| `bmo-asking` | `job ask`, both to ask and to answer a talk | bmo-job |
 | `bmo-beyond-the-checkout` | `job borrow`; the report's 미결; the checkout's own `CLAUDE.md`; the platform's infrastructure repository | bmo-agency; the job's supervisor; the checkout; outside every unit |
 | `bmo-closing-a-job` | `job done`; `job stop-here` and `job add`; the close and the suite it runs; the testbed declaration's check steps and the static and change checks that make a Cargo step redundant; the document reload | bmo-agency; bmo-job; bmo-job; bmo-testbed; bmo-agency |
 | `bmo-code-korean-out` | `check korean` and its `--settle`; `check quick`; `cargo clippy` and `cargo fmt`; the language pack and its document | bmo-testbed; bmo-testbed; bmo-testbed; bmo-web |
-| `bmo-docs-eli5` | `artifact doc --html` | bmo-artifact |
 | `bmo-docs-plain-writing` | the chat agent's answer-shape rulebook; the send path's dash replacement | bmo-agency; bmo-agency |
 | `bmo-open-source-audit` | `check`; the forbidden-names file and the audit records in the deployment's data folder; the umbrella repository's privacy scan | bmo-testbed; the deployment; the umbrella repository |
 | `bmo-release-audit` | the relation rules, the install steps that write relation tuples and the declared defaults of the repositories a release holds; the report's document | the units that hold them; bmo-artifact |
@@ -118,10 +116,10 @@ that calls no other unit has no row.
 | `bmo-research-restaurants` | `eye/see`; the asker's own rule, through `research/rulebook` in a run and `research/skill` elsewhere | bmo-eye; bmo-research |
 | `bmo-research-routine` | the brain; the arbiter's card holds; the archive; the voice | bmo-brain; bmo-arbiter; bmo-artifact; bmo-voice |
 | `bmo-tools-find-skills` | the skills.sh directory and its `npx skills` commands; `bmo/skill_put`, the chat agent's save of a personal skill; this repository's rule for writing a built-in skill | outside every unit; bmo-agency; this repository |
-| `bmo-tools-researching-and-benching` | `job ask`; `artifact doc`; `brief-attach`; the brain's knowledge chunk on the compute nodes; a card's hold through its node's arbiter | bmo-job; bmo-artifact; bmo-voice; bmo-brain; bmo-arbiter |
+| `bmo-tools-researching-and-benching` | `job ask`; the brain's knowledge chunk on the compute nodes | bmo-job; bmo-brain |
 | `bmo-ux-nuxt-ui` | the Nuxt UI MCP server's `search-components`, `search-composables` and `search-icons`; the launch line document that says which line carries it; the outside documentation sites it links | outside every unit, handed over by the agency's launch line; bmo-agency; outside every unit |
 | `bmo-ux-wording` | bmo-web's `WORDING.md` at that repository's root and the console's Korean pack, which the guide names | bmo-web |
-| `bmo-video-shotcraft` | `bmo/theater_file`; the video-shotcraft studio's own repository and its `tools/render-on-card.py`, which takes a card ticket | bmo-theater; outside every unit; bmo-arbiter |
+| `bmo-video-shotcraft` | the video-shotcraft studio's own repository and its `tools/render-on-card.py`, which waits for a card's turn | outside every unit; bmo-arbiter |
 | `bmo-warm-prefix` | the launch lines and the document reload | bmo-agency |
 
 ## Words other units match
