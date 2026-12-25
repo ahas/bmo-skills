@@ -1,7 +1,7 @@
 ---
 name: "bmo-open-source-audit"
 bundle: coder
-version: "1.1.0"
+version: "1.1.1"
 description: "What a public BMO repository must never carry and how to check before a commit, a push or going public. Use before committing in a public repository, changing its visibility, writing sample values, or adding defaults and downloads."
 ---
 
@@ -74,5 +74,5 @@ tests, fixtures, docs, commit messages, branch names or file names.
 ## What may stay
 
 - English words that match a name by chance (an emotion called joy, a verb), upstream code of a fork and its
-  own history (bmo-note carries AFFiNE's), and names the list marks as public (the account framework the console
+  own history (a forked notes app carries its maker's), and names the list marks as public (the account framework the console
   is built on, the hub, the platform's own domains for its public site and console).

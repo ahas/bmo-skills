@@ -19,7 +19,7 @@ skills it names and personal values. The rest is held by review.
 - **A skill's name opens with `bmo`, then its category where it takes one,** then the skill's own words:
   lower-case words joined by dashes, as `bmo-code-clean` or `bmo-code-korean-out`. The category says what kind of work the
   skill is for, so a listing falls into groups by itself and a reader knows it by the name alone.
-- **The categories are these six,** and a skill takes the one its work belongs to:
+- **The categories are these five,** and a skill takes the one its work belongs to:
 
 | Category | Holds |
 |---|---|
@@ -28,7 +28,6 @@ skills it names and personal values. The rest is held by review.
 | `docs` | How a document, an explanation or the git record is written |
 | `tools` | Driving an outside program, or a kind of work carried out with one |
 | `video` | How a video is made: the studio it is made with, its shots and timing, the render and the frames checked before it goes out |
-| `research` | How a question is researched and its result written: which kind of request it is, what each kind reads, checks and attaches, and the shape and the words its document takes |
 
 - **A skill whose rules hold in any harness and any project always takes a category:** a standard of
   how the work is done, or an outside tool used anywhere. A line naming how this system carries out one
@@ -36,7 +35,7 @@ skills it names and personal values. The rest is held by review.
   carried out through its commands, its archive, its services or its worker's texts, takes one where its
   work belongs to one of them, and a procedure of this system's own jobs takes none: its words follow
   `bmo`, as `bmo-closing-a-job`.
-- **A seventh category is added here first,** with what it holds; a skill in a category already here
+- **A sixth category is added here first,** with what it holds; a skill in a category already here
   changes nothing outside its folder.
 
 ## `SKILL.md`

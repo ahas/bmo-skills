@@ -86,8 +86,7 @@ bmo-skills place --skill <name> --into <dir> [--from <root>]
 | a coder's run | the `coder` bundle and five of the `worker` skills | the agency's coder plugin directory, through its launch line | its coding and design work reads those skills |
 | a producer's run | the `producer` bundle and every `worker` skill | the agency's producer plugin directory, through its launch line | its video work reads those skills |
 | a scout's and a verifier's run | the `worker` bundle's manifest and the `worker` skills the agency chooses for the role | the agency's plugin directory of that role, through its launch line | its planning or review reads those skills |
-| bmo-research | the research skills its runner names: every `bmo-research-…` skill and `bmo-docs-plain-writing` | its own deploy tree's `prompts/skills/`, each placed with `place --skill <name>` for every name `bmo-research skills` prints, at its build | its runner composes a run's instructions of the skills' bodies, and its tool's two skill readers answer one whole |
-| the chat agent's sessions | the research skills | bmo-research's placed copy, through the tool `research/skill` the chat line's `research` namespace carries | the tool's description names each skill with the kind of request it binds; the chat agent reads the one that fits, with the asker's own rule for it, before it answers such a request itself |
+| bmo-research | `bmo-docs-plain-writing` | its own deploy tree's `prompts/skills/`, placed with `place --skill <name>` at its build | its runner puts the skill's body whole into a run's instructions |
 | gates | none | | |
 
 A consumer that keeps a skill's name in its own text or policy relies on that name: renaming or removing
@@ -109,12 +108,6 @@ stop-here` and `job add` go to bmo-job; `job borrow`, `job done` and the documen
 | `bmo-docs-plain-writing` | the chat agent's answer-shape rulebook; the send path's dash replacement | bmo-agency; bmo-agency |
 | `bmo-open-source-audit` | `check`; the forbidden-names file and the audit records in the deployment's data folder; the umbrella repository's privacy scan | bmo-testbed; the deployment; the umbrella repository |
 | `bmo-release-audit` | the relation rules, the install steps that write relation tuples and the declared defaults of the repositories a release holds; the report's document | the units that hold them; bmo-artifact |
-| `bmo-research-deep-dives` | `web_fetch` | the web tools of the tool host's `web` namespace |
-| `bmo-research-investment` | the site tools the task's catalogue lists | the web tools of the tool host's `web` namespace |
-| `bmo-research-kinds` | `eye/see`; `web_search`, `web_fetch` and the site tools the task's catalogue lists; the voice that speaks the narration; `research/run`, the one way a research runs | bmo-eye; the web tools of the tool host's `web` namespace; bmo-voice; bmo-research |
-| `bmo-research-products` | `web_fetch` and the site tools the task's catalogue lists; the chat agent's answer-shape rulebook | the web tools of the tool host's `web` namespace; bmo-agency |
-| `bmo-research-restaurants` | `eye/see`; the asker's own rule, through `research/rulebook` in a run and `research/skill` elsewhere | bmo-eye; bmo-research |
-| `bmo-research-routine` | the brain; the arbiter's card holds; the archive; the voice | bmo-brain; bmo-arbiter; bmo-artifact; bmo-voice |
 | `bmo-tools-find-skills` | the skills.sh directory and its `npx skills` commands; `bmo/skill_put`, the chat agent's save of a personal skill; this repository's rule for writing a built-in skill | outside every unit; bmo-agency; this repository |
 | `bmo-tools-researching-and-benching` | `job ask`; the brain's knowledge chunk on the compute nodes | bmo-job; bmo-brain |
 | `bmo-ux-nuxt-ui` | the Nuxt UI MCP server's `search-components`, `search-composables` and `search-icons`; the launch line document that says which line carries it; the outside documentation sites it links | outside every unit, handed over by the agency's launch line; bmo-agency; outside every unit |
@@ -129,14 +122,6 @@ The skills keep these exactly as written, since another unit reads them as writt
 - **A report's strand marks,** read by the job's supervisor: `미결`, and the two marks that open each strand of one,
   `감독자 몫:` and `요청자 몫:`, each naming a part in the work and never a person or an agent.
 - **The item states as bmo-web's console names them:** `재개 대기` and `중지`.
-- **The names and the sections bmo-research composes a run of:** every research skill's name as its
-  `prompts/runner.toml` names it; each heading it cuts a skill at, `Whether this rulebook applies at all` in
-  every research skill but `bmo-research-kinds` and `bmo-research-references`, `The narration` and
-  `The shape of the body` in `bmo-research-kinds` and `The review` in `bmo-research-deep-dives`; the
-  structure lines a result writes
-  (`ANSWERED:`, `TITLE:`, `RULE:`, `VERDICT:`, `SECTION:`, `UNCONFIRMED:` and the rest), which its document
-  reader matches; and the line `THE ASKER'S OWN RULE:` its skill readers answer a person's own rule under,
-  which `bmo-research-restaurants` names.
 - **The command forms** of every `bmo` command in the table above, as bmo-cli and the unit behind it read
   them. A skill names each by the bare `bmo`, the entry point bmo-cli links onto `PATH`.
 

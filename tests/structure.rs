@@ -6,7 +6,7 @@ use crate::support;
 use regex::Regex;
 use std::collections::BTreeSet;
 use std::path::Path;
-use support::{ROOT, files_under, front_matter, skill, skill_names};
+use support::{ROOT, files_under, front_matter, read, shown, skill, skill_names};
 
 /// The cap a description holds to, in characters (`docs/format.md`, 「`SKILL.md`」).
 const DESCRIPTION_MAX_CHARS: usize = 240;
@@ -51,13 +51,28 @@ fn every_file_beside_a_skill_is_named_by_it_and_every_file_it_names_is_there() {
 
 #[test]
 fn every_skill_a_skill_names_is_there() {
-  let named =
-    Regex::new(r"`([a-z0-9]+(?:-[a-z0-9]+)*)`(?: skill| 「)|bmo-worker:([a-z0-9-]+)").expect("a name");
+  // A name followed as a skill is, a plugin call, or any backticked name of a skill's shape.
+  let named = Regex::new(
+    r"`([a-z0-9]+(?:-[a-z0-9]+)*)`(?: skill| 「)|bmo-worker:([a-z0-9-]+)|`(bmo(?:-[a-z0-9]+){2,})`",
+  )
+  .expect("a name");
+  // A base library of that shape, which is no skill.
+  let libraries = ["bmo-app-sdk"];
   let skills: BTreeSet<String> = skill_names().into_iter().collect();
   for name in &skills {
-    for found in named.captures_iter(&skill(name)) {
-      let other = found.get(1).or(found.get(2)).expect("a name").as_str();
-      assert!(skills.contains(other), "{name} names the skill {other}, which is not here");
+    let dir = Path::new(ROOT).join(name);
+    for file in files_under(&dir)
+      .iter()
+      .filter(|file| file.extension().is_some_and(|kind| kind == "md"))
+    {
+      let relative = shown(&dir.join(file));
+      for found in named.captures_iter(&read(&relative)) {
+        let other = found.iter().skip(1).flatten().next().expect("a name").as_str();
+        assert!(
+          skills.contains(other) || libraries.contains(&other),
+          "{relative} names the skill {other}, which is not here"
+        );
+      }
     }
   }
 }

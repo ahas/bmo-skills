@@ -30,16 +30,6 @@ front matter にどのバンドルに属するかを記します。バンドル�
 | `bmo-docs-plain-writing/` | 人が読むあらゆる文章を、機械が書いたように読まれないように書く |
 | `bmo-open-source-audit/` | 公開リポジトリに決して含めてはならないものと、コミット・公開前のチェック |
 | `bmo-release-audit/` | 三つの原則（管理者の特例禁止、敵対的な権限、設計されていないフォールバック禁止）を破るもの、リリース前の総点検、監査ごとに出す報告書 |
-| `bmo-research-deep-dives/` | ディープダイブが問いを立て、作り手の資料を先に読み、ページのレビューを受ける方法 |
-| `bmo-research-economy-brief/` | 一日の経済ニュースと数値のブリーフを書く |
-| `bmo-research-investment/` | お金をどこに置くかに答える：戦略、銘柄、エントリーとエグジット |
-| `bmo-research-kinds/` | あらゆる検索が質問の種類ごとに確かめ添えるものと、結果の形 |
-| `bmo-research-products/` | 買う物を探す：販売先の順序、製品ラインのニュース、在庫、本当の割引、海外の実質価格 |
-| `bmo-research-references/` | 描画のための参考画像を資料集にまとめる |
-| `bmo-research-restaurants/` | 食べる場所や出前を勧める。尋ねた人自身のルール、なければ既定のルールで |
-| `bmo-research-routine/` | 誰かが作ったものを調べ、測り、報告する |
-| `bmo-research-security-advisories/` | 脆弱性やセキュリティ勧告に答える：影響、修正、パッチ手順 |
-| `bmo-research-study-material/` | 主題を教える学習資料を書く |
 | `bmo-tools-find-skills/` | 公開スキルの中からタスクに合うスキルを探す |
 | `bmo-tools-playwright-cli/` | ブラウザの操作と Playwright テストの作成。リファレンス付き |
 | `bmo-tools-researching-and-benching/` | ラボで動かしているものの調査、ベンチマーク、チューニング |
