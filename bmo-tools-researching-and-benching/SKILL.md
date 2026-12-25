@@ -2,7 +2,7 @@
 name: "bmo-tools-researching-and-benching"
 bundle: worker
 version: "1.3.0"
-description: "How a job researches, benches or tunes something the lab runs: the maker's material first, every option tried, one final document in the deployment's document store. Use before the first step of any item that measures, compares, tunes or researches."
+description: "How a job researches, benches or tunes something the lab runs: the maker's material first, every option tried, one final document in the document store. Use before the first step of any item that measures, compares, tunes or researches."
 ---
 
 # Researching and benching
