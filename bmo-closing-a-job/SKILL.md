@@ -1,7 +1,7 @@
 ---
 name: "bmo-closing-a-job"
 bundle: worker
-version: "2.3.0"
+version: "2.4.0"
 description: "How a job ends: the commit and the close, saying the work is done or stopping short, what a 미결 strand may carry, and the three-part report. Use before the first commit of a job's change, and again before writing its report."
 ---
 
@@ -41,8 +41,12 @@ repeats the testbed is taken out in the same change.
   a check on the live system once it is live — run `bmo job done` in the job's shell before the turn ends,
   naming each such check with `--live-check '<what to check>'`. It refuses while files stand outside a commit,
   and a commit after it leaves it behind: say it again after any later commit.
-- The review reads that word alone, never a mark or a line of your report. A turn that leaves it unsaid is read
-  by your supervisor, so leave it unsaid exactly where a 미결 stands or something else is left.
+- The review reads that word alone, never a mark or a line of your report. A turn that leaves it unsaid is
+  examined by the review, which may only ask what is left or send the work back.
+- Work that only a decision of your supervisor's, or of the owner through him, unblocks, and work you cannot or
+  will not do that another worker has to take, is said with
+  `bmo job done --blocked '<what blocks it and the answer needed>'` once what you did is committed, even where no
+  answer would change it: the question goes to your supervisor and the job waits for the answer.
 - An item the owner wound down or stopped (its added words open with [멈춤 요청]; it reads 재개 대기 or 중지), or
   one you are told in words to stop short on, is never said done:
   `bmo job stop-here <id> --report '<what is finished and where the next run picks up>'`. A job never takes a hold
@@ -52,8 +56,8 @@ repeats the testbed is taken out in the same change.
 
 ## What a 미결 may carry
 
-- A 미결 is only what this job's hands could not reach, written in the report under 미결 and left unsaid with
-  `bmo job done`, so your supervisor reads it. Ending with none is the ordinary ending; it is never a record of
+- A 미결 is only what this job's hands could not reach, written in the report under 미결 and said with
+  `bmo job done --blocked`, so it reaches your supervisor. Ending with none is the ordinary ending; it is never a record of
   what you did not do or a check you did not make.
 - Number the strands, one to a line, each opened with `감독자 몫:` (host work no repository's service owns — a
   machine or OS setting, a mount, a backup, the router — with its exact steps, which the supervisor does) or
