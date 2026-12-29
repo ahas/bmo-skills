@@ -1,7 +1,7 @@
 ---
 name: "bmo-tools-researching-and-benching"
 bundle: worker
-version: "1.3.1"
+version: "1.4.0"
 description: "How a job researches, benches or tunes something the lab runs: the maker's material first, every option tried, one final document in the document store. Use before the first step of any item that measures, compares, tunes or researches."
 ---
 
@@ -70,7 +70,8 @@ flowchart TD
   options for later.
 - **What was collected and what was made is shown in it.** Every reference gathered beforehand and every
   sample, picture or output the bench produced is drawn in the body beside the figures it backs, as that
-  skill's rule for a document's pictures says, never left as a list of attached files.
+  skill's rule for a document's pictures says, never left as a list of attached files. Where a result moves,
+  its video or GIF is in the body too.
 - **What is still open is only what no job can reach now,** each with what puts it there. A value a
   job could have measured is measured, never marked `추정` or `확인 필요`.
 - **A document that takes a narration is reported only once its sound is kept.** Where attaching it fails, it is

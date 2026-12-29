@@ -1,7 +1,7 @@
 ---
 name: "bmo-asking"
 bundle: worker
-version: "2.5.1"
+version: "2.6.0"
 description: "How a job asks: a real choice between genuinely open options goes to its supervisor with bmo job ask, and a document for the owner is filed in the deployment's document store. Use before asking anything or handing the owner any document."
 ---
 
@@ -107,3 +107,6 @@ description: "How a job asks: a real choice between genuinely open options goes 
   publish one are not on a job's line, and a question or a closing that carries such an address is
   refused.
 - **Its structure is drawn**, as the `bmo-docs-conventions` skill says of every document.
+- **A result that changes over time is shown in a short video or GIF** where the words speak of it, failed
+  runs included, saying what it shows and whether it is the real screen or redrawn; numbers and tables alone do
+  not finish it. Write it in markdown, link an MP4 (H.264, `yuv420p`) in that paragraph, draw a GIF.
