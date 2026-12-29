@@ -16,10 +16,15 @@ languages = ["cargo"]
 # settings and the skills, a name of a service outside the core. The ledger is the
 # Korean allowed per code file; it allows none. The skills are content, keep their own language and name
 # wrong forms on purpose, so no wording check reads them.
-quick = ["layout", "dependencies", "korean", "dashes", "cargo-profile", "plugged", "tailored"]
+quick = ["layout", "dependencies", "korean", "dashes", "cargo-profile", "plugged", "tailored", "shared-versions"]
 korean_ledger = "korean-ledger.json"
 people_text = ["src/**/*.rs"]
 # The repository depends on no other unit, the base libraries included.
 base_libraries = []
+
+# The repository whose root holds the shared versions the manifests and the lock hold to.
+[check.shared_versions]
+repository = "bmo-chat"
+
 # No check step is declared: the testbed's static check formats and lints the Cargo package, and its
 # change check type-checks it, wherever a change reaches the package.
