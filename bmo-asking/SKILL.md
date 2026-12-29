@@ -107,6 +107,7 @@ description: "How a job asks: a real choice between genuinely open options goes 
   publish one are not on a job's line, and a question or a closing that carries such an address is
   refused.
 - **Its structure is drawn**, as the `bmo-docs-conventions` skill says of every document.
-- **A result that changes over time is shown in a short video or GIF** where the words speak of it, failed
-  runs included, saying what it shows and whether it is the real screen or redrawn; numbers and tables alone do
-  not finish it. Write it in markdown, link an MP4 (H.264, `yuv420p`) in that paragraph, draw a GIF.
+- **A result that changes over time is shown in a short video or GIF** where the words speak of it; numbers and
+  tables alone do not finish the document. It shows what the document concludes, failed runs included, and the
+  words beside it say what it shows and whether it is the real screen or redrawn from a record. Write the
+  document in markdown, link an MP4 (H.264, `yuv420p`) inside that paragraph, and draw a GIF as a picture.
