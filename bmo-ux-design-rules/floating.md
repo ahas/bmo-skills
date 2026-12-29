@@ -28,7 +28,7 @@ every screen answers to and the sweep.
   no screen picks a number of its own.
   1. From the bottom: the page; the side panel; a modal's shade; the modal (a later modal over an earlier
      one); a picture-in-picture player while it plays; what drops from a control (menus, lists,
-     popovers, tooltips); notices.
+     popovers, tooltips); notices; the tip that reads out a cut line.
   2. A modal's shade covers the side panel: nothing of the page or the panel is pressed while a modal
      is open.
   3. A playing picture-in-picture player stands over a modal, so what was started from the modal is
