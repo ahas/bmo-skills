@@ -1,7 +1,7 @@
 ---
 name: "bmo-code-design-patterns"
 bundle: coder
-version: "2.2.0"
+version: "2.3.0"
 description: "The structural pass of a refactoring: whether the shape code has is right for what varies in it. Use first, before the refactoring and clean passes — a request calls it 리팩토링, and 정리, 클린코드 and reviewing a design mean the same."
 ---
 
@@ -31,7 +31,8 @@ description: "The structural pass of a refactoring: whether the shape code has i
 ## How the pass runs
 
 1. **List the axes of variation,** one line each: everything that differs per type, case, consumer
-   or environment.
+   or environment. An axis that names one user, language, model, machine or messenger answers to
+   `bmo-code-clean` 「Nothing is built for one」.
 2. **Name who owns each axis today:** a branch on a type tag, a table keyed by concrete types, a
    flag argument, an `if` ladder, a subclass.
 3. **Name the pattern the code is a bent version of:** an `if` ladder over a tag is a bent Strategy

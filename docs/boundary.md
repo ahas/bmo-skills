@@ -105,10 +105,11 @@ stop-here` and `job add` go to bmo-job; `job borrow`, `job done` and the documen
 | `bmo-asking` | `job ask`, both to ask and to answer a talk | bmo-job |
 | `bmo-beyond-the-checkout` | `job borrow`; the report's 미결; the checkout's own `CLAUDE.md`; the platform's infrastructure repository | bmo-agency; the job's supervisor; the checkout; outside every unit |
 | `bmo-closing-a-job` | `job done`; `job stop-here` and `job add`; the close and the suite it runs; the testbed declaration's check steps and the static and change checks that make a Cargo step redundant; the document reload | bmo-agency; bmo-job; bmo-job; bmo-testbed; bmo-agency |
+| `bmo-code-clean` | the `notice:` lines of `check tailored` | bmo-testbed |
 | `bmo-code-korean-out` | `check korean` and its `--settle`; `check quick`; `cargo clippy` and `cargo fmt`; the language pack and its document | bmo-testbed; bmo-testbed; bmo-testbed; bmo-web |
 | `bmo-docs-plain-writing` | the chat agent's answer-shape rulebook; the send path's dash replacement | bmo-agency; bmo-agency |
 | `bmo-open-source-audit` | `check`; the forbidden-names file and the audit records in the deployment's data folder; the umbrella repository's privacy scan | bmo-testbed; the deployment; the umbrella repository |
-| `bmo-release-audit` | the relation rules, the install steps that write relation tuples and the declared defaults of the repositories a release holds; the report's document | the units that hold them; bmo-artifact |
+| `bmo-release-audit` | the relation rules, the install steps that write relation tuples and the declared defaults of the repositories a release holds; `check tailored --report`; the report's document | the units that hold them; bmo-testbed; bmo-artifact |
 | `bmo-tools-find-skills` | the skills.sh directory and its `npx skills` commands; `bmo/skill_put`, the chat agent's save of a personal skill; this repository's rule for writing a built-in skill | outside every unit; bmo-agency; this repository |
 | `bmo-tools-pc` | `bmo/pc` and the waiting call `bmo/pc_news`; the screen news a hook hands under `Screen news:` and the wake-up at its next change | bmo-node; bmo-agency |
 | `bmo-tools-researching-and-benching` | `job ask`; the brain's knowledge chunk on the compute nodes | bmo-job; bmo-brain |

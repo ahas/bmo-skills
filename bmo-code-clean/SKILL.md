@@ -1,15 +1,16 @@
 ---
 name: "bmo-code-clean"
 bundle: coder
-version: "2.7.0"
-description: "Read before writing or changing code: standing principles (no admin special case, hostile permissions, no fallback without consent) and the line pass, third after design patterns and refactoring, or alone for readability or a Rust crate."
+version: "2.8.0"
+description: "Read before designing, writing or changing code: standing principles (nothing built for one user, language or model; no admin special case; hostile permissions; no unasked fallback) and the last line pass, also for readability or Rust."
 ---
 
 # Clean Code — The Line Pass
 
 - **Two parts:** what every change to code keeps, written or refactored, which is read before the first
   line is written (「What a change never decides alone」, 「Every permission is hostile」, 「No administrator
-  is special-cased」, 「The standing principles」), and the line pass of a refactoring, which runs where the next section says.
+  is special-cased」, 「Nothing is built for one」, 「The standing principles」), and the line pass of a
+  refactoring, which runs where the next section says.
 
 ## Where this pass sits
 
@@ -137,6 +138,33 @@ Each area's demand, broken shape, overuse and exceptions, and TypeScript form ar
   relation rules:** an `admin` of `platform:root` passes every check. The code holds nothing of it.
 - **"Can handle everything" is not "shows as mine."** A view of your own (your usage, your Bmos, your
   settings) lists only what you own, an administrator included.
+
+## Nothing is built for one
+
+- **Default behaviour is tailored to no single one:** a person or organisation, a country or language, a model
+  of any kind (language, voice, translation, image) or its maker, a machine or operating system, a messenger.
+  This holds for code, shipped prompts, policy files, seeds and declared defaults alike.
+- **Any model can be replaced by another of its kind through a setting alone.** The structure rests on the
+  contract of the kind, never on one model's habit or limit. A limit the work needs is read from that model's
+  own declaration.
+- **One way covers every case, the one nobody listed included.** A rule or table that grows by one entry for
+  each language, app or model is replaced by that one way.
+- **Tuning for one is a setting laid over the default:** changed without touching code, kept across an update,
+  reaching only whoever set it. The general behaviour with no such setting is the declared default, not a
+  fallback.
+- **The particular is allowed here, and only here:**
+  - The member that owns one outside thing: a messenger's connector, a model provider's client or its own
+    prompt text, an operating system's install step. It holds only what that outside thing forces, and common
+    code never asks which member it is talking to (`bmo-code-boundaries`).
+  - Plain data that is one row per case by nature, such as a language pack or a maintained library's locale
+    data. A case without a row still works.
+  - A setting's value, and test input.
+- **The test:** put in a user, language, model or machine nobody named. It works with no change to common code;
+  at most a new member brings its own files.
+- **General is not speculative:** the default assumes nobody; it does not ask for extension points built ahead
+  (YAGNI, `references/principles.md`).
+- **A `notice:` of the `tailored` check is judged by this section:** the line moves to a setting or an owning
+  member, or the report names which allowed place it stands in.
 
 ## The standing principles
 

@@ -1,8 +1,8 @@
 ---
 name: "bmo-release-audit"
 bundle: worker
-version: "1.0.0"
-description: "Read before every BMO release and when an item asks for the release audit: what breaks each of the three principles (no admin special case, hostile permissions, no undesigned fallback), the sweep, and the report every audit must file."
+version: "1.1.0"
+description: "Read before every BMO release and when an item asks for the release audit: what breaks each of the four principles (no admin special case, hostile permissions, no undesigned fallback, nothing built for one), the sweep and the report."
 ---
 
 # Release audit
@@ -11,7 +11,7 @@ description: "Read before every BMO release and when an item asks for the releas
 
 - **Before every BMO release, and in every stage of an item that asks for the release audit:** the plan, the
   work and the verification.
-- **It audits three principles,** one section each below. `bmo-code-clean` holds the same principles for the
+- **It audits four principles,** one section each below. `bmo-code-clean` holds the same principles for the
   moment code is written; a worker run cannot load it, so each axis's test stands here whole.
 
 ## No administrator is special-cased
@@ -68,12 +68,34 @@ description: "Read before every BMO release and when an item asks for the releas
   - A supply road that takes over on any failure rather than for a clear reason.
 - **Not a violation:** a retry of the same call against the same target.
 
+## Nothing is built for one
+
+- **The test:** put in a user, language, model or machine nobody named. Does it work with no change to common
+  code?
+- **A violation,** in code, a shipped prompt, a policy file, a seed or a declared default:
+  - A branch in common code on a name: a person or organisation, a country or language, a model or its maker,
+    a machine or operating system, a messenger.
+  - A rule or table that grows by one entry for each language, app or model.
+  - A structure resting on one model's habit or limit, so that another of its kind cannot replace it through a
+    setting alone.
+  - Tuning for one held in a default or a shipped prompt, a declared default included.
+  - Tuning that changes only by editing code, is lost on an update, or reaches others than whoever set it.
+- **Not a violation,** and only these:
+  - The member that owns one outside thing: a messenger's connector, a model provider's client or its own
+    prompt text, an operating system's install step. It holds only what that outside thing forces, and common
+    code never asks which member it is talking to.
+  - Plain data that is one row per case by nature, such as a language pack or a maintained library's locale
+    data, where a case without a row still works.
+  - A setting's value, and test input.
+
 ## How to audit
 
-- **A search is a lead and never the finding.** Search for the branches, headers, flags, defaults and catch
-  blocks the three tests name, then read the code each hit stands in and judge it by the test.
-- **Read the three places the verdicts rest on:** the relation rules, the install steps that write tuples, and
-  every declared default.
+- **A search is a lead and never the finding.** Search for the branches, headers, flags, comparisons, tables,
+  defaults and catch blocks the four tests name, then read the code each hit stands in and judge it by the test.
+- **Read the four places the verdicts rest on:** the relation rules, the install steps that write tuples, every
+  declared default, and the shipped prompts and policy files.
+- **Run `bmo check tailored --report` in each repository** for leads on the fourth axis. It does not see a
+  `match` arm, a table, a prompt or a default; those are read by hand.
 - **Cover every repository the release holds.** One outside the checkout is reached as
   `bmo-beyond-the-checkout` says.
 - **The sweep:** remove each violation in the repositories the item reaches and move each designed allowance into
@@ -86,9 +108,10 @@ description: "Read before every BMO release and when an item asks for the releas
 
 - **Every audit files one,** also where it found nothing, as a document for the owner as `bmo-asking` says.
 - **It holds, in this order:**
-  1. For each of the three axes, the list of violations: repository, file and line, what the code does, and the
+  1. For each of the four axes, the list of violations: repository, file and line, what the code does, and the
      commit that removed it or why it remains. An axis with none says there are none.
   2. Every designed allowance, written as its relation tuple, and whether the install creates it.
   3. Every declared default that remains, with where it is declared and its value (a secret by its name, never
      its value), and every supply road that remains.
-  4. What was not read, and why.
+  4. Every allowed place of the particular that remains, with which of the allowed kinds it is.
+  5. What was not read, and why.
