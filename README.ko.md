@@ -30,6 +30,7 @@ Code의 표준 플러그인 구조로, 또는 스킬 하나를 그 자체 폴더
 | `bmo-open-source-audit/` | 공개 저장소에 절대 들어가면 안 되는 것과, 커밋·공개 전 검사 |
 | `bmo-release-audit/` | 세 원칙(관리자 특례 금지, 적대적 권한, 설계되지 않은 fallback 금지)을 깨는 것과, 릴리즈 전 훑기, 감사마다 내는 보고서 |
 | `bmo-tools-find-skills/` | 공개 스킬 가운데 작업에 맞는 스킬 찾기 |
+| `bmo-tools-pc/` | 사람의 PC 다루기: 화면 소식이 들어오는 모양과 그에 따라 움직이는 법 |
 | `bmo-tools-playwright-cli/` | 브라우저 조작과 Playwright 테스트 작성. 레퍼런스 포함 |
 | `bmo-tools-researching-and-benching/` | 랩이 돌리는 것을 조사, 벤치마크, 튜닝하기 |
 | `bmo-ux-design-rules/` | 모든 사용자 인터페이스에 대한 영역별 디자인 규칙 |

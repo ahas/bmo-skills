@@ -31,6 +31,7 @@ front matter にどのバンドルに属するかを記します。バンドル�
 | `bmo-open-source-audit/` | 公開リポジトリに決して含めてはならないものと、コミット・公開前のチェック |
 | `bmo-release-audit/` | 三つの原則（管理者の特例禁止、敵対的な権限、設計されていないフォールバック禁止）を破るもの、リリース前の総点検、監査ごとに出す報告書 |
 | `bmo-tools-find-skills/` | 公開スキルの中からタスクに合うスキルを探す |
+| `bmo-tools-pc/` | 人の PC の操作：画面の知らせの形と、それに応じた動き方 |
 | `bmo-tools-playwright-cli/` | ブラウザの操作と Playwright テストの作成。リファレンス付き |
 | `bmo-tools-researching-and-benching/` | ラボで動かしているものの調査、ベンチマーク、チューニング |
 | `bmo-ux-design-rules/` | あらゆるユーザーインターフェースのための、領域別のデザインルール |

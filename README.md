@@ -30,6 +30,7 @@ plugin in Claude Code's standard plugin layout, or one skill into its own folder
 | `bmo-open-source-audit/` | What a public repository never carries, and the checks before a commit or a publication |
 | `bmo-release-audit/` | What breaks the three principles (no admin special case, hostile permissions, no undesigned fallback), the sweep before a release, and the report every audit files |
 | `bmo-tools-find-skills/` | Finding a skill for a task among the public skills |
+| `bmo-tools-pc/` | Working a person's PC: the form the screen news takes and how to act on it |
 | `bmo-tools-playwright-cli/` | Driving a browser and writing Playwright tests, with its references |
 | `bmo-tools-researching-and-benching/` | Researching, benching or tuning something the lab runs |
 | `bmo-ux-design-rules/` | The design rules for every user interface, by area |

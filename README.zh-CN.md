@@ -29,6 +29,7 @@
 | `bmo-open-source-audit/` | 公开仓库绝不能包含的内容，以及提交或发布前的检查 |
 | `bmo-release-audit/` | 破坏三条原则（禁止管理员特例、敌对式权限、禁止未设计的回退）的情形、发布前的清查，以及每次审计必须提交的报告 |
 | `bmo-tools-find-skills/` | 在公开技能中为任务寻找合适的技能 |
+| `bmo-tools-pc/` | 操作他人的 PC：屏幕消息的形式以及如何据此行动 |
 | `bmo-tools-playwright-cli/` | 操作浏览器并编写 Playwright 测试，附参考资料 |
 | `bmo-tools-researching-and-benching/` | 调研、基准测试或调优实验室运行的东西 |
 | `bmo-ux-design-rules/` | 适用于所有用户界面的设计规则，按领域划分 |
