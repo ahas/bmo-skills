@@ -202,12 +202,14 @@ every screen answers to and the sweep.
   by an underline.
 - Buttons of one group each take their own content's width with the same inner padding, so the group
   reads even; none is stretched to fill a share of the row, and none is narrower than its content.
-- A list that drops for a value a control shows, a select or an input with a list, is exactly as
-  wide as that control, so it lines up under what it replaces.
+- A list that drops for a value a control shows is never narrower than that control and grows to
+  its longest choice, so a narrow control never cuts a name; it stops at a fixed cap, about 20rem,
+  and at the screen less a small gutter each side, or at the control's width where the control is
+  wider. A list hung on an input being written in is the input's width.
   1. A choice's name and the line under it are one line each; past the list's width each is cut
-     with an ellipsis at its end. A control that chooses is given the width its names need, the
-     field's row in a form, its longest name in a toolbar, so a name is cut only where the screen
-     itself runs short.
+     with an ellipsis at its end, and the whole of a cut name can still be read. The list never
+     narrows while it is open, and its search field, its empty words and its new-value row widen
+     nothing.
   2. The line under a choice's name stands only where the name alone does not tell it from another
      choice: on choices whose name another choice of the list shares. A line that describes a choice
      whose name is its own is not shown.
