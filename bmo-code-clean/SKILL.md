@@ -2,7 +2,7 @@
 name: "bmo-code-clean"
 bundle: coder
 version: "2.8.0"
-description: "Read before designing, writing or changing code: standing principles (nothing built for one user, language or model; no admin special case; hostile permissions; no unasked fallback) and the last line pass, also for readability or Rust."
+description: "Read before designing, writing or changing code: standing principles (no admin special case, hostile permissions, no unasked fallback) and the last line pass, also for readability or Rust."
 ---
 
 # Clean Code — The Line Pass
