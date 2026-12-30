@@ -54,6 +54,8 @@ every screen answers to and the sweep.
        button. No history step is left over after either.
      - The page stays in use beside it, so Back takes what was done above it first.
      - Arriving at a place where it shows by itself takes no Back: Back leaves for the screen before.
+     - Such a panel is not found on its own as a floating element is: the screen that draws it registers it
+       with the shared mechanism.
      - Wrong: Back leaving the page while the document a press opened still stands beside it.
   4. All are one shared mechanism and one registry, which finds every floating element on its own
      rather than by a registration each screen has to remember: a mode never gets a Back of its own
