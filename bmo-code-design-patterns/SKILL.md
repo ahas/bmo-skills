@@ -2,7 +2,7 @@
 name: "bmo-code-design-patterns"
 bundle: coder
 version: "2.4.0"
-description: "Read only where the goal is to change the structure of code. The structural pass of a refactoring: whether the shape code has is right for what varies in it. Use first, before the refactoring and clean passes — a request calls it 리팩토링, and 정리, 클린코드 and reviewing a design mean the same."
+description: "Read only where the goal is to change the structure of code: whether its shape is right for what varies in it. First pass of 리팩토링, before refactoring and clean; 정리, 클린코드 and design review mean the same."
 ---
 
 # Design Patterns — The Structural Pass
