@@ -1,7 +1,7 @@
 ---
 name: "bmo-code-clean"
 bundle: coder
-version: "2.9.0"
+version: "2.10.0"
 description: "Read before designing, writing or changing code: standing principles (no admin special case, hostile permissions, no unasked fallback) and the last line pass, also for readability or Rust."
 ---
 
@@ -10,17 +10,7 @@ description: "Read before designing, writing or changing code: standing principl
 - **Two parts:** what every change to code keeps, written or refactored, which is read before the first
   line is written (「The size of a function」, 「What a change never decides alone」, 「Every permission is
   hostile」, 「No administrator is special-cased」, 「Nothing is built for one」, 「The standing principles」),
-  and the line pass of a refactoring, which runs where the next section says.
-
-## Where this pass sits
-
-- **Last of three: design patterns, then refactoring, then clean code.** The order, why it runs by
-  reach, and the rule never to start later or reorder are in
-  `bmo-code-design-patterns` 「Where this pass sits」. This pass, the narrowest, settles a name, a line, a
-  comment, a signature.
-- **It is also run on its own:** reading existing code for readability, reviewing a diff, or
-  finishing a change that needed no restructuring is this pass alone, and skipping the first two is
-  correct there.
+  and the line pass of a refactoring, the last pass after design patterns and refactoring.
 
 ## How to hold these rules
 
@@ -81,20 +71,12 @@ description: "Read before designing, writing or changing code: standing principl
   function.
 - **A review holds code to the same:** these numbers, this count, and no cut made for the number alone.
 
-## How the pass runs
-
-1. Read the unit top to bottom as a reader who has never seen it.
-2. Walk the checklist over what the change actually touched.
-3. Fix what you find in the same pass; a rule you can meet is never left for somebody else.
-4. Where a rule cannot be met, or meeting it would do the harm its entry warns of, say where and why.
-   The 150-line ceiling is no such rule: it is met.
-
 ## The checklist
 
 Each area's demand, broken shape, overuse and exceptions, and TypeScript form are in
 `references/principles.md`; the TypeScript forms with the most leverage in
 `references/typescript.md`; a Rust crate's layout, its lint standard and its Rust forms in
-`references/rust.md`, read before writing or reviewing Rust.
+`references/rust.md`. Open one only where a rule here is not clear enough to act on.
 
 - **Names** — intent-revealing, pronounceable, searchable; one word per concept; constants for magic
   values fixed by their nature; no encodings or repeated context; not so long they read awkwardly. A
@@ -217,8 +199,3 @@ Each area's demand, broken shape, overuse and exceptions, and TypeScript form ar
   whatever a program reads.
 - **Held as direction rather than verdict:** composable, simple in the Unix sense, predictable,
   idiomatic, domain-based.
-
-## What this pass hands on
-
-- The lines finished, and where a rule was not met, the place and the reason. A reason does not excuse
-  a function added or grown past 150 lines.

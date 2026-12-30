@@ -1,8 +1,8 @@
 ---
 name: "bmo-ux-design-rules"
 bundle: coder
-version: "1.37.1"
-description: "The design rules for every screen a worker builds, restyles or reviews. Use before the first edit of any screen, when reviewing one, and before the work on a screen is closed."
+version: "1.38.0"
+description: "The design rules for every screen a worker builds, restyles or reviews. Use before the first edit of any screen and when reviewing one."
 ---
 
 # UI Design Rules
@@ -11,7 +11,8 @@ Every rule here binds. A rule that does not fit a screen is reported, never bent
 
 ## Sweeping a screen before the work is closed
 
-- Load this skill again once a screen's work is done. Sweep only the screens this change built or touched,
+- Once a screen's work is done, sweep it by the rules already read; read this skill and its area files again only
+  where the session was summarised since. Sweep only the screens this change built or touched,
   against this file's sections and the area files the change reaches, rule by rule on the running screen:
   hover, press, a scrollbar's edge, Back on a drawer, a phone's width.
 - Work split into parts is swept once, in its last part, over every screen any part changed, in other
@@ -121,7 +122,7 @@ Every rule here binds. A rule that does not fit a screen is reported, never bent
 
 ## The rules by area
 
-Read the area files the work reaches before the first edit, and again for the sweep.
+Read the area files the work reaches before the first edit.
 
 - `layout.md` — page layout and content width, scrolling, tab bars, view switches, toolbars and top bars.
 - `controls.md` — forms, buttons and menus, search: where a field's description and error stand, a row of

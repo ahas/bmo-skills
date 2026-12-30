@@ -1,8 +1,8 @@
 ---
 name: "bmo-code-refactoring"
 bundle: coder
-version: "2.4.0"
-description: "The module-and-function pass: find the code smells and apply the refactoring each asks for. It also carries the rule that a name never becomes a wrong name later. Use second, after the design-patterns pass and before the clean pass."
+version: "2.5.0"
+description: "Read only where the goal is to change the structure of code. The module-and-function pass: find the code smells and apply the refactoring each asks for. It also carries the rule that a name never becomes a wrong name later. Use second, after the design-patterns pass and before the clean pass."
 ---
 
 # Refactoring — The Module And Function Pass
