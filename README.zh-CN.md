@@ -13,9 +13,6 @@
 | 目录 | 内容 |
 |---|---|
 | `.claude-plugin/` | `bmo-worker` 插件的清单，所有放置的包都写成这个插件 |
-| `bmo-asking/` | 向主管询问作业自己无法决定的事项，以及为所有者提交文档 |
-| `bmo-beyond-the-checkout/` | 当工作超出自身检出范围时，作业需要负责的事项 |
-| `bmo-closing-a-job/` | 作业如何结束：收尾、可以留下什么，以及报告 |
 | `bmo-code-boundaries/` | 一个变化点应归属何处、人工编辑的列表放在哪里，以及如何向基础库贡献 |
 | `bmo-code-clean/` | 每次改代码都要遵守的原则（默认行为不针对特定的用户、语言、模型、机器或即时通讯工具，不为管理员设特例，除已设定的默认值外，未经同意不设回退、不做决定；服务模式下未明确允许的权限一律拒绝），以及重构中逐行处理的一轮，附 Rust 和 TypeScript 笔记 |
 | `bmo-code-design-patterns/` | 重构中结构层面的一轮，附模式目录 |
@@ -29,7 +26,6 @@
 | `bmo-open-source-audit/` | 公开仓库绝不能包含的内容，以及提交或发布前的检查 |
 | `bmo-release-audit/` | 破坏四条原则（禁止管理员特例、敌对式权限、禁止未设计的回退、禁止为特定对象定制）的情形、发布前的清查，以及每次审计必须提交的报告 |
 | `bmo-tools-find-skills/` | 在公开技能中为任务寻找合适的技能 |
-| `bmo-tools-pc/` | 操作他人的 PC：屏幕消息的形式以及如何据此行动 |
 | `bmo-tools-playwright-cli/` | 操作浏览器并编写 Playwright 测试，附参考资料 |
 | `bmo-tools-researching-and-benching/` | 调研、基准测试或调优实验室运行的东西 |
 | `bmo-ux-design-rules/` | 适用于所有用户界面的设计规则，按领域划分 |

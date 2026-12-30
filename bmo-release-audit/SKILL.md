@@ -96,17 +96,17 @@ description: "Read before every BMO release and when an item asks for the releas
   declared default, and the shipped prompts and policy files.
 - **Run `bmo check tailored --report` in each repository** for leads on the fourth axis. It does not see a
   `match` arm, a table, a prompt or a default; those are read by hand.
-- **Cover every repository the release holds.** One outside the checkout is reached as
-  `bmo-beyond-the-checkout` says.
+- **Cover every repository the release holds.** One outside the checkout is reached as the
+  job's own rules say.
 - **The sweep:** remove each violation in the repositories the item reaches and move each designed allowance into
   a tuple the install creates, writing the code by `bmo-code-clean`. A violation in a repository the item does not
   reach stays in the report, with why.
 - **A judgement the code and the documents do not settle** (whether an access is designed, whether a value is a
-  declared default) is asked as `bmo-asking` says, before the step that depends on it.
+  declared default) is asked as the job's own rules say, before the step that depends on it.
 
 ## The report
 
-- **Every audit files one,** also where it found nothing, as a document for the owner as `bmo-asking` says.
+- **Every audit files one,** also where it found nothing, as a document for the owner in the deployment's document store.
 - **It holds, in this order:**
   1. For each of the four axes, the list of violations: repository, file and line, what the code does, and the
      commit that removed it or why it remains. An axis with none says there are none.

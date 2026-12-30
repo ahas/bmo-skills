@@ -82,9 +82,8 @@ bmo-skills place --skill <name> --into <dir> [--from <root>]
 | Consumer | What it receives | From where | How it reads it |
 |---|---|---|---|
 | bmo-agency | the `worker`, `coder` and `producer` bundles, and single skills | its own plugin directories, placed with `place --bundle` and `place --skill` at its build | each line hands its directory to Claude Code as the plugin; its prefix digest reads the manifest and every `skills/<name>/SKILL.md` |
-| bmo-agency's tool brief | `bmo-tools-pc` | its own deploy tree's `prompts/skills/`, placed with `place --skill` at its build | the skill named `bmo-tools-<tool>` is handed with the first call of that tool, its front matter left out |
 | every general job worker | the `worker` bundle | the agency's worker plugin directory, through its launch line | Claude Code lists the skills to the job, and a job whose line shows no listing reads them at the skills path its trailer names |
-| a coder's run | the `coder` bundle and five of the `worker` skills | the agency's coder plugin directory, through its launch line | its coding and design work reads those skills |
+| a coder's run | the `coder` bundle and two of the `worker` skills | the agency's coder plugin directory, through its launch line | its coding and design work reads those skills |
 | a producer's run | the `producer` bundle and every `worker` skill | the agency's producer plugin directory, through its launch line | its video work reads those skills |
 | a scout's and a verifier's run | the `worker` bundle's manifest and the `worker` skills the agency chooses for the role | the agency's plugin directory of that role, through its launch line | its planning or review reads those skills |
 | bmo-research | `bmo-docs-plain-writing` | its own deploy tree's `prompts/skills/`, placed with `place --skill <name>` at its build | its runner puts the skill's body whole into a run's instructions |
@@ -96,22 +95,17 @@ a skill is a major change (「Versions」).
 ## What each skill calls on another unit
 
 A skill reaches another unit only through words it tells a job to run or to read. A `bmo` command is bmo-cli's,
-which hands it to the unit that serves it, as bmo-cli's own boundary document states: `job ask`, `job
-stop-here` and `job add` go to bmo-job; `job borrow`, `job done` and the document reload to bmo-agency;
-`check` and `cargo` to bmo-testbed. A skill that calls no other unit has no row.
+which hands it to the unit that serves it, as bmo-cli's own boundary document states: `job ask` goes to
+bmo-job; the document reload to bmo-agency; `check` and `cargo` to bmo-testbed. A skill that calls no other unit has no row.
 
 | Skill | What it calls | The unit that answers |
 |---|---|---|
-| `bmo-asking` | `job ask`, both to ask and to answer a talk | bmo-job |
-| `bmo-beyond-the-checkout` | `job borrow`; the report's 미결; the checkout's own `CLAUDE.md`; the platform's infrastructure repository | bmo-agency; the job's supervisor; the checkout; outside every unit |
-| `bmo-closing-a-job` | `job done`; `job stop-here` and `job add`; the close and the suite it runs; the testbed declaration's check steps and the static and change checks that make a Cargo step redundant; the document reload | bmo-agency; bmo-job; bmo-job; bmo-testbed; bmo-agency |
 | `bmo-code-clean` | the `notice:` lines of `check tailored` | bmo-testbed |
 | `bmo-code-korean-out` | `check korean` and its `--settle`; `check quick`; `cargo clippy` and `cargo fmt`; the language pack and its document | bmo-testbed; bmo-testbed; bmo-testbed; bmo-web |
 | `bmo-docs-plain-writing` | the chat agent's answer-shape rulebook; the send path's dash replacement | bmo-agency; bmo-agency |
 | `bmo-open-source-audit` | `check`; the forbidden-names file and the audit records in the deployment's data folder; the umbrella repository's privacy scan | bmo-testbed; the deployment; the umbrella repository |
 | `bmo-release-audit` | the relation rules, the install steps that write relation tuples and the declared defaults of the repositories a release holds; `check tailored --report`; the report's document | the units that hold them; bmo-testbed; bmo-artifact |
 | `bmo-tools-find-skills` | the skills.sh directory and its `npx skills` commands; `bmo/skill_put`, the chat agent's save of a personal skill; this repository's rule for writing a built-in skill | outside every unit; bmo-agency; this repository |
-| `bmo-tools-pc` | `bmo/pc` and the waiting call `bmo/pc_news`; the screen news a hook hands under `Screen news:` and the wake-up at its next change | bmo-node; bmo-agency |
 | `bmo-tools-researching-and-benching` | `job ask`; the brain's knowledge chunk on the compute nodes | bmo-job; bmo-brain |
 | `bmo-ux-nuxt-ui` | the Nuxt UI MCP server's `search-components`, `search-composables` and `search-icons`; the launch line document that says which line carries it; the outside documentation sites it links | outside every unit, handed over by the agency's launch line; bmo-agency; outside every unit |
 | `bmo-ux-wording` | bmo-web's `WORDING.md` at that repository's root and the console's Korean pack, which the guide names | bmo-web |

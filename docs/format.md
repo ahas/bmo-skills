@@ -34,7 +34,7 @@ skills it names and personal values. The rest is held by review.
   of its rules does not change that. A skill that means something only where this system stands, work
   carried out through its commands, its archive, its services or its worker's texts, takes one where its
   work belongs to one of them, and a procedure of this system's own jobs takes none: its words follow
-  `bmo`, as `bmo-closing-a-job`.
+  `bmo`, as `bmo-release-audit`.
 - **A sixth category is added here first,** with what it holds; a skill in a category already here
   changes nothing outside its folder.
 

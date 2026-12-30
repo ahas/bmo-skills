@@ -14,9 +14,6 @@ plugin in Claude Code's standard plugin layout, or one skill into its own folder
 | Folder | Holds |
 |---|---|
 | `.claude-plugin/` | The manifest of the `bmo-worker` plugin every placed bundle is written as |
-| `bmo-asking/` | Asking the supervisor what a job cannot settle itself, and filing a document for the owner |
-| `bmo-beyond-the-checkout/` | What a job owns once its work reaches past its own checkout |
-| `bmo-closing-a-job/` | How a job ends: the close, what it may leave and the report |
 | `bmo-code-boundaries/` | Where a variation belongs, where a list a person edits is kept, and how a base library is contributed to |
 | `bmo-code-clean/` | The principles every change to code keeps, among them nothing built for one user, language, model, machine or messenger, no administrator special-cased, no fallback or decision without consent beyond a default the owner set and no permission not granted in service mode, and the line-level pass of a refactoring, with its Rust and TypeScript notes |
 | `bmo-code-design-patterns/` | The structural pass of a refactoring, with its pattern catalogues |
@@ -30,7 +27,6 @@ plugin in Claude Code's standard plugin layout, or one skill into its own folder
 | `bmo-open-source-audit/` | What a public repository never carries, and the checks before a commit or a publication |
 | `bmo-release-audit/` | What breaks the four principles (no admin special case, hostile permissions, no undesigned fallback, nothing built for one), the sweep before a release, and the report every audit files |
 | `bmo-tools-find-skills/` | Finding a skill for a task among the public skills |
-| `bmo-tools-pc/` | Working a person's PC: the form the screen news takes and how to act on it |
 | `bmo-tools-playwright-cli/` | Driving a browser and writing Playwright tests, with its references |
 | `bmo-tools-researching-and-benching/` | Researching, benching or tuning something the lab runs |
 | `bmo-ux-design-rules/` | The design rules for every user interface, by area |

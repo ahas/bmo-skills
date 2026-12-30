@@ -107,14 +107,14 @@ fn a_skill_is_placed_in_its_own_folder_and_nothing_beside_it_is_touched() {
   fs::write(skills.join("its-own/SKILL.md"), "the consumer's own skill").unwrap();
 
   let output =
-    run(Path::new(ROOT), &["place", "--skill", "bmo-asking", "--into", skills.to_str().unwrap()]);
+    run(Path::new(ROOT), &["place", "--skill", "bmo-warm-prefix", "--into", skills.to_str().unwrap()]);
   assert_eq!(exit(&output), 0, "{}", stderr(&output));
   assert_eq!(
-    fs::read(skills.join("bmo-asking/SKILL.md")).unwrap(),
-    fs::read(Path::new(ROOT).join("bmo-asking/SKILL.md")).unwrap()
+    fs::read(skills.join("bmo-warm-prefix/SKILL.md")).unwrap(),
+    fs::read(Path::new(ROOT).join("bmo-warm-prefix/SKILL.md")).unwrap()
   );
   assert_eq!(fs::read_to_string(skills.join("its-own/SKILL.md")).unwrap(), "the consumer's own skill");
-  assert_eq!(names_in(&skills), BTreeSet::from(["its-own".to_owned(), "bmo-asking".to_owned()]));
+  assert_eq!(names_in(&skills), BTreeSet::from(["its-own".to_owned(), "bmo-warm-prefix".to_owned()]));
 }
 
 #[test]
