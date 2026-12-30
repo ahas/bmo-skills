@@ -16,7 +16,7 @@ languages = ["cargo"]
 # settings and the skills, a name of a service outside the core. The ledger is the
 # Korean allowed per code file; it allows none. The skills are content, keep their own language and name
 # wrong forms on purpose, so no wording check reads them.
-quick = ["layout", "dependencies", "korean", "dashes", "cargo-profile", "plugged"]
+quick = ["layout", "dependencies", "korean", "dashes", "cargo-profile", "plugged", "tailored"]
 korean_ledger = "korean-ledger.json"
 people_text = ["src/**/*.rs"]
 # The repository depends on no other unit, the base libraries included.
