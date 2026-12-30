@@ -48,6 +48,7 @@ the skill's rules, read whole when the skill is loaded.
 | `name` | yes | The skill's name, equal to its folder's name; consumers call it by this name |
 | `description` | yes | When the skill is read, in one line of at most 240 characters: the situation it is for and what it covers. It is what an agent sees before loading the skill and what the listing every worker and coder request carries, so it names the situation rather than summarising the rules, and keeps any word that triggers the read |
 | `bundle` | yes | Which consumers receive the skill (「Bundles」 below): `worker`, `coder` or `producer` |
+| `audience` | no | `maintainer`: the skill is handed only to the runs of a person who builds BMO itself. A skill without the key is handed to everyone |
 | `version` | no | The skill's own version, in semantic versioning, raised when its rules change |
 | `license` | only for a skill copied from elsewhere | The licence and the origin: the maker, the package and the place it was copied from. A skill written here carries none |
 | `allowed-tools` | no | The tools the skill may use without asking, in Claude Code's own form |
@@ -78,9 +79,10 @@ Every bundle is placed as the `bmo-worker` plugin, so its skills are called as
   answers to stand there, and the detail of each area stands in an area file beside it.
 - **The core names every area file beside it,** one entry each under its section of the rules by area,
   and each area file opens by saying it is part of the skill. Every entry names a file that is there.
-- **The UI wording guide is not an area file and is not carried here.** The core sends a job to the
-  `bmo-ux-wording` skill before it writes Korean text; that skill says where the guide lives, how a term
-  is added, and how a use is reported and fixed.
+- **The UI wording guide is not an area file and is not carried here.** Before a job writes Korean text, the core
+  sends it to the project's own wording guide where it has one, and to the `bmo-ux-wording` skill where
+  the run carries it; that skill says where the console's guide lives, how a term is added, and how a use
+  is reported and fixed.
 
 ## What a skill carries
 

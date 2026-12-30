@@ -1,6 +1,7 @@
 ---
 name: "bmo-open-source-audit"
 bundle: coder
+audience: maintainer
 version: "1.1.1"
 description: "What a public BMO repository must never carry and how to check before a commit, a push or going public. Use before committing in a public repository, changing its visibility, writing sample values, or adding defaults and downloads."
 ---

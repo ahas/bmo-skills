@@ -1,6 +1,7 @@
 ---
 name: "bmo-release-audit"
 bundle: worker
+audience: maintainer
 version: "1.1.0"
 description: "Read before every BMO release and when an item asks for the release audit: what breaks each principle (no admin special case, hostile permissions, no undesigned fallback), the sweep, and the report every audit must file."
 ---

@@ -1,6 +1,7 @@
 ---
 name: "bmo-warm-prefix"
 bundle: coder
+audience: maintainer
 version: "1.0.0"
 description: "Changing what a running session holds as its cached prefix: a document in a session's system prompt, or an agent's launch line, model, effort, permissions, tools and environment. Use before editing either."
 ---

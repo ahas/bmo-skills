@@ -1,6 +1,7 @@
 ---
 name: "bmo-ux-wording"
 bundle: coder
+audience: maintainer
 version: "1.1.0"
 description: "The console's UI wording guide: where WORDING.md stands, when to read it, how a term is added to it. Use before writing or changing any Korean text a screen shows."
 ---

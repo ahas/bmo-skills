@@ -89,6 +89,9 @@ bmo-skills place --skill <name> --into <dir> [--from <root>]
 | bmo-research | `bmo-docs-plain-writing` | its own deploy tree's `prompts/skills/`, placed with `place --skill <name>` at its build | its runner puts the skill's body whole into a run's instructions |
 | gates | none | | |
 
+A skill marked `audience` (`format.md`) is placed with its bundle like any other; the consumer decides whose
+runs are handed it.
+
 A consumer that keeps a skill's name in its own text or policy relies on that name: renaming or removing
 a skill is a major change (「Versions」).
 

@@ -1,7 +1,7 @@
 ---
 name: "bmo-ux-design-rules"
 bundle: coder
-version: "1.37.0"
+version: "1.37.1"
 description: "The design rules for every screen a worker builds, restyles or reviews. Use before the first edit of any screen, when reviewing one, and before the work on a screen is closed."
 ---
 
@@ -156,8 +156,9 @@ Read the area files the work reaches before the first edit, and again for the sw
 - Labels are terse: no particles ('파일 리뷰', not '파일에 리뷰'), nothing the screen already shows, an action
   button names the action alone ('저장'), no over-explaining ('사유 (선택)').
 - The common word is written, Sino-Korean or loanword included ('위치', '툴바', '빌트인'), never a purified
-  coinage; no English inside Korean text but identifiers, commands, file and product names. Read
-  `bmo-ux-wording` before writing Korean text.
+  coinage; no English inside Korean text but identifiers, commands, file and product names. Before
+  writing Korean text, read the project's wording guide where it has one, and `bmo-ux-wording` where
+  your run carries it.
 - A running sentence, the words under a field among them, breaks its lines between words, never
   inside a Korean word; a string with no space in it, an address or a path, still breaks inside its
   box rather than run past it. It is set once in the base stylesheet, never per screen.
