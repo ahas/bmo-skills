@@ -2,12 +2,12 @@
 name: bmo-tools-pc
 bundle: worker
 description: "Use whenever you see or work a person's PC with bmo/pc: the form the screen's news comes in while the PC is in use, and how to act on each, without waits or screenshot loops."
-version: 1.0.0
+version: 1.0.1
 ---
 
 # Working a person's PC
 
-Where the platform watches the screen, the watching begins with your first `bmo/pc` call, and what changes on the screen comes to you unasked, while you work. You do not turn the watching on or ask for the screen. Your actions go out at once; nothing has to stop for the watching.
+Where the platform watches the screen, the watching begins with your first `bmo/pc` call that has a window chosen, and what changes on the screen comes to you unasked, while you work. You do not turn the watching on or ask for the screen. Your actions go out at once; nothing has to stop for the watching.
 
 ## The forms the news takes
 
