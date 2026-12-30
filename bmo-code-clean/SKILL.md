@@ -1,16 +1,16 @@
 ---
 name: "bmo-code-clean"
 bundle: coder
-version: "2.8.0"
+version: "2.9.0"
 description: "Read before designing, writing or changing code: standing principles (no admin special case, hostile permissions, no unasked fallback) and the last line pass, also for readability or Rust."
 ---
 
 # Clean Code — The Line Pass
 
 - **Two parts:** what every change to code keeps, written or refactored, which is read before the first
-  line is written (「What a change never decides alone」, 「Every permission is hostile」, 「No administrator
-  is special-cased」, 「Nothing is built for one」, 「The standing principles」), and the line pass of a
-  refactoring, which runs where the next section says.
+  line is written (「The size of a function」, 「What a change never decides alone」, 「Every permission is
+  hostile」, 「No administrator is special-cased」, 「Nothing is built for one」, 「The standing principles」),
+  and the line pass of a refactoring, which runs where the next section says.
 
 ## Where this pass sits
 
@@ -25,10 +25,10 @@ description: "Read before designing, writing or changing code: standing principl
 ## How to hold these rules
 
 - **Trade-offs, not laws.** Every principle has a harm when overdone, which its reference entry
-  names beside it.
-- **Numeric rules are signals, never gates.** A line count, an argument count, one assertion per
-  test each say "look here", not "split this"; mechanically small functions are shallow, their logic
-  entangled across them.
+  names beside it. The 150-line ceiling of a function (「The size of a function」) is not traded.
+- **Numeric rules are signals, never gates,** the 150-line ceiling of a function alone excepted. An
+  argument count or one assertion per test says "look here", not "split this"; mechanically small
+  functions are shallow, their logic entangled across them.
 - **A code file is comfortable at 600 to 800 lines, and past 2,000 it gets bad to read and change.**
   Aim at 600 to 800 when writing new code. Neither number is an absolute cap: a somewhat larger file is
   left alone, and one far past 2,000 or growing steadily is split. Never split just to reach a number,
@@ -41,7 +41,45 @@ description: "Read before designing, writing or changing code: standing principl
   one actor's reason to change, not "one thing"; DRY is about knowledge, not text; YAGNI is about
   speculative features, not refactoring or tests.
 - **Where a rule and the codebase's own idiom disagree, follow the code around it** and report the
-  disagreement.
+  disagreement. Long functions around it are no idiom to follow past the 150-line ceiling.
+
+## The size of a function
+
+- **The smaller the better: usually no more than 80 lines, and never more than 150,** however large the
+  work. 80 is the usual size; 150 is a ceiling. The testbed's `function-length` check refuses a change that
+  adds a function over 150 or grows one past it, and the ceiling holds too where the check cannot see:
+  C++, C#, Kotlin, Lua, a function written inside a macro invocation, a Rust or Swift closure bound outside
+  a function, a Python `lambda`.
+- **Why:** thinking how to make a function smaller shows work that need not be done, work done twice and a
+  better structure, and the optimisation comes from that. The number is what starts the thinking.
+- **What is counted:**
+  - The lines from the signature to the closing line, without the attributes, decorators and doc comments
+    before it. Blank lines and lines holding only a comment, a Python docstring among them, do not count.
+    Lines the formatter wrapped do.
+  - A function is a function, method, constructor or accessor, each arm of a `macro_rules!` macro and, in
+    TypeScript and JavaScript, a function value bound to a name or passed to a call.
+  - An inner function or closure counts in the outer one; only the outermost is measured.
+  - A test is held to the same ceiling. A `describe` callback is no function: each one inside is measured
+    by itself.
+  - Generated files, code under `vendor`, `vendored`, `third_party`, `fixtures/` or `node_modules/` and a
+    submodule's are left out.
+- **Think in this order before writing:**
+  1. Say what it does in one sentence, and take out what need not be there: a value read twice, loops that
+     can be one, a branch nothing reaches, work an existing function or library already does.
+  2. Turn repeated branches or calls into a data table.
+  3. Settle what is inline: a helper called once whose body says no more than its name, and steps that must
+     not come apart, such as taking a lock and its critical section.
+  4. Use a macro only for repetition no function or generic can express. An arm counts as a function, so a
+     macro is no place to hide a long body.
+  5. Split what remains where the stage or the level of abstraction changes and few values cross, and name
+     each part by what it does. Where many values or shared state would have to be passed, the cut is in the
+     wrong place: gather the state into a type first.
+  6. Count again. Past 80 there is a reason it has to be one piece; past 150, go back to 1.
+- **A cut made for the number breaks the rule too:** a `part2`, or a function called once that takes a
+  string of arguments.
+- **A function already past 150 is not grown** by a change that touches it; what is added goes into a new
+  function.
+- **A review holds code to the same:** these numbers, this count, and no cut made for the number alone.
 
 ## How the pass runs
 
@@ -49,6 +87,7 @@ description: "Read before designing, writing or changing code: standing principl
 2. Walk the checklist over what the change actually touched.
 3. Fix what you find in the same pass; a rule you can meet is never left for somebody else.
 4. Where a rule cannot be met, or meeting it would do the harm its entry warns of, say where and why.
+   The 150-line ceiling is no such rule: it is met.
 
 ## The checklist
 
@@ -61,9 +100,9 @@ Each area's demand, broken shape, overuse and exceptions, and TypeScript form ar
   values fixed by their nature; no encodings or repeated context; not so long they read awkwardly. A
   name says what the thing is, never a fact that can change — the `bmo-code-refactoring` skill's
   「Names that stay true」 is that rule and its test.
-- **Functions** — one job at one level of abstraction; few arguments, no flag arguments; no hidden
-  side effects; command or query, not both; return values, not output arguments. Tightly bound
-  steps stay together.
+- **Functions** — the size 「The size of a function」 sets; one job at one level of abstraction; few
+  arguments, no flag arguments; no hidden side effects; command or query, not both; return values, not
+  output arguments. Tightly bound steps stay together, within the ceiling.
 - **Comments** — what code can say is said in code; redundant, stale and commented-out code is
   deleted. Kept: intent, a warning of a consequence, an interface's contract the signature cannot
   give — format, ordering, behaviour on duplicates, side effects, argument limits.
@@ -181,4 +220,5 @@ Each area's demand, broken shape, overuse and exceptions, and TypeScript form ar
 
 ## What this pass hands on
 
-- The lines finished, and where a rule was not met, the place and the reason.
+- The lines finished, and where a rule was not met, the place and the reason. A reason does not excuse
+  a function added or grown past 150 lines.

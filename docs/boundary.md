@@ -100,7 +100,7 @@ bmo-job; the document reload to bmo-agency; `check` and `cargo` to bmo-testbed. 
 
 | Skill | What it calls | The unit that answers |
 |---|---|---|
-| `bmo-code-clean` | the `notice:` lines of `check tailored` | bmo-testbed |
+| `bmo-code-clean` | the `notice:` lines of `check tailored`; the `function-length` check | bmo-testbed |
 | `bmo-code-korean-out` | `check korean` and its `--settle`; `check quick`; `cargo clippy` and `cargo fmt`; the language pack and its document | bmo-testbed; bmo-testbed; bmo-testbed; bmo-web |
 | `bmo-docs-plain-writing` | the chat agent's answer-shape rulebook; the send path's dash replacement | bmo-agency; bmo-agency |
 | `bmo-open-source-audit` | `check`; the forbidden-names file and the audit records in the deployment's data folder; the umbrella repository's privacy scan | bmo-testbed; the deployment; the umbrella repository |

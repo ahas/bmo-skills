@@ -10,11 +10,12 @@ edition has no groups, and its four new smells belong to none.
   Rename Variable, Rename Field.
 - **Duplicated Code** (Dispensables) — the same structure in several places. Identical: Extract
   Function. Similar: Slide Statements, then Extract Function. In sibling subclasses: Pull Up Method.
-- **Long Function** (Bloaters; formerly Long Method) — the longer, the harder to understand. Mostly
-  Extract Function. Many temps: Replace Temp with Query. Many parameters: Introduce Parameter
-  Object, Preserve Whole Object. Still stuck: Replace Function with Command. Conditionals: Decompose
-  Conditional. The same switch repeated: Replace Conditional with Polymorphism. A loop doing two
-  things: Split Loop.
+- **Long Function** (Bloaters; formerly Long Method) — the longer, the harder to understand; the
+  sizes and the order of thought are in the `bmo-code-clean` skill's 「The size of a function」. Before
+  extracting, see what can be deleted or inlined. Then mostly Extract Function. Many temps: Replace Temp
+  with Query. Many parameters: Introduce Parameter Object, Preserve Whole Object. Still stuck: Replace
+  Function with Command. Conditionals: Decompose Conditional. The same switch repeated: Replace
+  Conditional with Polymorphism. A loop doing two things: Split Loop.
 - **Long Parameter List** (Bloaters) — too many arguments. Obtainable from another argument: Replace
   Parameter with Query. Values pulled from one object: Preserve Whole Object. Always together:
   Introduce Parameter Object. A flag: Remove Flag Argument. Shared by several functions: Combine

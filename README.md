@@ -15,7 +15,7 @@ plugin in Claude Code's standard plugin layout, or one skill into its own folder
 |---|---|
 | `.claude-plugin/` | The manifest of the `bmo-worker` plugin every placed bundle is written as |
 | `bmo-code-boundaries/` | Where a variation belongs, where a list a person edits is kept, and how a base library is contributed to |
-| `bmo-code-clean/` | The principles every change to code keeps, among them nothing built for one user, language, model, machine or messenger, no administrator special-cased, no fallback or decision without consent beyond a default the owner set and no permission not granted in service mode, and the line-level pass of a refactoring, with its Rust and TypeScript notes |
+| `bmo-code-clean/` | The principles every change to code keeps, among them a function no longer than 150 lines, nothing built for one user, language, model, machine or messenger, no administrator special-cased, no fallback or decision without consent beyond a default the owner set and no permission not granted in service mode, and the line-level pass of a refactoring, with its Rust and TypeScript notes |
 | `bmo-code-design-patterns/` | The structural pass of a refactoring, with its pattern catalogues |
 | `bmo-code-korean-out/` | Taking the Korean out of a bundle of code files |
 | `bmo-code-refactoring/` | The module and function pass of a refactoring, with its catalogue and smells |

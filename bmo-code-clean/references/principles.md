@@ -19,15 +19,16 @@ exceptions, and its TypeScript form; the Rust forms are in `rust.md` beside this
 
 ### Functions
 
-- **Demand:** small; one job; one level of abstraction; few arguments; no flag arguments; no side
+- **Demand:** small, usually no more than 80 lines and never more than 150 (`SKILL.md`,
+  「The size of a function」); one job; one level of abstraction; few arguments; no flag arguments; no side
   effects; command separated from query; a return value instead of an output argument.
-- **Broken:** functions hundreds of lines long; a boolean argument forking the behaviour; a function
+- **Broken:** a function over 150 lines; a boolean argument forking the behaviour; a function
   that looks like a query and changes state.
 - **Overdone:** two-to-four-line functions and one-line `if` bodies make shallow methods entangled
   with each other, their logic passed through shared fields as side effects — the very thing the
   rule forbids. "One thing" is vague: two tightly bound steps, such as taking a lock and the
   critical section, belong in one function. The better measure is depth, a simple interface over
-  much hidden function.
+  much hidden function. All of this is judgement inside the 150-line ceiling, never a way past it.
 - **TypeScript:** many arguments become one destructured object parameter; a flag becomes a
   discriminated union or separate functions; a pure function states its result in its return type.
 
