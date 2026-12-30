@@ -48,17 +48,24 @@ every screen answers to and the sweep.
   2. Gone into: a state the screen changed into and the reader has to leave — a selection mode, a
      full-window view, an editing state, a reordering state. A press that was about the mode must
      not take the page with it.
-  3. Both are one shared mechanism and one registry, which finds every floating element on its own
+  3. Opened beside the page: a panel a press opened next to what is being read — a side panel
+     showing a document, an inspector — at a wide width as much as where it is a drawer.
+     - Back closes it and puts the screen back as it stood before it opened, and so does its close
+       button. No history step is left over after either.
+     - The page stays in use beside it, so Back takes what was done above it first.
+     - Arriving at a place where it shows by itself takes no Back: Back leaves for the screen before.
+     - Wrong: Back leaving the page while the document a press opened still stands beside it.
+  4. All are one shared mechanism and one registry, which finds every floating element on its own
      rather than by a registration each screen has to remember: a mode never gets a Back of its own
      written beside the one the overlays use.
-  4. When several are stacked, Back undoes the top one only, one per press.
+  5. When several are stacked, Back undoes the top one only, one per press.
      - A question asked before an action is the top one: Back answers it no, as Esc and a press
        outside do. Where it asked before something closes — whether to throw changes away — what
        asked it stays open as it was, and the next Back asks again (「Forms」 in `controls.md`).
      - Wrong: Back on that question closing the dialog under it with the question, or leaving the
        page.
-  5. Only when nothing is open and nothing has been entered does Back leave the page.
-  6. A tooltip is not included, nor a transient notice, which goes on its own: a Back press spent
+  6. Only when nothing is open and nothing has been entered does Back leave the page.
+  7. A tooltip is not included, nor a transient notice, which goes on its own: a Back press spent
      on one would have to be made twice.
 - Leaving such a state must not move the keyboard. A region a state stood down is built again when
   the state is left, and nothing in it may take the focus for itself on being built.
