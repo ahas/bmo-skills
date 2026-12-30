@@ -106,8 +106,10 @@ fn a_skill_is_placed_in_its_own_folder_and_nothing_beside_it_is_touched() {
   fs::create_dir_all(skills.join("its-own")).unwrap();
   fs::write(skills.join("its-own/SKILL.md"), "the consumer's own skill").unwrap();
 
-  let output =
-    run(Path::new(ROOT), &["place", "--skill", "bmo-warm-prefix", "--into", skills.to_str().unwrap()]);
+  let output = run(
+    Path::new(ROOT),
+    &["place", "--skill", "bmo-warm-prefix", "--into", skills.to_str().unwrap()],
+  );
   assert_eq!(exit(&output), 0, "{}", stderr(&output));
   assert_eq!(
     fs::read(skills.join("bmo-warm-prefix/SKILL.md")).unwrap(),
